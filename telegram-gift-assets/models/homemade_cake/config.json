@@ -1,0 +1,1002 @@
+[
+  {
+    "name": "cream_dream",
+    "rarity_percent": 1.5,
+    "tgs_path": "models/homemade_cake/cream_dream.tgs",
+    "webp_path": "models/homemade_cake/cream_dream.webp",
+    "custom_emoji_id": "5983058948507312506",
+    "model_id": "5377724733095698929",
+    "telegram_document_id": "5377724733095698929",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-QWzzw1_CG91sdLL-31RT7FAALxYQACJ4ShSurZJj6xotyoHgQ"
+  },
+  {
+    "name": "sugarstorm",
+    "rarity_percent": 1.5,
+    "tgs_path": "models/homemade_cake/sugarstorm.tgs",
+    "webp_path": "models/homemade_cake/sugarstorm.webp",
+    "custom_emoji_id": "5983190992981860556",
+    "model_id": "5377823650487491572",
+    "telegram_document_id": "5377823650487491572",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-SPSpwe3W3KXJKErazoWEX2AAL0WwACHt6hSvtXmb8TSzN4HgQ"
+  },
+  {
+    "name": "sunset",
+    "rarity_percent": 1.5,
+    "tgs_path": "models/homemade_cake/sunset.tgs",
+    "webp_path": "models/homemade_cake/sunset.webp",
+    "custom_emoji_id": "5985319501464346499",
+    "model_id": "5379602411193129378",
+    "telegram_document_id": "5379602411193129378",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-QVZh52u7b0b0jt1nVEmm2BAAKiWQAC5C-oSpokvP-fyo7NHgQ"
+  },
+  {
+    "name": "ocean_wave",
+    "rarity_percent": 1.5,
+    "tgs_path": "models/homemade_cake/ocean_wave.tgs",
+    "webp_path": "models/homemade_cake/ocean_wave.webp",
+    "custom_emoji_id": "5983297886127922993",
+    "model_id": "5379637200428228088",
+    "telegram_document_id": "5379637200428228088",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-TGq1FDOvBQ7Tzh5yve5-RgAAL4XQACiE-oSi0GlGWiNQ-2HgQ"
+  },
+  {
+    "name": "choco_dream",
+    "rarity_percent": 1.5,
+    "tgs_path": "models/homemade_cake/choco_dream.tgs",
+    "webp_path": "models/homemade_cake/choco_dream.webp",
+    "custom_emoji_id": "5983424226885902958",
+    "model_id": "5379641551230099137",
+    "telegram_document_id": "5379641551230099137",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-SEEmvJnWdFWv__J9s4l4m9AALBXgACfVOoSpByF8_hhFCgHgQ"
+  },
+  {
+    "name": "tender_peach",
+    "rarity_percent": 1.5,
+    "tgs_path": "models/homemade_cake/tender_peach.tgs",
+    "webp_path": "models/homemade_cake/tender_peach.webp",
+    "custom_emoji_id": "5985434327415005849",
+    "model_id": "5379673260973647142",
+    "telegram_document_id": "5379673260973647142",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-REKc6LSdbssgNIBwO7n099AAImZQACVHCoSkEYXsg-O_-UHgQ"
+  },
+  {
+    "name": "lil_princess",
+    "rarity_percent": 1.5,
+    "tgs_path": "models/homemade_cake/lil_princess.tgs",
+    "webp_path": "models/homemade_cake/lil_princess.webp",
+    "custom_emoji_id": "5983578454866535176",
+    "model_id": "5379730585902143461",
+    "telegram_document_id": "5379730585902143461",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-Sbytn6v49APEEAAW_h7Tx7ewAC5VcAAnekqErhqiVhf_jYiB4E"
+  },
+  {
+    "name": "vanilla_sky",
+    "rarity_percent": 1.5,
+    "tgs_path": "models/homemade_cake/vanilla_sky.tgs",
+    "webp_path": "models/homemade_cake/vanilla_sky.webp",
+    "custom_emoji_id": "5985629207261094212",
+    "model_id": "5379737402015245292",
+    "telegram_document_id": "5379737402015245292",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-ShqUAGRZ17c4wPeZ-3BOGvAALsYwACqqqoSonYm_7eQ-2OHgQ"
+  },
+  {
+    "name": "red_layer",
+    "rarity_percent": 1.5,
+    "tgs_path": "models/homemade_cake/red_layer.tgs",
+    "webp_path": "models/homemade_cake/red_layer.webp",
+    "custom_emoji_id": "5983266734730125728",
+    "model_id": "5379756686418402175",
+    "telegram_document_id": "5379756686418402175",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-RCLrly6TZtSfKobit3kwtoAAJ_WwACNLyoSnjOag1QBtFEHgQ"
+  },
+  {
+    "name": "cinnamon",
+    "rarity_percent": 1.5,
+    "tgs_path": "models/homemade_cake/cinnamon.tgs",
+    "webp_path": "models/homemade_cake/cinnamon.webp",
+    "custom_emoji_id": "5985520200991120381",
+    "model_id": "5379800529444557281",
+    "telegram_document_id": "5379800529444557281",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-S34lypBXPIC15oppKWsPfDAALhUQACFOSoSn3ScXYyPG8THgQ"
+  },
+  {
+    "name": "nutty_joy",
+    "rarity_percent": 1.5,
+    "tgs_path": "models/homemade_cake/nutty_joy.tgs",
+    "webp_path": "models/homemade_cake/nutty_joy.webp",
+    "custom_emoji_id": "5983160202361315834",
+    "model_id": "5379838007329187884",
+    "telegram_document_id": "5379838007329187884",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-Rr5YW8sl-n6PC2ehQ8BitDAAIsaAACKgapShgl3Lq8HvqQHgQ"
+  },
+  {
+    "name": "midsummer",
+    "rarity_percent": 1.0,
+    "tgs_path": "models/homemade_cake/midsummer.tgs",
+    "webp_path": "models/homemade_cake/midsummer.webp",
+    "custom_emoji_id": "5985619187102393041",
+    "model_id": "5379910837089625876",
+    "telegram_document_id": "5379910837089625876",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-QuSpH2d_DUutYos9RyhnOAAAIUZwACZ0ipSh99Hb6QsxLkHgQ"
+  },
+  {
+    "name": "chocolate",
+    "rarity_percent": 1.5,
+    "tgs_path": "models/homemade_cake/chocolate.tgs",
+    "webp_path": "models/homemade_cake/chocolate.webp",
+    "custom_emoji_id": "5983118811761484912",
+    "model_id": "5379927076360969946",
+    "telegram_document_id": "5379927076360969946",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-Tw2f7fWTEoQdZv1jTXS_dWAALaXgACLFepSojCdI6vnuUIHgQ"
+  },
+  {
+    "name": "tropical_mist",
+    "rarity_percent": 1.5,
+    "tgs_path": "models/homemade_cake/tropical_mist.tgs",
+    "webp_path": "models/homemade_cake/tropical_mist.webp",
+    "custom_emoji_id": "5983448751149163325",
+    "model_id": "5380006705054640042",
+    "telegram_document_id": "5380006705054640042",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-RvF7ysVL0fUSZY7OIVoBvsAAKqZwACmJ-pSjVoGYvcGyiFHgQ"
+  },
+  {
+    "name": "opera_cake",
+    "rarity_percent": 1.5,
+    "tgs_path": "models/homemade_cake/opera_cake.tgs",
+    "webp_path": "models/homemade_cake/opera_cake.webp",
+    "custom_emoji_id": "5983123055189171781",
+    "model_id": "5393104156284184467",
+    "telegram_document_id": "5393104156284184467",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-Q0gTrd7D4txyYP5tsvdNzRAAKTZwACqCfYSpDIbdefc6OMHgQ"
+  },
+  {
+    "name": "carrot_cake",
+    "rarity_percent": 1.5,
+    "tgs_path": "models/homemade_cake/carrot_cake.tgs",
+    "webp_path": "models/homemade_cake/carrot_cake.webp",
+    "custom_emoji_id": "5983051728667287389",
+    "model_id": "5393328804548603155",
+    "telegram_document_id": "5393328804548603155",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-SlWc-9D2K-C7JPOW0mFLn-AAITbQAC-fPYSuLtRLpfs9fhHgQ"
+  },
+  {
+    "name": "caramel_joy",
+    "rarity_percent": 1.5,
+    "tgs_path": "models/homemade_cake/caramel_joy.tgs",
+    "webp_path": "models/homemade_cake/caramel_joy.webp",
+    "custom_emoji_id": "5983459308178775965",
+    "model_id": "5393421910849643770",
+    "telegram_document_id": "5393421910849643770",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-S7VWaGuVD66OHzQsO-3tbzAAL6ZAACp0jZSiXQDutQCax7HgQ"
+  },
+  {
+    "name": "spring_bloom",
+    "rarity_percent": 1.5,
+    "tgs_path": "models/homemade_cake/spring_bloom.tgs",
+    "webp_path": "models/homemade_cake/spring_bloom.webp",
+    "custom_emoji_id": "5983524252379259400",
+    "model_id": "5393497300410589377",
+    "telegram_document_id": "5393497300410589377",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-R9y8y8Coi4QZGpexrvie0hAALBYAACOI3ZShxvTuiMeqUJHgQ"
+  },
+  {
+    "name": "meringue",
+    "rarity_percent": 1.5,
+    "tgs_path": "models/homemade_cake/meringue.tgs",
+    "webp_path": "models/homemade_cake/meringue.webp",
+    "custom_emoji_id": "5983045097237782951",
+    "model_id": "5395828552824283174",
+    "telegram_document_id": "5395828552824283174",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-TuoVPstSaaIJqkTlDnDUMmAAImYAACe9XhSm0jIUhXByfJHgQ"
+  },
+  {
+    "name": "luigi_cake",
+    "rarity_percent": 0.5,
+    "tgs_path": "models/homemade_cake/luigi_cake.tgs",
+    "webp_path": "models/homemade_cake/luigi_cake.webp",
+    "custom_emoji_id": "5983298715056612806",
+    "model_id": "5415620870225815386",
+    "telegram_document_id": "5415620870225815386",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-Ri8xrU7A04iQv47uk0dzfHAAJaZwACfSYoSyUAAXhFdPoUkR4E"
+  },
+  {
+    "name": "cocoa_cloud",
+    "rarity_percent": 1.0,
+    "tgs_path": "models/homemade_cake/cocoa_cloud.tgs",
+    "webp_path": "models/homemade_cake/cocoa_cloud.webp",
+    "custom_emoji_id": "5983402034789883650",
+    "model_id": "5415627140878065104",
+    "telegram_document_id": "5415627140878065104",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-TDLWJFRZ4qaAJXOZVu9s7_AALQXQACMSwoS2CySL_zd8lIHgQ"
+  },
+  {
+    "name": "cheesecake",
+    "rarity_percent": 0.5,
+    "tgs_path": "models/homemade_cake/cheesecake.tgs",
+    "webp_path": "models/homemade_cake/cheesecake.webp",
+    "custom_emoji_id": "5983162727802084720",
+    "model_id": "5415649436053299927",
+    "telegram_document_id": "5415649436053299927",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-S3zBGRm0uHTGnhxJMZ5UxKAALXYgACeEAoS6FNkDLAA5xdHgQ"
+  },
+  {
+    "name": "red_velvet",
+    "rarity_percent": 0.5,
+    "tgs_path": "models/homemade_cake/red_velvet.tgs",
+    "webp_path": "models/homemade_cake/red_velvet.webp",
+    "custom_emoji_id": "5985311388271124163",
+    "model_id": "5415699897624060705",
+    "telegram_document_id": "5415699897624060705",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-RGgybpT05iW4GW3Itxk7ZDAAIhYwACXW4oS1D_dMLlke0DHgQ"
+  },
+  {
+    "name": "frosty",
+    "rarity_percent": 0.2,
+    "tgs_path": "models/homemade_cake/frosty.tgs",
+    "webp_path": "models/homemade_cake/frosty.webp",
+    "custom_emoji_id": "5983425940577853130",
+    "model_id": "5415718400343171006",
+    "telegram_document_id": "5415718400343171006",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-T0V_wwNt4lyCBf1Xu9-ZU8AAK-XwACMX8oS_j-DN9nzkruHgQ"
+  },
+  {
+    "name": "candy_cane",
+    "rarity_percent": 0.2,
+    "tgs_path": "models/homemade_cake/candy_cane.tgs",
+    "webp_path": "models/homemade_cake/candy_cane.webp",
+    "custom_emoji_id": "5985504953857220186",
+    "model_id": "5415788481324538964",
+    "telegram_document_id": "5415788481324538964",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-Rtj3hc83l9H9-JzX7Fdq8gAAJUXAAC7r4oS5AlU6hnY6kjHgQ"
+  },
+  {
+    "name": "sand_castle",
+    "rarity_percent": 0.5,
+    "tgs_path": "models/homemade_cake/sand_castle.tgs",
+    "webp_path": "models/homemade_cake/sand_castle.webp",
+    "custom_emoji_id": "5983379335887724078",
+    "model_id": "5415823704351333277",
+    "telegram_document_id": "5415823704351333277",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-S_F_aoRp9D0ag0Q0Z_e-b4AAKdWwAC994oS1rvtLAnGe-dHgQ"
+  },
+  {
+    "name": "volcano",
+    "rarity_percent": 0.2,
+    "tgs_path": "models/homemade_cake/volcano.tgs",
+    "webp_path": "models/homemade_cake/volcano.webp",
+    "custom_emoji_id": "5985682847107654189",
+    "model_id": "5415830756687636125",
+    "telegram_document_id": "5415830756687636125",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-TEdhRzOjIqRtm0UyV1bH-2AAKdZgACYeUoS04HN9qa7F2sHgQ"
+  },
+  {
+    "name": "interstellar",
+    "rarity_percent": 0.2,
+    "tgs_path": "models/homemade_cake/interstellar.tgs",
+    "webp_path": "models/homemade_cake/interstellar.webp",
+    "custom_emoji_id": "5983217827937528260",
+    "model_id": "5415862741309090732",
+    "telegram_document_id": "5415862741309090732",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-TZmuBReRjmblFNMSt-km_WAAKsawACeAIpS4t-tiuhKl4kHgQ"
+  },
+  {
+    "name": "naughty",
+    "rarity_percent": 0.5,
+    "tgs_path": "models/homemade_cake/naughty.tgs",
+    "webp_path": "models/homemade_cake/naughty.webp",
+    "custom_emoji_id": "5983250061667083092",
+    "model_id": "5415870253206887807",
+    "telegram_document_id": "5415870253206887807",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-TQf8X9rMemhDRMmcwQCDylAAJ_XQACTQkpSyJuINImYEI5HgQ"
+  },
+  {
+    "name": "berry_сrown",
+    "rarity_percent": 0.5,
+    "tgs_path": "models/homemade_cake/berry_сrown.tgs",
+    "webp_path": "models/homemade_cake/berry_сrown.webp",
+    "custom_emoji_id": "5985718211868367459",
+    "model_id": "5415900494071619314",
+    "telegram_document_id": "5415900494071619314",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-TrueQUEunUT_C7GpvT2wZbAALyXgACziQpS7FRloGbPPYQHgQ"
+  },
+  {
+    "name": "sprinkles",
+    "rarity_percent": 1.0,
+    "tgs_path": "models/homemade_cake/sprinkles.tgs",
+    "webp_path": "models/homemade_cake/sprinkles.webp",
+    "custom_emoji_id": "5983098298997678091",
+    "model_id": "5415905678097145162",
+    "telegram_document_id": "5415905678097145162",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-RD55CSPop4V7LesFMoJiZxAAJKXQAChSkpS2Pk00kkATIKHgQ"
+  },
+  {
+    "name": "rainbow_glow",
+    "rarity_percent": 0.5,
+    "tgs_path": "models/homemade_cake/rainbow_glow.tgs",
+    "webp_path": "models/homemade_cake/rainbow_glow.webp",
+    "custom_emoji_id": "5985601891269091624",
+    "model_id": "5415954572004843455",
+    "telegram_document_id": "5415954572004843455",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-Ta_ZhQ-6buJRG3N7CdjbyOAAK_XwAC_VUpS2RpVllrS5POHgQ"
+  },
+  {
+    "name": "strawberry",
+    "rarity_percent": 0.5,
+    "tgs_path": "models/homemade_cake/strawberry.tgs",
+    "webp_path": "models/homemade_cake/strawberry.webp",
+    "custom_emoji_id": "5983294677787353058",
+    "model_id": "5415973749033821996",
+    "telegram_document_id": "5415973749033821996",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-TkvbGCuNOvw282Dc7rdmT3AAIsZwACbmcpS6AvMLKYhtqvHgQ"
+  },
+  {
+    "name": "jellycious",
+    "rarity_percent": 0.5,
+    "tgs_path": "models/homemade_cake/jellycious.tgs",
+    "webp_path": "models/homemade_cake/jellycious.webp",
+    "custom_emoji_id": "5983043632653934208",
+    "model_id": "5416061130143457570",
+    "telegram_document_id": "5416061130143457570",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-QavA2RFa0LUBQehDh_EDZFAAIiYQAC57YpS5Pl7k00GPIWHgQ"
+  },
+  {
+    "name": "jam_layer",
+    "rarity_percent": 1.0,
+    "tgs_path": "models/homemade_cake/jam_layer.tgs",
+    "webp_path": "models/homemade_cake/jam_layer.webp",
+    "custom_emoji_id": "5985576301853941551",
+    "model_id": "5416088940056700153",
+    "telegram_document_id": "5416088940056700153",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-RCnkM2VwmwfmxFHAqZk_v6AAL5ZAACMtApSx8yu-URx4x6HgQ"
+  },
+  {
+    "name": "noir_night",
+    "rarity_percent": 1.0,
+    "tgs_path": "models/homemade_cake/noir_night.tgs",
+    "webp_path": "models/homemade_cake/noir_night.webp",
+    "custom_emoji_id": "5983155422062715314",
+    "model_id": "5416092891426613532",
+    "telegram_document_id": "5416092891426613532",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-TxO4LckBzd1qV4sThYWu0-AAIcaQACytMpS4ZnxPQJWmWsHgQ"
+  },
+  {
+    "name": "meadow",
+    "rarity_percent": 0.5,
+    "tgs_path": "models/homemade_cake/meadow.tgs",
+    "webp_path": "models/homemade_cake/meadow.webp",
+    "custom_emoji_id": "5985498464161636287",
+    "model_id": "5417838945956292829",
+    "telegram_document_id": "5417838945956292829",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-RiG2RTRJ0TQl8wkIavPIDlAALdaAAC0QcwS7o6K3QzmvlcHgQ"
+  },
+  {
+    "name": "fondant_fancy",
+    "rarity_percent": 1.0,
+    "tgs_path": "models/homemade_cake/fondant_fancy.tgs",
+    "webp_path": "models/homemade_cake/fondant_fancy.webp",
+    "custom_emoji_id": "5983113859664191413",
+    "model_id": "5417936166836003480",
+    "telegram_document_id": "5417936166836003480",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-TsBVwgkG2ys-xCFaQdPPIUAAKYYgACPWAwS85Pdk2hfGeLHgQ"
+  },
+  {
+    "name": "mario_cake",
+    "rarity_percent": 0.5,
+    "tgs_path": "models/homemade_cake/mario_cake.tgs",
+    "webp_path": "models/homemade_cake/mario_cake.webp",
+    "custom_emoji_id": "5985624113429880237",
+    "model_id": "5417948574996521531",
+    "telegram_document_id": "5417948574996521531",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-QrHvhDcCuLubARLg2NFP0vAAI7YgAChmswSzp_RR6GYK3HHgQ"
+  },
+  {
+    "name": "sugar_bows",
+    "rarity_percent": 0.5,
+    "tgs_path": "models/homemade_cake/sugar_bows.tgs",
+    "webp_path": "models/homemade_cake/sugar_bows.webp",
+    "custom_emoji_id": "5985617537834949837",
+    "model_id": "5417963916619702759",
+    "telegram_document_id": "5417963916619702759",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-T51lbXrYa78-hk8H5zC7tiAALnYQACenkwS9TG5PpwS3qKHgQ"
+  },
+  {
+    "name": "birthday",
+    "rarity_percent": 0.2,
+    "tgs_path": "models/homemade_cake/birthday.tgs",
+    "webp_path": "models/homemade_cake/birthday.webp",
+    "custom_emoji_id": "5983541342054131004",
+    "model_id": "5417987856767410078",
+    "telegram_document_id": "5417987856767410078",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-QJsKZSFg-OcEKF_T4VfBP3AAKeXwACQI8wSyaLewyTvBe6HgQ"
+  },
+  {
+    "name": "telegram",
+    "rarity_percent": 0.5,
+    "tgs_path": "models/homemade_cake/telegram.tgs",
+    "webp_path": "models/homemade_cake/telegram.webp",
+    "custom_emoji_id": "5983487118092017247",
+    "model_id": "5417990523942101179",
+    "telegram_document_id": "5417990523942101179",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-Rfptu1ICdo5hZHAAFp2BEtpQACu2AAAq2RMEuxHMWHuLL0wR4E"
+  },
+  {
+    "name": "jelly_fantasy",
+    "rarity_percent": 0.5,
+    "tgs_path": "models/homemade_cake/jelly_fantasy.tgs",
+    "webp_path": "models/homemade_cake/jelly_fantasy.webp",
+    "custom_emoji_id": "5983553745919681783",
+    "model_id": "5418019467726708971",
+    "telegram_document_id": "5418019467726708971",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-TGIo4tX9MJyPjQHhQnUucOAALrYAADrDBLKSWORYKAAbUeBA"
+  },
+  {
+    "name": "diamond",
+    "rarity_percent": 0.5,
+    "tgs_path": "models/homemade_cake/diamond.tgs",
+    "webp_path": "models/homemade_cake/diamond.webp",
+    "custom_emoji_id": "5985528696436432759",
+    "model_id": "5418037188761771634",
+    "telegram_document_id": "5418037188761771634",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-R3afbXy5ZbaH9UouVvQ5v4AAJyXgACHrwwS_QlUVPHamXKHgQ"
+  },
+  {
+    "name": "valentine",
+    "rarity_percent": 0.5,
+    "tgs_path": "models/homemade_cake/valentine.tgs",
+    "webp_path": "models/homemade_cake/valentine.webp",
+    "custom_emoji_id": "5983052321372775878",
+    "model_id": "5418087908030571070",
+    "telegram_document_id": "5418087908030571070",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-RjRtdtudXth4JiuUylv5ZJAAI-YgACP-owS_t4j55AZWYZHgQ"
+  },
+  {
+    "name": "fire_blast",
+    "rarity_percent": 0.2,
+    "tgs_path": "models/homemade_cake/fire_blast.tgs",
+    "webp_path": "models/homemade_cake/fire_blast.webp",
+    "custom_emoji_id": "5983494166133350069",
+    "model_id": "5418200285849874319",
+    "telegram_document_id": "5418200285849874319",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-Tg_rCRam4fTJVTVsjQ0PdrAAKPbwACdFAxS3Ax9IPdk6i0HgQ"
+  },
+  {
+    "name": "cold_heaven",
+    "rarity_percent": 1.5,
+    "tgs_path": "models/homemade_cake/cold_heaven.tgs",
+    "webp_path": "models/homemade_cake/cold_heaven.webp",
+    "custom_emoji_id": "5985652580473118090",
+    "model_id": "5418246452453333981",
+    "telegram_document_id": "5418246452453333981",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-T05Nf9xAi9OYxIbcPuaic6AALdWwACcXoxS304zRylppbiHgQ"
+  },
+  {
+    "name": "candy_parade",
+    "rarity_percent": 1.5,
+    "tgs_path": "models/homemade_cake/candy_parade.tgs",
+    "webp_path": "models/homemade_cake/candy_parade.webp",
+    "custom_emoji_id": "5983178073720234087",
+    "model_id": "5418272900861944282",
+    "telegram_document_id": "5418272900861944282",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-Sntq-ewyDs39e1wL9iRiycAALaYQACf5IxS_0Rbv3batzYHgQ"
+  },
+  {
+    "name": "toxicake",
+    "rarity_percent": 0.2,
+    "tgs_path": "models/homemade_cake/toxicake.tgs",
+    "webp_path": "models/homemade_cake/toxicake.webp",
+    "custom_emoji_id": "5983544365711105529",
+    "model_id": "5418274734812981149",
+    "telegram_document_id": "5418274734812981149",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-RNy2oqPuLPJhX46vzaumc-AAKdZwACKpQxSxovWxJw2e0mHgQ"
+  },
+  {
+    "name": "frosted_mint",
+    "rarity_percent": 1.5,
+    "tgs_path": "models/homemade_cake/frosted_mint.tgs",
+    "webp_path": "models/homemade_cake/frosted_mint.webp",
+    "custom_emoji_id": "5983249614990484340",
+    "model_id": "5418299911911269895",
+    "telegram_document_id": "5418299911911269895",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-QZYVut3CDtUCMlv8IzwdenAAIHZgACEKsxSyUtFNodUzjzHgQ"
+  },
+  {
+    "name": "pastel",
+    "rarity_percent": 1.5,
+    "tgs_path": "models/homemade_cake/pastel.tgs",
+    "webp_path": "models/homemade_cake/pastel.webp",
+    "custom_emoji_id": "5983511191383713075",
+    "model_id": "5420108234876805460",
+    "telegram_document_id": "5420108234876805460",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-Raqa2-KA9lrGKoWh0Xij7dAAJUYQACuRc4S9kBFDZmR3sDHgQ"
+  },
+  {
+    "name": "velvet_cocoa",
+    "rarity_percent": 1.5,
+    "tgs_path": "models/homemade_cake/velvet_cocoa.tgs",
+    "webp_path": "models/homemade_cake/velvet_cocoa.webp",
+    "custom_emoji_id": "5983087750557999195",
+    "model_id": "5420148281151872463",
+    "telegram_document_id": "5420148281151872463",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-TY3zTyoY33ivFcyxqBVZaxAALPXQACJTw4S05zp9OVagVlHgQ"
+  },
+  {
+    "name": "angel_cake",
+    "rarity_percent": 1.5,
+    "tgs_path": "models/homemade_cake/angel_cake.tgs",
+    "webp_path": "models/homemade_cake/angel_cake.webp",
+    "custom_emoji_id": "5983039200247685018",
+    "model_id": "5420155973438298900",
+    "telegram_document_id": "5420155973438298900",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-Th9W_zKbroQ5H4K4a8CSyNAAIUWwACJEM4S34lzreK6EuYHgQ"
+  },
+  {
+    "name": "french_yogurt",
+    "rarity_percent": 1.5,
+    "tgs_path": "models/homemade_cake/french_yogurt.tgs",
+    "webp_path": "models/homemade_cake/french_yogurt.webp",
+    "custom_emoji_id": "5983198367440708851",
+    "model_id": "5420192231552212025",
+    "telegram_document_id": "5420192231552212025",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-RgZvREkc-rCD5bEBAGv1lyAAI5XAACHmQ4S29Pv_qioS09HgQ"
+  },
+  {
+    "name": "sponge_cake",
+    "rarity_percent": 1.5,
+    "tgs_path": "models/homemade_cake/sponge_cake.tgs",
+    "webp_path": "models/homemade_cake/sponge_cake.webp",
+    "custom_emoji_id": "5983545319193846114",
+    "model_id": "5420198021168129274",
+    "telegram_document_id": "5420198021168129274",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-SbRwVlJqnY6s0EKx8xpqQKAAL6ZAACYmk4S8t8WVk0WxeyHgQ"
+  },
+  {
+    "name": "pumpkin_pie",
+    "rarity_percent": 1.5,
+    "tgs_path": "models/homemade_cake/pumpkin_pie.tgs",
+    "webp_path": "models/homemade_cake/pumpkin_pie.webp",
+    "custom_emoji_id": "5985695281037977096",
+    "model_id": "5420210227465184551",
+    "telegram_document_id": "5420210227465184551",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-SAP2zjuzzTn9vIo-gHNKu5AAInZQACfHQ4SzO_OWI4cEibHgQ"
+  },
+  {
+    "name": "frosty_mocha",
+    "rarity_percent": 1.5,
+    "tgs_path": "models/homemade_cake/frosty_mocha.tgs",
+    "webp_path": "models/homemade_cake/frosty_mocha.webp",
+    "custom_emoji_id": "5985289054441185318",
+    "model_id": "5420231861215454649",
+    "telegram_document_id": "5420231861215454649",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-SW5_E-pdgIMB-dLYERnJy1AAK5ZQACKYg4S9W9rusPhf8RHgQ"
+  },
+  {
+    "name": "pistachio_sky",
+    "rarity_percent": 1.5,
+    "tgs_path": "models/homemade_cake/pistachio_sky.tgs",
+    "webp_path": "models/homemade_cake/pistachio_sky.webp",
+    "custom_emoji_id": "5983354390717669539",
+    "model_id": "5420233974339364195",
+    "telegram_document_id": "5420233974339364195",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-RPXaIZdnpOP6-5TXhjc8x-AAJjZQACFYo4S_o83RATp4SyHgQ"
+  },
+  {
+    "name": "lilac_slice",
+    "rarity_percent": 1.5,
+    "tgs_path": "models/homemade_cake/lilac_slice.tgs",
+    "webp_path": "models/homemade_cake/lilac_slice.webp",
+    "custom_emoji_id": "5985510322566340200",
+    "model_id": "5420279990618976210",
+    "telegram_document_id": "5420279990618976210",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-R97-ZC3R9OrrkCyOcF1ObAAALSbwAC77M4S88IdW3Xqz3vHgQ"
+  },
+  {
+    "name": "rosy_frost",
+    "rarity_percent": 1.5,
+    "tgs_path": "models/homemade_cake/rosy_frost.tgs",
+    "webp_path": "models/homemade_cake/rosy_frost.webp",
+    "custom_emoji_id": "5983446732514533890",
+    "model_id": "5420321651801745156",
+    "telegram_document_id": "5420321651801745156",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-QX-4HsaxvED9VzBGGQXs1BAAIEZwAC09k4SzPbbqaRO_mKHgQ"
+  },
+  {
+    "name": "sweet_bite",
+    "rarity_percent": 1.5,
+    "tgs_path": "models/homemade_cake/sweet_bite.tgs",
+    "webp_path": "models/homemade_cake/sweet_bite.webp",
+    "custom_emoji_id": "5983118171811356632",
+    "model_id": "5420338651282302360",
+    "telegram_document_id": "5420338651282302360",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-Siv1MLy5vacMd-vS4IFr73AAKYZQACSek4S_RNNGBGRM1RHgQ"
+  },
+  {
+    "name": "lemon_mint",
+    "rarity_percent": 1.5,
+    "tgs_path": "models/homemade_cake/lemon_mint.tgs",
+    "webp_path": "models/homemade_cake/lemon_mint.webp",
+    "custom_emoji_id": "5983475766493454442",
+    "model_id": "5420375811339346770",
+    "telegram_document_id": "5420375811339346770",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-Qq-uws3r1sTLyD5MKiwXpkAAJSYwACFQs5S-Ec7Z2lwNVCHgQ"
+  },
+  {
+    "name": "golden_hour",
+    "rarity_percent": 1.5,
+    "tgs_path": "models/homemade_cake/golden_hour.tgs",
+    "webp_path": "models/homemade_cake/golden_hour.webp",
+    "custom_emoji_id": "5983556825411230428",
+    "model_id": "5420468891870586289",
+    "telegram_document_id": "5420468891870586289",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-QNynO0SJbHA_ZW4Z1Ycyk6AAKxZQACvV85S40nXK7ohie7HgQ"
+  },
+  {
+    "name": "sweet_dawn",
+    "rarity_percent": 1.5,
+    "tgs_path": "models/homemade_cake/sweet_dawn.tgs",
+    "webp_path": "models/homemade_cake/sweet_dawn.webp",
+    "custom_emoji_id": "5983311007253012042",
+    "model_id": "5420480617131302631",
+    "telegram_document_id": "5420480617131302631",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-Qfk0ubFmMVTqiXzK-zW3I7AALnXgACZ2o5S0AWLYty6BqZHgQ"
+  },
+  {
+    "name": "fantasy",
+    "rarity_percent": 1.5,
+    "tgs_path": "models/homemade_cake/fantasy.tgs",
+    "webp_path": "models/homemade_cake/fantasy.webp",
+    "custom_emoji_id": "5983345461480660670",
+    "model_id": "5420514130761115006",
+    "telegram_document_id": "5420514130761115006",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-Sjb5Cn5xCftv9FDcbCOVVGAAJ-ZQAC4og5SxtPoHQnuTHUHgQ"
+  },
+  {
+    "name": "mint_kiss",
+    "rarity_percent": 1.5,
+    "tgs_path": "models/homemade_cake/mint_kiss.tgs",
+    "webp_path": "models/homemade_cake/mint_kiss.webp",
+    "custom_emoji_id": "5983229669162359763",
+    "model_id": "5420529884701155456",
+    "telegram_document_id": "5420529884701155456",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-QptIl8XHK5GjHfrq-SIlZdAAKAYAACNpc5S6Fkh7S5q4-vHgQ"
+  },
+  {
+    "name": "lilac_splash",
+    "rarity_percent": 1.5,
+    "tgs_path": "models/homemade_cake/lilac_splash.tgs",
+    "webp_path": "models/homemade_cake/lilac_splash.webp",
+    "custom_emoji_id": "5985665396655529362",
+    "model_id": "5420543963603953073",
+    "telegram_document_id": "5420543963603953073",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-RhcrkZcFo1D09GXBAdC1TbAAKxZQACBKQ5S9sihtJCyHwHHgQ"
+  },
+  {
+    "name": "choco_twist",
+    "rarity_percent": 1.5,
+    "tgs_path": "models/homemade_cake/choco_twist.tgs",
+    "webp_path": "models/homemade_cake/choco_twist.webp",
+    "custom_emoji_id": "5983137524933992536",
+    "model_id": "5420576755679258093",
+    "telegram_document_id": "5420576755679258093",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-TIg2yl0YtejU7llin27AGnAALtZQAC18E5SzjuDyhWOLYLHgQ"
+  },
+  {
+    "name": "pink_velvet",
+    "rarity_percent": 1.5,
+    "tgs_path": "models/homemade_cake/pink_velvet.tgs",
+    "webp_path": "models/homemade_cake/pink_velvet.webp",
+    "custom_emoji_id": "5983166331279646476",
+    "model_id": "5420578022694609686",
+    "telegram_document_id": "5420578022694609686",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-QvoDbKBkxg0-CLITdbB7XEAAIWYwAC_sI5S6HxS-X4ddSeHgQ"
+  },
+  {
+    "name": "сitrus_matcha",
+    "rarity_percent": 1.5,
+    "tgs_path": "models/homemade_cake/сitrus_matcha.tgs",
+    "webp_path": "models/homemade_cake/сitrus_matcha.webp",
+    "custom_emoji_id": "5985491124062527880",
+    "model_id": "5420584177382745821",
+    "telegram_document_id": "5420584177382745821",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-Qf39sD8qkWjo5mXFxIzvtjAALdZgACl8g5Sz814IHzZL1qHgQ"
+  },
+  {
+    "name": "pistachio",
+    "rarity_percent": 1.5,
+    "tgs_path": "models/homemade_cake/pistachio.tgs",
+    "webp_path": "models/homemade_cake/pistachio.webp",
+    "custom_emoji_id": "5983107769400565248",
+    "model_id": "5420584804447968646",
+    "telegram_document_id": "5420584804447968646",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-SG0r0Gorr1SCvsyQ7CMo1FAAKGXQACKck5S37Di37f3Cq1HgQ"
+  },
+  {
+    "name": "blush",
+    "rarity_percent": 1.5,
+    "tgs_path": "models/homemade_cake/blush.tgs",
+    "webp_path": "models/homemade_cake/blush.webp",
+    "custom_emoji_id": "5983395343230836859",
+    "model_id": "5420605218427529559",
+    "telegram_document_id": "5420605218427529559",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-QN8714bmTv3PiECHEUWbrYAAJXaQACuts5Sw4AAacFzVToNR4E"
+  },
+  {
+    "name": "peachy_bloom",
+    "rarity_percent": 1.5,
+    "tgs_path": "models/homemade_cake/peachy_bloom.tgs",
+    "webp_path": "models/homemade_cake/peachy_bloom.webp",
+    "custom_emoji_id": "5983323144830591407",
+    "model_id": "5420609861287176337",
+    "telegram_document_id": "5420609861287176337",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-TKeC8artPt4YI93BIBJ883AAKRaAAC8985S5e9R7Bh9ouuHgQ"
+  },
+  {
+    "name": "mellow_gold",
+    "rarity_percent": 1.5,
+    "tgs_path": "models/homemade_cake/mellow_gold.tgs",
+    "webp_path": "models/homemade_cake/mellow_gold.webp",
+    "custom_emoji_id": "5985590964872290209",
+    "model_id": "5420616698875109527",
+    "telegram_document_id": "5420616698875109527",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-Q36IlVtSMsoAEXX6nFZQ13AAKXYAACK-Y5S4OSh4_TVV4sHgQ"
+  },
+  {
+    "name": "cotton_candy",
+    "rarity_percent": 1.0,
+    "tgs_path": "models/homemade_cake/cotton_candy.tgs",
+    "webp_path": "models/homemade_cake/cotton_candy.webp",
+    "custom_emoji_id": "5983323260794708144",
+    "model_id": "5426879658840843206",
+    "telegram_document_id": "5426879658840843206",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-RYNtJoMzem8zUxYL1FNf6YAALGYwACTCZQS-yS8KiA8hSpHgQ"
+  },
+  {
+    "name": "cream_pie",
+    "rarity_percent": 0.5,
+    "tgs_path": "models/homemade_cake/cream_pie.tgs",
+    "webp_path": "models/homemade_cake/cream_pie.webp",
+    "custom_emoji_id": "5985593644931881746",
+    "model_id": "5426931640830025217",
+    "telegram_document_id": "5426931640830025217",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-T2Ku0-IDuF41L-p1QGyJ9mAAIBXgACk1VQS3daxXhDnbc8HgQ"
+  },
+  {
+    "name": "candy_candle",
+    "rarity_percent": 1.0,
+    "tgs_path": "models/homemade_cake/candy_candle.tgs",
+    "webp_path": "models/homemade_cake/candy_candle.webp",
+    "custom_emoji_id": "5985782657852644818",
+    "model_id": "5427056581428666802",
+    "telegram_document_id": "5427056581428666802",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-TjQZWd78rOcPylSc3P_lRZAAKyYQACNcdQS0oYS5x2leYJHgQ"
+  },
+  {
+    "name": "pink_whirl",
+    "rarity_percent": 1.0,
+    "tgs_path": "models/homemade_cake/pink_whirl.tgs",
+    "webp_path": "models/homemade_cake/pink_whirl.webp",
+    "custom_emoji_id": "5983381187018629597",
+    "model_id": "5427076711940384574",
+    "telegram_document_id": "5427076711940384574",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-Skq8PLaQhpCxhN9LuxbTGNAAI-ZwAChNlQS7ZuuYw0sYH1HgQ"
+  },
+  {
+    "name": "сhoco_сhips",
+    "rarity_percent": 1.0,
+    "tgs_path": "models/homemade_cake/сhoco_сhips.tgs",
+    "webp_path": "models/homemade_cake/сhoco_сhips.webp",
+    "custom_emoji_id": "5983350581081678359",
+    "model_id": "5427113897767232215",
+    "telegram_document_id": "5427113897767232215",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-RiY-PWG8Tphp3OkUzcKgMuAALXYgACVvtQS7rtInr4mf-aHgQ"
+  },
+  {
+    "name": "red_pearl",
+    "rarity_percent": 0.5,
+    "tgs_path": "models/homemade_cake/red_pearl.tgs",
+    "webp_path": "models/homemade_cake/red_pearl.webp",
+    "custom_emoji_id": "5983056736599154091",
+    "model_id": "5427255627393035667",
+    "telegram_document_id": "5427255627393035667",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-QDGTTMt5-02S1DYH8gSVAWAAKTbQACPXxRS_XzYVg0AoGfHgQ"
+  },
+  {
+    "name": "sweet__lilac",
+    "rarity_percent": 0.5,
+    "tgs_path": "models/homemade_cake/sweet__lilac.tgs",
+    "webp_path": "models/homemade_cake/sweet__lilac.webp",
+    "custom_emoji_id": "5985535194721951808",
+    "model_id": "5429120330394263149",
+    "telegram_document_id": "5429120330394263149",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-TO-eNsHDpBE6uj43PSKc23AAJtXgACLRxYS8rY5fEEZ96iHgQ"
+  },
+  {
+    "name": "toffee",
+    "rarity_percent": 1.0,
+    "tgs_path": "models/homemade_cake/toffee.tgs",
+    "webp_path": "models/homemade_cake/toffee.webp",
+    "custom_emoji_id": "5983577381124710163",
+    "model_id": "5429121636064323757",
+    "telegram_document_id": "5429121636064323757",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-R6IOip4z0it4SRXwABKeSB6QACrWgAAl0dWEtSGJdS-DBL3x4E"
+  },
+  {
+    "name": "premium",
+    "rarity_percent": 0.5,
+    "tgs_path": "models/homemade_cake/premium.tgs",
+    "webp_path": "models/homemade_cake/premium.webp",
+    "custom_emoji_id": "5985408879733776044",
+    "model_id": "5429138270472661336",
+    "telegram_document_id": "5429138270472661336",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-QNyjHhTkqXW5gGkrYicz08AAJYaQACfixYSwij4CEMrnyAHgQ"
+  },
+  {
+    "name": "just_a_slice",
+    "rarity_percent": 0.5,
+    "tgs_path": "models/homemade_cake/just_a_slice.tgs",
+    "webp_path": "models/homemade_cake/just_a_slice.webp",
+    "custom_emoji_id": "5983592654028414277",
+    "model_id": "5429159955762536332",
+    "telegram_document_id": "5429159955762536332",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-REgeBTqcazMJBKkQNg9zfLAAKMXwACN0BYS2L3n7PJlVJZHgQ"
+  },
+  {
+    "name": "starry_sky",
+    "rarity_percent": 0.5,
+    "tgs_path": "models/homemade_cake/starry_sky.tgs",
+    "webp_path": "models/homemade_cake/starry_sky.webp",
+    "custom_emoji_id": "5985778319935676942",
+    "model_id": "5429163022369185009",
+    "telegram_document_id": "5429163022369185009",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-QHcyS_ugtJPiKba_pg9lVwAALxXAACAUNYS8yLSuj1dfHJHgQ"
+  },
+  {
+    "name": "it’s_my_party",
+    "rarity_percent": 1.0,
+    "tgs_path": "models/homemade_cake/it’s_my_party.tgs",
+    "webp_path": "models/homemade_cake/it’s_my_party.webp",
+    "custom_emoji_id": "5985833686359088869",
+    "model_id": "5429205886142803541",
+    "telegram_document_id": "5429205886142803541",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-QXfm48_qpCwObHbUzWVUT1AAJVbgAC_WlYSznaa8A-uIU6HgQ"
+  },
+  {
+    "name": "best_wishes",
+    "rarity_percent": 0.5,
+    "tgs_path": "models/homemade_cake/best_wishes.tgs",
+    "webp_path": "models/homemade_cake/best_wishes.webp",
+    "custom_emoji_id": "5983260395358397408",
+    "model_id": "5429239472787059412",
+    "telegram_document_id": "5429239472787059412",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-RL22Itsvs1E7XrdRb9S4jrAALUcgACiYhYS8ajN44Zzut2HgQ"
+  },
+  {
+    "name": "mistletoe",
+    "rarity_percent": 0.5,
+    "tgs_path": "models/homemade_cake/mistletoe.tgs",
+    "webp_path": "models/homemade_cake/mistletoe.webp",
+    "custom_emoji_id": "5983444065339842105",
+    "model_id": "5429250936054770297",
+    "telegram_document_id": "5429250936054770297",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-TidEbz10jx09jSSOl3FIjrAAJ5agAC9pJYS1CIgR4siHw0HgQ"
+  },
+  {
+    "name": "bonecake",
+    "rarity_percent": 0.2,
+    "tgs_path": "models/homemade_cake/bonecake.tgs",
+    "webp_path": "models/homemade_cake/bonecake.webp",
+    "custom_emoji_id": "5983164634767564247",
+    "model_id": "5429303626713556094",
+    "telegram_document_id": "5429303626713556094",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-SMbanU7pD6K4xpXSxPr1uXAAJ-ZAAC4sJYSwtZJusf1a7yHgQ"
+  },
+  {
+    "name": "blue_depth",
+    "rarity_percent": 0.2,
+    "tgs_path": "models/homemade_cake/blue_depth.tgs",
+    "webp_path": "models/homemade_cake/blue_depth.webp",
+    "custom_emoji_id": "5983289880308882782",
+    "model_id": "5429320707798491938",
+    "telegram_document_id": "5429320707798491938",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-TfmUkdG2fgA6nBcnR_1P-9AAIiYwACa9JYS4EX169symk1HgQ"
+  },
+  {
+    "name": "yours_only",
+    "rarity_percent": 0.5,
+    "tgs_path": "models/homemade_cake/yours_only.tgs",
+    "webp_path": "models/homemade_cake/yours_only.webp",
+    "custom_emoji_id": "5983438662270983001",
+    "model_id": "5429331818878886084",
+    "telegram_document_id": "5429331818878886084",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-RtxutURXAxaT6_L25nHEW6AALEYAAChtxYS616-TVD3ocNHgQ"
+  },
+  {
+    "name": "cherry_cake",
+    "rarity_percent": 0.5,
+    "tgs_path": "models/homemade_cake/cherry_cake.tgs",
+    "webp_path": "models/homemade_cake/cherry_cake.webp",
+    "custom_emoji_id": "5983283463627742424",
+    "model_id": "5429380493743253275",
+    "telegram_document_id": "5429380493743253275",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-SCq5tDU6xKsPVO1agJVkCBAAIbZwACywhZS20WK8HTeJA-HgQ"
+  },
+  {
+    "name": "festive_mint",
+    "rarity_percent": 1.0,
+    "tgs_path": "models/homemade_cake/festive_mint.tgs",
+    "webp_path": "models/homemade_cake/festive_mint.webp",
+    "custom_emoji_id": "5983308743805247399",
+    "model_id": "5429421665299753346",
+    "telegram_document_id": "5429421665299753346",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-RW_iw_-NS8tIF-ygWxyMEKAAKCaQACPS5ZSxjHTFSbRcKfHgQ"
+  },
+  {
+    "name": "mickey_mousse",
+    "rarity_percent": 1.0,
+    "tgs_path": "models/homemade_cake/mickey_mousse.tgs",
+    "webp_path": "models/homemade_cake/mickey_mousse.webp",
+    "custom_emoji_id": "5985756583106191773",
+    "model_id": "5429439661212722533",
+    "telegram_document_id": "5429439661212722533",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-RzOpqGajo7e91elizJhte8AAJlZQACmz5ZS5-WCRbueWNuHgQ"
+  },
+  {
+    "name": "ice_cream",
+    "rarity_percent": 0.5,
+    "tgs_path": "models/homemade_cake/ice_cream.tgs",
+    "webp_path": "models/homemade_cake/ice_cream.webp",
+    "custom_emoji_id": "5983493289960022798",
+    "model_id": "5429470679466535732",
+    "telegram_document_id": "5429470679466535732",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-STwFOQieqmjYVfnBEJGnCXAAI0awAC0VpZS0N5ULQd-CZEHgQ"
+  },
+  {
+    "name": "cherry_kiss",
+    "rarity_percent": 0.2,
+    "tgs_path": "models/homemade_cake/cherry_kiss.tgs",
+    "webp_path": "models/homemade_cake/cherry_kiss.webp",
+    "custom_emoji_id": "5983232490955874428",
+    "model_id": "5429472122575544380",
+    "telegram_document_id": "5429472122575544380",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-T_hiqgu46UQQRURumXVfvsAAI8YAACIVxZS90lqsY51469HgQ"
+  },
+  {
+    "name": "wishlist",
+    "rarity_percent": 1.0,
+    "tgs_path": "models/homemade_cake/wishlist.tgs",
+    "webp_path": "models/homemade_cake/wishlist.webp",
+    "custom_emoji_id": "5983339388396903345",
+    "model_id": "5429499833704537580",
+    "telegram_document_id": "5429499833704537580",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-RDnfrNbhhQgxao2oOJF6VIAALsXQACVXVZS_7N2ypDJT_HHgQ"
+  },
+  {
+    "name": "pinkie_pie",
+    "rarity_percent": 1.0,
+    "tgs_path": "models/homemade_cake/pinkie_pie.tgs",
+    "webp_path": "models/homemade_cake/pinkie_pie.webp",
+    "custom_emoji_id": "5983121272777744469",
+    "model_id": "5429514406528575059",
+    "telegram_document_id": "5429514406528575059",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-T-YUXNEivgCdFJMs2zkd5FAAJTZgACloJZS7SfHy-mwy5lHgQ"
+  },
+  {
+    "name": "paradise",
+    "rarity_percent": 0.5,
+    "tgs_path": "models/homemade_cake/paradise.tgs",
+    "webp_path": "models/homemade_cake/paradise.webp",
+    "custom_emoji_id": "5983120156086247916",
+    "model_id": "5429542456959984704",
+    "telegram_document_id": "5429542456959984704",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-Q6jUsLvAkEa9XhtUxOfchoAAJAZAACGZxZS2MF7Zv45V6_HgQ"
+  },
+  {
+    "name": "honey_cake",
+    "rarity_percent": 0.5,
+    "tgs_path": "models/homemade_cake/honey_cake.tgs",
+    "webp_path": "models/homemade_cake/honey_cake.webp",
+    "custom_emoji_id": "5985613784033532939",
+    "model_id": "5429618550895568390",
+    "telegram_document_id": "5429618550895568390",
+    "telegram_file_id": "BQACAgIAAxUAAWr8j-QuEKDWqw1bQQ9zpWB4j5CGAAIGZgACTuFZSz6k841pbsgOHgQ"
+  }
+]

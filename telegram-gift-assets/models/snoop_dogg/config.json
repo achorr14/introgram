@@ -1,0 +1,502 @@
+[
+  {
+    "name": "afro_disco",
+    "rarity_percent": 1.5,
+    "tgs_path": "models/snoop_dogg/afro_disco.tgs",
+    "webp_path": "models/snoop_dogg/afro_disco.webp",
+    "custom_emoji_id": "5989791803665031257",
+    "model_id": "5375060178334939767",
+    "telegram_document_id": "5375060178334939767",
+    "telegram_file_id": "BQACAgIAAxUAAWr9EOrixi10uzKo6RLqsiFGfWp0AAJ3egACwQyYSuyjL6r9vYjrHgQ"
+  },
+  {
+    "name": "captain_mack",
+    "rarity_percent": 1.5,
+    "tgs_path": "models/snoop_dogg/captain_mack.tgs",
+    "webp_path": "models/snoop_dogg/captain_mack.webp",
+    "custom_emoji_id": "5989848669032031849",
+    "model_id": "5375409857392310512",
+    "telegram_document_id": "5375409857392310512",
+    "telegram_file_id": "BQACAgIAAxUAAWr9EOqQq45DTZtxmgQtVJofObF3AALweAACyUqZShYlA42qarpMHgQ"
+  },
+  {
+    "name": "groove_pup",
+    "rarity_percent": 3.0,
+    "tgs_path": "models/snoop_dogg/groove_pup.tgs",
+    "webp_path": "models/snoop_dogg/groove_pup.webp",
+    "custom_emoji_id": "5990197519160712478",
+    "model_id": "5375463638972789944",
+    "telegram_document_id": "5375463638972789944",
+    "telegram_file_id": "BQACAgIAAxUAAWr9EOq-nJUm6dLb4_4pHumnKFkzAAK4dAACs3uZSkOhuIP8O_4OHgQ"
+  },
+  {
+    "name": "goldizzle",
+    "rarity_percent": 0.5,
+    "tgs_path": "models/snoop_dogg/goldizzle.tgs",
+    "webp_path": "models/snoop_dogg/goldizzle.webp",
+    "custom_emoji_id": "5990337943116458382",
+    "model_id": "5375505416119680306",
+    "telegram_document_id": "5375505416119680306",
+    "telegram_file_id": "BQACAgIAAxUAAWr9EOr2S4s33hUVaxxvIq_kXeHjAAIyfQACsqGZShBDSi3QDnrqHgQ"
+  },
+  {
+    "name": "funky_homie",
+    "rarity_percent": 2.5,
+    "tgs_path": "models/snoop_dogg/funky_homie.tgs",
+    "webp_path": "models/snoop_dogg/funky_homie.webp",
+    "custom_emoji_id": "5990139532807250851",
+    "model_id": "5375546325683172543",
+    "telegram_document_id": "5375546325683172543",
+    "telegram_file_id": "BQACAgIAAxUAAWr9EOrRNZMyyToJ_4W-qcGJ_y6rAAK_dAAC58aZSmoveAn08zcCHgQ"
+  },
+  {
+    "name": "horseman",
+    "rarity_percent": 1.0,
+    "tgs_path": "models/snoop_dogg/horseman.tgs",
+    "webp_path": "models/snoop_dogg/horseman.webp",
+    "custom_emoji_id": "5990342345457935293",
+    "model_id": "5375579714758934187",
+    "telegram_document_id": "5375579714758934187",
+    "telegram_file_id": "BQACAgIAAxUAAWr9EOr7Wb4Nub1c2fIxu3G_qPY9AAKrfgACReWZSrdmZrtM-wABlx4E"
+  },
+  {
+    "name": "super_bowl",
+    "rarity_percent": 3.0,
+    "tgs_path": "models/snoop_dogg/super_bowl.tgs",
+    "webp_path": "models/snoop_dogg/super_bowl.webp",
+    "custom_emoji_id": "5990018380369764888",
+    "model_id": "5379567149511637415",
+    "telegram_document_id": "5379567149511637415",
+    "telegram_file_id": "BQACAgIAAxUAAWr9EOpT-2v2aLyAe9JFofJ2_bKLAAKneQAC0g-oSlwdckN79yoeHgQ"
+  },
+  {
+    "name": "fish_hat",
+    "rarity_percent": 3.0,
+    "tgs_path": "models/snoop_dogg/fish_hat.tgs",
+    "webp_path": "models/snoop_dogg/fish_hat.webp",
+    "custom_emoji_id": "5989841316048019528",
+    "model_id": "5379797497197655222",
+    "telegram_document_id": "5379797497197655222",
+    "telegram_file_id": "BQACAgIAAxUAAWr9EOqixKp8EQonf4qKZblPur2VAAK2dAACUuGoSoUM_wPuLppHHgQ"
+  },
+  {
+    "name": "club_dawg",
+    "rarity_percent": 3.0,
+    "tgs_path": "models/snoop_dogg/club_dawg.tgs",
+    "webp_path": "models/snoop_dogg/club_dawg.webp",
+    "custom_emoji_id": "5990164817279723504",
+    "model_id": "5379947563354978773",
+    "telegram_document_id": "5379947563354978773",
+    "telegram_file_id": "BQACAgIAAxUAAWr9EOrQx4TPvpKohfBexmjjIigRAALVeQACzmmpSn3RmZnUlTfIHgQ"
+  },
+  {
+    "name": "woofee",
+    "rarity_percent": 2.0,
+    "tgs_path": "models/snoop_dogg/woofee.tgs",
+    "webp_path": "models/snoop_dogg/woofee.webp",
+    "custom_emoji_id": "5989834036078452129",
+    "model_id": "5381856199576680068",
+    "telegram_document_id": "5381856199576680068",
+    "telegram_file_id": "BQACAgIAAxUAAWr9EOrF1ebC_T1zlguw7CY-u9P7AAKEdgACszGwSnjDtVaOiPq6HgQ"
+  },
+  {
+    "name": "y2k_skin",
+    "rarity_percent": 2.0,
+    "tgs_path": "models/snoop_dogg/y2k_skin.tgs",
+    "webp_path": "models/snoop_dogg/y2k_skin.webp",
+    "custom_emoji_id": "5990228374205767222",
+    "model_id": "5386331259146373710",
+    "telegram_document_id": "5386331259146373710",
+    "telegram_file_id": "BQACAgIAAxUAAWr9EOowHsylQTVtIYrPSTJp0xPMAAJOigACvhfASsTHcOW2lVIRHgQ"
+  },
+  {
+    "name": "long_beach",
+    "rarity_percent": 2.5,
+    "tgs_path": "models/snoop_dogg/long_beach.tgs",
+    "webp_path": "models/snoop_dogg/long_beach.webp",
+    "custom_emoji_id": "5990292180239917119",
+    "model_id": "5386705114574649465",
+    "telegram_document_id": "5386705114574649465",
+    "telegram_file_id": "BQACAgIAAxUAAWr9EOr3wtjJZFSMEvgyszDd3TK3AAJ5eAACw2vBSmvClHcp0NkIHgQ"
+  },
+  {
+    "name": "shower_cap",
+    "rarity_percent": 2.5,
+    "tgs_path": "models/snoop_dogg/shower_cap.tgs",
+    "webp_path": "models/snoop_dogg/shower_cap.webp",
+    "custom_emoji_id": "5990065444621393222",
+    "model_id": "5386801390561554882",
+    "telegram_document_id": "5386801390561554882",
+    "telegram_file_id": "BQACAgIAAxUAAWr9EOqv1LDlJReTjlIa3bCrHv3kAALCcQACU8PBSir9jwp87Q4HHgQ"
+  },
+  {
+    "name": "yap_yap",
+    "rarity_percent": 2.0,
+    "tgs_path": "models/snoop_dogg/yap_yap.tgs",
+    "webp_path": "models/snoop_dogg/yap_yap.webp",
+    "custom_emoji_id": "5990248040861016821",
+    "model_id": "5388819466844926410",
+    "telegram_document_id": "5388819466844926410",
+    "telegram_file_id": "BQACAgIAAxUAAWr9EOoGkcxhB1a_SWX3Zp3lXm32AALKcQACwe7ISo18WnZC-jItHgQ"
+  },
+  {
+    "name": "bow_wizzle",
+    "rarity_percent": 2.0,
+    "tgs_path": "models/snoop_dogg/bow_wizzle.tgs",
+    "webp_path": "models/snoop_dogg/bow_wizzle.webp",
+    "custom_emoji_id": "5989887108989328952",
+    "model_id": "5389061509726894135",
+    "telegram_document_id": "5389061509726894135",
+    "telegram_file_id": "BQACAgIAAxUAAWr9EOryD9JnXTixKplR-su6TH2hAAI3eAAC5MrJSmGhKaDDuUTzHgQ"
+  },
+  {
+    "name": "barks_a_locks",
+    "rarity_percent": 2.0,
+    "tgs_path": "models/snoop_dogg/barks_a_locks.tgs",
+    "webp_path": "models/snoop_dogg/barks_a_locks.webp",
+    "custom_emoji_id": "5990081688187707842",
+    "model_id": "5393271939181604947",
+    "telegram_document_id": "5393271939181604947",
+    "telegram_file_id": "BQACAgIAAxUAAWr9EOq9JPt7BvewU_xGc4xj20aoAAJTcAACQcDYSniQVvGEVERoHgQ"
+  },
+  {
+    "name": "ai_dogg",
+    "rarity_percent": 1.0,
+    "tgs_path": "models/snoop_dogg/ai_dogg.tgs",
+    "webp_path": "models/snoop_dogg/ai_dogg.webp",
+    "custom_emoji_id": "5990341748457481053",
+    "model_id": "5399895676400203858",
+    "telegram_document_id": "5399895676400203858",
+    "telegram_file_id": "BQACAgIAAxUAAWr9EOo7b13sMRMU5XcLU67j0xCNAAJSeAACgkjwSoBncvKJ4-ehHgQ"
+  },
+  {
+    "name": "chow_wow",
+    "rarity_percent": 2.0,
+    "tgs_path": "models/snoop_dogg/chow_wow.tgs",
+    "webp_path": "models/snoop_dogg/chow_wow.webp",
+    "custom_emoji_id": "5990225359138725957",
+    "model_id": "5400124885919893067",
+    "telegram_document_id": "5400124885919893067",
+    "telegram_file_id": "BQACAgIAAxUAAWr9EOqOJdLDBjPPGR6KBwduCGiqAAJLhgAC-RjxSjTVO0sjkFJHHgQ"
+  },
+  {
+    "name": "sapphire",
+    "rarity_percent": 2.0,
+    "tgs_path": "models/snoop_dogg/sapphire.tgs",
+    "webp_path": "models/snoop_dogg/sapphire.webp",
+    "custom_emoji_id": "5990205718253281842",
+    "model_id": "5408849261578188005",
+    "telegram_document_id": "5408849261578188005",
+    "telegram_file_id": "BQACAgIAAxUAAWr9EOoxT5RKQpYfzaYR_sinBI7GAALldAACvxcQS5Sx11NLxcraHgQ"
+  },
+  {
+    "name": "red_fur_coat",
+    "rarity_percent": 1.0,
+    "tgs_path": "models/snoop_dogg/red_fur_coat.tgs",
+    "webp_path": "models/snoop_dogg/red_fur_coat.webp",
+    "custom_emoji_id": "5990144914401271765",
+    "model_id": "5408924771398219597",
+    "telegram_document_id": "5408924771398219597",
+    "telegram_file_id": "BQACAgIAAxUAAWr9EOpITLLuBJAeIHkZJ0ipymzOAAJNdwACbFwQS8D2r23FffyfHgQ"
+  },
+  {
+    "name": "green_light",
+    "rarity_percent": 2.0,
+    "tgs_path": "models/snoop_dogg/green_light.tgs",
+    "webp_path": "models/snoop_dogg/green_light.webp",
+    "custom_emoji_id": "5990177427303701358",
+    "model_id": "5408948213329722394",
+    "telegram_document_id": "5408948213329722394",
+    "telegram_file_id": "BQACAgIAAxUAAWr9EOoQqjpafelwfa3yEN0um7PMAAIafAACvnEQS_uBLuDH7wUNHgQ"
+  },
+  {
+    "name": "team_usa",
+    "rarity_percent": 2.5,
+    "tgs_path": "models/snoop_dogg/team_usa.tgs",
+    "webp_path": "models/snoop_dogg/team_usa.webp",
+    "custom_emoji_id": "5990024109856136709",
+    "model_id": "5408969469122867955",
+    "telegram_document_id": "5408969469122867955",
+    "telegram_file_id": "BQACAgIAAxUAAWr9EOqOGIHFvqbsJzo6j3aQvn0GAALzcgACE4UQS03yxdoF4rTZHgQ"
+  },
+  {
+    "name": "iconic_dude",
+    "rarity_percent": 3.0,
+    "tgs_path": "models/snoop_dogg/iconic_dude.tgs",
+    "webp_path": "models/snoop_dogg/iconic_dude.webp",
+    "custom_emoji_id": "5990345356230011604",
+    "model_id": "5409014931351696094",
+    "telegram_document_id": "5409014931351696094",
+    "telegram_file_id": "BQACAgIAAxUAAWr9EOo1AiBbDrHdzrkpUenwCd6zAALecgACbK4QS6Vx54zbgrM5HgQ"
+  },
+  {
+    "name": "huggy_bear",
+    "rarity_percent": 3.0,
+    "tgs_path": "models/snoop_dogg/huggy_bear.tgs",
+    "webp_path": "models/snoop_dogg/huggy_bear.webp",
+    "custom_emoji_id": "5989826979447187503",
+    "model_id": "5409192120227491071",
+    "telegram_document_id": "5409192120227491071",
+    "telegram_file_id": "BQACAgIAAxUAAWr9EOoR31qc4C5LFBmhl9DrmQzLAAL_bAACk08RS5gCzSKuGiQiHgQ"
+  },
+  {
+    "name": "barks_lightyear",
+    "rarity_percent": 2.5,
+    "tgs_path": "models/snoop_dogg/barks_lightyear.tgs",
+    "webp_path": "models/snoop_dogg/barks_lightyear.webp",
+    "custom_emoji_id": "5989958298072260180",
+    "model_id": "5409215106892460057",
+    "telegram_document_id": "5409215106892460057",
+    "telegram_file_id": "BQACAgIAAxUAAWr9EOrpQUOLl3spPQJ5vPKLrkDWAAIZcAACe2QRS8iC4m80gei3HgQ"
+  },
+  {
+    "name": "blonde",
+    "rarity_percent": 2.0,
+    "tgs_path": "models/snoop_dogg/blonde.tgs",
+    "webp_path": "models/snoop_dogg/blonde.webp",
+    "custom_emoji_id": "5989964474235232373",
+    "model_id": "5409232918121835757",
+    "telegram_document_id": "5409232918121835757",
+    "telegram_file_id": "BQACAgIAAxUAAWr9EOqQm_olWK7Z5dURLz1QY-VkAALtbAACrnQRSxbeLPmjIBUzHgQ"
+  },
+  {
+    "name": "cold_topaz",
+    "rarity_percent": 2.0,
+    "tgs_path": "models/snoop_dogg/cold_topaz.tgs",
+    "webp_path": "models/snoop_dogg/cold_topaz.webp",
+    "custom_emoji_id": "5990304008579849194",
+    "model_id": "5411249684440183134",
+    "telegram_document_id": "5411249684440183134",
+    "telegram_file_id": "BQACAgIAAxUAAWr9EOrtnQrG30D3xd_v6n0HC6lhAAJecQAC654YSwd1UXunRCo8HgQ"
+  },
+  {
+    "name": "plastic_beach",
+    "rarity_percent": 1.0,
+    "tgs_path": "models/snoop_dogg/plastic_beach.tgs",
+    "webp_path": "models/snoop_dogg/plastic_beach.webp",
+    "custom_emoji_id": "5990251824727203643",
+    "model_id": "5411573774082405779",
+    "telegram_document_id": "5411573774082405779",
+    "telegram_file_id": "BQACAgIAAxUAAWr9EOrYfexRxC9YfPnLHxVD2wSuAAKTdQACrcUZSxOUbxkaGJ7NHgQ"
+  },
+  {
+    "name": "king_ruby",
+    "rarity_percent": 2.0,
+    "tgs_path": "models/snoop_dogg/king_ruby.tgs",
+    "webp_path": "models/snoop_dogg/king_ruby.webp",
+    "custom_emoji_id": "5990075189902188754",
+    "model_id": "5413333761485996738",
+    "telegram_document_id": "5413333761485996738",
+    "telegram_file_id": "BQACAgIAAxUAAWr9EOqWWfUCdBFs6sk5fmxTnT-3AALCggACYAYgS1n68G0dEdi4HgQ"
+  },
+  {
+    "name": "black_gold",
+    "rarity_percent": 1.5,
+    "tgs_path": "models/snoop_dogg/black_gold.tgs",
+    "webp_path": "models/snoop_dogg/black_gold.webp",
+    "custom_emoji_id": "5990185948518816644",
+    "model_id": "5413342690723001605",
+    "telegram_document_id": "5413342690723001605",
+    "telegram_file_id": "BQACAgIAAxUAAWr9EOpmT4rIjgmV-JojcKUqKXdhAAIFdQACfw4gS8pYfcMM2I8SHgQ"
+  },
+  {
+    "name": "black_diamond",
+    "rarity_percent": 2.5,
+    "tgs_path": "models/snoop_dogg/black_diamond.tgs",
+    "webp_path": "models/snoop_dogg/black_diamond.webp",
+    "custom_emoji_id": "5989896356053917498",
+    "model_id": "5413350267045314415",
+    "telegram_document_id": "5413350267045314415",
+    "telegram_file_id": "BQACAgIAAxUAAWr9EOrqGqgn-qClfc9zAAFjMePU0AACb38AAmMVIEtXZ2KTz_quyh4E"
+  },
+  {
+    "name": "streetwise",
+    "rarity_percent": 2.0,
+    "tgs_path": "models/snoop_dogg/streetwise.tgs",
+    "webp_path": "models/snoop_dogg/streetwise.webp",
+    "custom_emoji_id": "5989996029359955307",
+    "model_id": "5413393448646507371",
+    "telegram_document_id": "5413393448646507371",
+    "telegram_file_id": "BQACAgIAAxUAAWr9EOpWv_NUYYAuYEPG1PfX64JbAAJrewACqTwgS2RYf6rX92YJHgQ"
+  },
+  {
+    "name": "king_snoop",
+    "rarity_percent": 0.5,
+    "tgs_path": "models/snoop_dogg/king_snoop.tgs",
+    "webp_path": "models/snoop_dogg/king_snoop.webp",
+    "custom_emoji_id": "5990006285741858173",
+    "model_id": "5413414472511418217",
+    "telegram_document_id": "5413414472511418217",
+    "telegram_file_id": "BQACAgIAAxUAAWr9EOo9lWu8gL79IU3Hw3XftdSHAAJpbwACyE8gS_Otk4z6vuX3HgQ"
+  },
+  {
+    "name": "chrome",
+    "rarity_percent": 2.0,
+    "tgs_path": "models/snoop_dogg/chrome.tgs",
+    "webp_path": "models/snoop_dogg/chrome.webp",
+    "custom_emoji_id": "5990223374863836660",
+    "model_id": "5413534314983882188",
+    "telegram_document_id": "5413534314983882188",
+    "telegram_file_id": "BQACAgIAAxUAAWr9EOpdj78s4-IJT0X04d-v7wjuAALMfQACx7wgS3yutc6XGsmAHgQ"
+  },
+  {
+    "name": "dapper_doggo",
+    "rarity_percent": 1.5,
+    "tgs_path": "models/snoop_dogg/dapper_doggo.tgs",
+    "webp_path": "models/snoop_dogg/dapper_doggo.webp",
+    "custom_emoji_id": "5989978162296004340",
+    "model_id": "5413563701150119574",
+    "telegram_document_id": "5413563701150119574",
+    "telegram_file_id": "BQACAgIAAxUAAWr9EOqU03au-j-cTROul8ZFbjRiAAKWdgACgdcgSwVSw35IN4NyHgQ"
+  },
+  {
+    "name": "chill_homie",
+    "rarity_percent": 3.0,
+    "tgs_path": "models/snoop_dogg/chill_homie.tgs",
+    "webp_path": "models/snoop_dogg/chill_homie.webp",
+    "custom_emoji_id": "5988001532447039262",
+    "model_id": "5413569224478063408",
+    "telegram_document_id": "5413569224478063408",
+    "telegram_file_id": "BQACAgIAAxUAAWr9EOpVSIM_AzRH9Osu9iCtd7q4AAIwewACh9wgSyLIzcTUqXFBHgQ"
+  },
+  {
+    "name": "old_school",
+    "rarity_percent": 2.0,
+    "tgs_path": "models/snoop_dogg/old_school.tgs",
+    "webp_path": "models/snoop_dogg/old_school.webp",
+    "custom_emoji_id": "5990148646727851809",
+    "model_id": "5413579240341797696",
+    "telegram_document_id": "5413579240341797696",
+    "telegram_file_id": "BQACAgIAAxUAAWr9EOpc_VBtux5YBNtkQCmWyxMTAAJAewACo-UgS8OAe5yFtQXtHgQ"
+  },
+  {
+    "name": "emerald",
+    "rarity_percent": 2.0,
+    "tgs_path": "models/snoop_dogg/emerald.tgs",
+    "webp_path": "models/snoop_dogg/emerald.webp",
+    "custom_emoji_id": "5990206843534711809",
+    "model_id": "5413607196283925542",
+    "telegram_document_id": "5413607196283925542",
+    "telegram_file_id": "BQACAgIAAxUAAWr9EOoR3riVY5XqOvpTqeQvub1FAAImdAACEP8gS_AIZguxWsKbHgQ"
+  },
+  {
+    "name": "double_g",
+    "rarity_percent": 3.0,
+    "tgs_path": "models/snoop_dogg/double_g.tgs",
+    "webp_path": "models/snoop_dogg/double_g.webp",
+    "custom_emoji_id": "5990250428862832160",
+    "model_id": "5413612771151478979",
+    "telegram_document_id": "5413612771151478979",
+    "telegram_file_id": "BQACAgIAAxUAAWr9EOovLqsEJLg4-rAF8SokNN-fAALDgAACIgQhS6oBEw6YJbfuHgQ"
+  },
+  {
+    "name": "bollywood",
+    "rarity_percent": 2.0,
+    "tgs_path": "models/snoop_dogg/bollywood.tgs",
+    "webp_path": "models/snoop_dogg/bollywood.webp",
+    "custom_emoji_id": "5990034868749214124",
+    "model_id": "5413665582069347258",
+    "telegram_document_id": "5413665582069347258",
+    "telegram_file_id": "BQACAgIAAxUAAWr9EOpkEQuvdRVDgB-SJRNGFDDzAAK6cwACKjQhS1m25F5GjpHVHgQ"
+  },
+  {
+    "name": "silver",
+    "rarity_percent": 2.0,
+    "tgs_path": "models/snoop_dogg/silver.tgs",
+    "webp_path": "models/snoop_dogg/silver.webp",
+    "custom_emoji_id": "5990040465091600799",
+    "model_id": "5413665844062351935",
+    "telegram_document_id": "5413665844062351935",
+    "telegram_file_id": "BQACAgIAAxUAAWr9EOrs15EPcq1fT3CXCaWflYFoAAI_cgACZzQhS9bXJgaKMQUsHgQ"
+  },
+  {
+    "name": "doggfather",
+    "rarity_percent": 0.5,
+    "tgs_path": "models/snoop_dogg/doggfather.tgs",
+    "webp_path": "models/snoop_dogg/doggfather.webp",
+    "custom_emoji_id": "5990042393531916464",
+    "model_id": "5413783788159268009",
+    "telegram_document_id": "5413783788159268009",
+    "telegram_file_id": "BQACAgIAAxUAAWr9EOob2wngP1c_ITqH0C7Ry4UCAAKpdAACrJ8hS26j767YBv97HgQ"
+  },
+  {
+    "name": "doberman",
+    "rarity_percent": 1.0,
+    "tgs_path": "models/snoop_dogg/doberman.tgs",
+    "webp_path": "models/snoop_dogg/doberman.webp",
+    "custom_emoji_id": "5990013093265023430",
+    "model_id": "5413879089188599530",
+    "telegram_document_id": "5413879089188599530",
+    "telegram_file_id": "BQACAgIAAxUAAWr9EOrffo57CEvTv6jo315FMmGJAALqdgACWfYhS5goIRRmo4R7HgQ"
+  },
+  {
+    "name": "retro_vibe",
+    "rarity_percent": 1.5,
+    "tgs_path": "models/snoop_dogg/retro_vibe.tgs",
+    "webp_path": "models/snoop_dogg/retro_vibe.webp",
+    "custom_emoji_id": "5990137252179616098",
+    "model_id": "5416082991526999323",
+    "telegram_document_id": "5416082991526999323",
+    "telegram_file_id": "BQACAgIAAxUAAWr9EOoLAohTwOZ8KDSRZCxLONf6AAIbdQACycopSyqCiGs2GqqWHgQ"
+  },
+  {
+    "name": "beanie",
+    "rarity_percent": 2.5,
+    "tgs_path": "models/snoop_dogg/beanie.tgs",
+    "webp_path": "models/snoop_dogg/beanie.webp",
+    "custom_emoji_id": "5989832240782121924",
+    "model_id": "5433637978859666047",
+    "telegram_document_id": "5433637978859666047",
+    "telegram_file_id": "BQACAgIAAxUAAWr9EOpfrESfMTG8Ql5Ua9xW-p52AAJ_egAC9ChoSxff4Nh9QnGAHgQ"
+  },
+  {
+    "name": "backspin",
+    "rarity_percent": 1.5,
+    "tgs_path": "models/snoop_dogg/backspin.tgs",
+    "webp_path": "models/snoop_dogg/backspin.webp",
+    "custom_emoji_id": "5989885184843982583",
+    "model_id": "5433640976746837573",
+    "telegram_document_id": "5433640976746837573",
+    "telegram_file_id": "BQACAgIAAxUAAWr9EOpUWdjmYh33LDivV_bChkrrAAJFdgACritoS1goYB9N88T6HgQ"
+  },
+  {
+    "name": "peach_mode",
+    "rarity_percent": 3.0,
+    "tgs_path": "models/snoop_dogg/peach_mode.tgs",
+    "webp_path": "models/snoop_dogg/peach_mode.webp",
+    "custom_emoji_id": "5990050343516381582",
+    "model_id": "5433731347153712317",
+    "telegram_document_id": "5433731347153712317",
+    "telegram_file_id": "BQACAgIAAxUAAWr9EOrgIGYCEKgmZx6we7RUfBTeAAK9dAAC331oSxN52h-PPr0aHgQ"
+  },
+  {
+    "name": "olympics",
+    "rarity_percent": 2.5,
+    "tgs_path": "models/snoop_dogg/olympics.tgs",
+    "webp_path": "models/snoop_dogg/olympics.webp",
+    "custom_emoji_id": "5989998400181903762",
+    "model_id": "5433814218547688500",
+    "telegram_document_id": "5433814218547688500",
+    "telegram_file_id": "BQACAgIAAxUAAWr9EOoaWlaNEHzgmDFMjWAJxoizAAI0dAACPsloS7T2qsktZLWIHgQ"
+  },
+  {
+    "name": "purple_hoodie",
+    "rarity_percent": 2.5,
+    "tgs_path": "models/snoop_dogg/purple_hoodie.tgs",
+    "webp_path": "models/snoop_dogg/purple_hoodie.webp",
+    "custom_emoji_id": "5990085862895918665",
+    "model_id": "5433942560760428747",
+    "telegram_document_id": "5433942560760428747",
+    "telegram_file_id": "BQACAgIAAxUAAWr9EOr1ybPgGiyhqeNaudK4MnfGAALLeAAC-D1pS4kFg1Xzf1avHgQ"
+  },
+  {
+    "name": "label_lord",
+    "rarity_percent": 1.0,
+    "tgs_path": "models/snoop_dogg/label_lord.tgs",
+    "webp_path": "models/snoop_dogg/label_lord.webp",
+    "custom_emoji_id": "5990049407213510220",
+    "model_id": "5434131676760408297",
+    "telegram_document_id": "5434131676760408297",
+    "telegram_file_id": "BQACAgIAAxUAAWr9EOpEwMrf3VgQn3C2iRbnR6CDAALpgAAC-OlpS9fYTXhfnTQvHgQ"
+  }
+]

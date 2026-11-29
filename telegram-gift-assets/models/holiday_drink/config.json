@@ -1,0 +1,502 @@
+[
+  {
+    "name": "mango_blast",
+    "rarity_percent": 4.9,
+    "tgs_path": "models/holiday_drink/mango_blast.tgs",
+    "webp_path": "models/holiday_drink/mango_blast.webp",
+    "custom_emoji_id": "5987626525967525098",
+    "model_id": "5285512549754759576",
+    "telegram_document_id": "5285512549754759576",
+    "telegram_file_id": "BQACAgIAAxUAAWr82fJvUYdrEaz7sE7O1V-bps6OAAKYaQACqelZSddlxzAyyDxtHgQ"
+  },
+  {
+    "name": "banana_split",
+    "rarity_percent": 4.9,
+    "tgs_path": "models/holiday_drink/banana_split.tgs",
+    "webp_path": "models/holiday_drink/banana_split.webp",
+    "custom_emoji_id": "5987676777084886638",
+    "model_id": "5296291981364848707",
+    "telegram_document_id": "5296291981364848707",
+    "telegram_file_id": "BQACAgIAAxUAAWr82fLTPfuA_mmgiDi4I8RTrBLiAAJDaAACfzWAScvGnUqSiwbjHgQ"
+  },
+  {
+    "name": "apple_mousse",
+    "rarity_percent": 5.0,
+    "tgs_path": "models/holiday_drink/apple_mousse.tgs",
+    "webp_path": "models/holiday_drink/apple_mousse.webp",
+    "custom_emoji_id": "5987658136926821706",
+    "model_id": "5296503594403522366",
+    "telegram_document_id": "5296503594403522366",
+    "telegram_file_id": "BQACAgIAAxUAAWr82fLB3bzTd33JiR9WTLIY-bYlAAI-ZwAC9fWASX6K0hFXEN87HgQ"
+  },
+  {
+    "name": "depresso",
+    "rarity_percent": 0.4,
+    "tgs_path": "models/holiday_drink/depresso.tgs",
+    "webp_path": "models/holiday_drink/depresso.webp",
+    "custom_emoji_id": "5987683962565173749",
+    "model_id": "5311997834952733755",
+    "telegram_document_id": "5311997834952733755",
+    "telegram_file_id": "BQACAgIAAxUAAWr82fIhCVzBemV6-wH4M5bQZXBLAAI7dAAC4wG4SdrQqQQ5-Zb0HgQ"
+  },
+  {
+    "name": "rose_velvet",
+    "rarity_percent": 4.8,
+    "tgs_path": "models/holiday_drink/rose_velvet.tgs",
+    "webp_path": "models/holiday_drink/rose_velvet.webp",
+    "custom_emoji_id": "5987680427807088746",
+    "model_id": "5312165854073350362",
+    "telegram_document_id": "5312165854073350362",
+    "telegram_file_id": "BQACAgIAAxUAAWr82fKdA25iw33Qli_4Q-Vzp8_WAALaaAACs5q4SUiOkBptz4p3HgQ"
+  },
+  {
+    "name": "emo_drip",
+    "rarity_percent": 0.9,
+    "tgs_path": "models/holiday_drink/emo_drip.tgs",
+    "webp_path": "models/holiday_drink/emo_drip.webp",
+    "custom_emoji_id": "5987745354827703139",
+    "model_id": "5314301084179654129",
+    "telegram_document_id": "5314301084179654129",
+    "telegram_file_id": "BQACAgIAAxUAAWr82fLKwTLAJZq2Z0Z4_YD_hQYEAALxZQACrjDASROyy_zW8BRYHgQ"
+  },
+  {
+    "name": "lucid_roast",
+    "rarity_percent": 1.4,
+    "tgs_path": "models/holiday_drink/lucid_roast.tgs",
+    "webp_path": "models/holiday_drink/lucid_roast.webp",
+    "custom_emoji_id": "5985534679325875510",
+    "model_id": "5314387146734333093",
+    "telegram_document_id": "5314387146734333093",
+    "telegram_file_id": "BQACAgIAAxUAAWr82fKhUJMbd_Zai33uFZeaB3GnAAKlbAAC9H7ASZBZRpTO2P1aHgQ"
+  },
+  {
+    "name": "hot_fuchsia",
+    "rarity_percent": 2.6,
+    "tgs_path": "models/holiday_drink/hot_fuchsia.tgs",
+    "webp_path": "models/holiday_drink/hot_fuchsia.webp",
+    "custom_emoji_id": "5987694549659557373",
+    "model_id": "5314789748378726724",
+    "telegram_document_id": "5314789748378726724",
+    "telegram_file_id": "BQACAgIAAxUAAWr82fJAVSzxsX_kqJpOd-It6tl-AAJEcQACHu3BSS0ps3sD-aUqHgQ"
+  },
+  {
+    "name": "blue_taser",
+    "rarity_percent": 1.3,
+    "tgs_path": "models/holiday_drink/blue_taser.tgs",
+    "webp_path": "models/holiday_drink/blue_taser.webp",
+    "custom_emoji_id": "5985662647876461135",
+    "model_id": "5337006948481002929",
+    "telegram_document_id": "5337006948481002929",
+    "telegram_file_id": "BQACAgIAAxUAAWr82fJzzkhCoZGNHRYBLKxRqCVgAAKxbQACi9sQSrBBlOIy36c-HgQ"
+  },
+  {
+    "name": "fire_chariot",
+    "rarity_percent": 1.4,
+    "tgs_path": "models/holiday_drink/fire_chariot.tgs",
+    "webp_path": "models/holiday_drink/fire_chariot.webp",
+    "custom_emoji_id": "5985413445284012615",
+    "model_id": "5337077948585372003",
+    "telegram_document_id": "5337077948585372003",
+    "telegram_file_id": "BQACAgIAAxUAAWr82fLkeRc1SXi5SwMFxHMLbkkiAAJjaQACHhwRSiM7K1N-NseOHgQ"
+  },
+  {
+    "name": "bowser_brew",
+    "rarity_percent": 1.3,
+    "tgs_path": "models/holiday_drink/bowser_brew.tgs",
+    "webp_path": "models/holiday_drink/bowser_brew.webp",
+    "custom_emoji_id": "5985688778457490107",
+    "model_id": "5337078206283410883",
+    "telegram_document_id": "5337078206283410883",
+    "telegram_file_id": "BQACAgIAAxUAAWr82fI6KV-dC8thGNItK4T7mDcNAALDbQACWhwRSnc0pauJgy_RHgQ"
+  },
+  {
+    "name": "peach_latte",
+    "rarity_percent": 1.7,
+    "tgs_path": "models/holiday_drink/peach_latte.tgs",
+    "webp_path": "models/holiday_drink/peach_latte.webp",
+    "custom_emoji_id": "5987678615330888322",
+    "model_id": "5341420581428425994",
+    "telegram_document_id": "5341420581428425994",
+    "telegram_file_id": "BQACAgIAAxUAAWr82fLmFVz2K9rixkoekN-hEWrAAAIKdQACuIkgSjI3UnNk0KvKHgQ"
+  },
+  {
+    "name": "low_poly",
+    "rarity_percent": 1.8,
+    "tgs_path": "models/holiday_drink/low_poly.tgs",
+    "webp_path": "models/holiday_drink/low_poly.webp",
+    "custom_emoji_id": "5987828393725403065",
+    "model_id": "5341758780038213240",
+    "telegram_document_id": "5341758780038213240",
+    "telegram_file_id": "BQACAgIAAxUAAWr82fI81i4jxB1lVYK365WtFl70AAJ4bgACT70hSuENBSa8ZSuIHgQ"
+  },
+  {
+    "name": "stickers",
+    "rarity_percent": 1.5,
+    "tgs_path": "models/holiday_drink/stickers.tgs",
+    "webp_path": "models/holiday_drink/stickers.webp",
+    "custom_emoji_id": "5987715616474145126",
+    "model_id": "5341789557773858236",
+    "telegram_document_id": "5341789557773858236",
+    "telegram_file_id": "BQACAgIAAxUAAWr82fKvPqn2f1cCWUpDeJZvPI2SAAK8dQACTdkhSqizhEhRLGO-HgQ"
+  },
+  {
+    "name": "cotton_candy",
+    "rarity_percent": 2.7,
+    "tgs_path": "models/holiday_drink/cotton_candy.tgs",
+    "webp_path": "models/holiday_drink/cotton_candy.webp",
+    "custom_emoji_id": "5985337454427644162",
+    "model_id": "5343554656188526764",
+    "telegram_document_id": "5343554656188526764",
+    "telegram_file_id": "BQACAgIAAxUAAWr82fJDPCv55EyiLWcyYfku-_KrAAKscAACph4oShEtOa6tyApcHgQ"
+  },
+  {
+    "name": "honeyfire",
+    "rarity_percent": 3.0,
+    "tgs_path": "models/holiday_drink/honeyfire.tgs",
+    "webp_path": "models/holiday_drink/honeyfire.webp",
+    "custom_emoji_id": "5985747009624088131",
+    "model_id": "5343684394265634975",
+    "telegram_document_id": "5343684394265634975",
+    "telegram_file_id": "BQACAgIAAxUAAWr82fKfgjvqid3FItS3q26tKthjAAKfaAACpZQoSuWaRlnX4kyFHgQ"
+  },
+  {
+    "name": "kiwi_box",
+    "rarity_percent": 1.9,
+    "tgs_path": "models/holiday_drink/kiwi_box.tgs",
+    "webp_path": "models/holiday_drink/kiwi_box.webp",
+    "custom_emoji_id": "5988001158784884054",
+    "model_id": "5343728404795519157",
+    "telegram_document_id": "5343728404795519157",
+    "telegram_file_id": "BQACAgIAAxUAAWr82fKUIyS11YuPGZ8vZgwNg-jIAAK1cAACrLwoSgkd5O-YcvxrHgQ"
+  },
+  {
+    "name": "orange_ghost",
+    "rarity_percent": 2.4,
+    "tgs_path": "models/holiday_drink/orange_ghost.tgs",
+    "webp_path": "models/holiday_drink/orange_ghost.webp",
+    "custom_emoji_id": "5985724929197219736",
+    "model_id": "5344069425198820306",
+    "telegram_document_id": "5344069425198820306",
+    "telegram_file_id": "BQACAgIAAxUAAWr82fLB4g6QUtvKeQizA-MOxe60AALSawAC1PIpSg3OQHYxOrc_HgQ"
+  },
+  {
+    "name": "berry_pixel",
+    "rarity_percent": 1.6,
+    "tgs_path": "models/holiday_drink/berry_pixel.tgs",
+    "webp_path": "models/holiday_drink/berry_pixel.webp",
+    "custom_emoji_id": "5985640962586582595",
+    "model_id": "5344079518371972522",
+    "telegram_document_id": "5344079518371972522",
+    "telegram_file_id": "BQACAgIAAxUAAWr82fKjGAxDHx9d8wQlk4HBDl1NAAKqhQACAvwpStNy70fg68rOHgQ"
+  },
+  {
+    "name": "bubblegum",
+    "rarity_percent": 3.9,
+    "tgs_path": "models/holiday_drink/bubblegum.tgs",
+    "webp_path": "models/holiday_drink/bubblegum.webp",
+    "custom_emoji_id": "5987803427080511092",
+    "model_id": "5357121143616598083",
+    "telegram_document_id": "5357121143616598083",
+    "telegram_file_id": "BQACAgIAAxUAAWr82fJaX7hYy7HmSO5xx5cQZBwgAAJDcAACTFFYSoP8vXtYIaaVHgQ"
+  },
+  {
+    "name": "marigold",
+    "rarity_percent": 3.6,
+    "tgs_path": "models/holiday_drink/marigold.tgs",
+    "webp_path": "models/holiday_drink/marigold.webp",
+    "custom_emoji_id": "5987677399855144248",
+    "model_id": "5357426610280624516",
+    "telegram_document_id": "5357426610280624516",
+    "telegram_file_id": "BQACAgIAAxUAAWr82fKvguzdCpnqlrcHueKpBSPJAAKEcQACHmdZSmcPg1GasrHqHgQ"
+  },
+  {
+    "name": "black_russian",
+    "rarity_percent": 4.7,
+    "tgs_path": "models/holiday_drink/black_russian.tgs",
+    "webp_path": "models/holiday_drink/black_russian.webp",
+    "custom_emoji_id": "5987820619834597020",
+    "model_id": "5357440865277074304",
+    "telegram_document_id": "5357440865277074304",
+    "telegram_file_id": "BQACAgIAAxUAAWr82fKQQrwJ6bFVxVO4UL0ymWL9AAKAWwACFXRZSiVn5MRJzOgKHgQ"
+  },
+  {
+    "name": "lavender_tea",
+    "rarity_percent": 3.4,
+    "tgs_path": "models/holiday_drink/lavender_tea.tgs",
+    "webp_path": "models/holiday_drink/lavender_tea.webp",
+    "custom_emoji_id": "5987772155423628809",
+    "model_id": "5357549781352739689",
+    "telegram_document_id": "5357549781352739689",
+    "telegram_file_id": "BQACAgIAAxUAAWr82fIW6Xy10rCh9F0REv9vdX48AAJpcwACJNdZSsB-yFxMEUxuHgQ"
+  },
+  {
+    "name": "moonberry",
+    "rarity_percent": 3.5,
+    "tgs_path": "models/holiday_drink/moonberry.tgs",
+    "webp_path": "models/holiday_drink/moonberry.webp",
+    "custom_emoji_id": "5987646287112052321",
+    "model_id": "5359297433610249260",
+    "telegram_document_id": "5359297433610249260",
+    "telegram_file_id": "BQACAgIAAxUAAWr82fIf4IjbJlfnai-__WaWTAGQAAIsZAACnwxgSs5fLiY3x1pLHgQ"
+  },
+  {
+    "name": "citrus",
+    "rarity_percent": 3.7,
+    "tgs_path": "models/holiday_drink/citrus.tgs",
+    "webp_path": "models/holiday_drink/citrus.webp",
+    "custom_emoji_id": "5987794661052259667",
+    "model_id": "5359652764844582520",
+    "telegram_document_id": "5359652764844582520",
+    "telegram_file_id": "BQACAgIAAxUAAWr82fKZQJN-UGM8YrORAfqjjOM2AAJ4ZgACy09hSjppTvDPoiC7HgQ"
+  },
+  {
+    "name": "choco_mint",
+    "rarity_percent": 4.5,
+    "tgs_path": "models/holiday_drink/choco_mint.tgs",
+    "webp_path": "models/holiday_drink/choco_mint.webp",
+    "custom_emoji_id": "5987559545952542909",
+    "model_id": "5359696530561328419",
+    "telegram_document_id": "5359696530561328419",
+    "telegram_file_id": "BQACAgIAAxUAAWr82fJjdOZ_TtAGqQKQXyrYiqdDAAIjZQACmXdhSjc-PDGHvNbdHgQ"
+  },
+  {
+    "name": "crystal_shot",
+    "rarity_percent": 1.4,
+    "tgs_path": "models/holiday_drink/crystal_shot.tgs",
+    "webp_path": "models/holiday_drink/crystal_shot.webp",
+    "custom_emoji_id": "5987821242604853390",
+    "model_id": "5361730811756308694",
+    "telegram_document_id": "5361730811756308694",
+    "telegram_file_id": "BQACAgIAAxUAAWr82fI2nES36BxyDGKuyI3zpwMwAALWaAACxLFoSg9PgRM9gywUHgQ"
+  },
+  {
+    "name": "matcha",
+    "rarity_percent": 3.2,
+    "tgs_path": "models/holiday_drink/matcha.tgs",
+    "webp_path": "models/holiday_drink/matcha.webp",
+    "custom_emoji_id": "5987902275752827988",
+    "model_id": "5361761976039006940",
+    "telegram_document_id": "5361761976039006940",
+    "telegram_file_id": "BQACAgIAAxUAAWr82fKq_mS3UCNPtg5LmxrNP3dyAALcYgACHM5oStxp3O6NgfPbHgQ"
+  },
+  {
+    "name": "area_51",
+    "rarity_percent": 1.3,
+    "tgs_path": "models/holiday_drink/area_51.tgs",
+    "webp_path": "models/holiday_drink/area_51.webp",
+    "custom_emoji_id": "5985380159287467683",
+    "model_id": "5364086279195615750",
+    "telegram_document_id": "5364086279195615750",
+    "telegram_file_id": "BQACAgIAAxUAAWr82fLnjgySwMk95Wbre8GwpnSiAAIGYgACDRBxSvGprT4ptzT7HgQ"
+  },
+  {
+    "name": "candyman",
+    "rarity_percent": 1.5,
+    "tgs_path": "models/holiday_drink/candyman.tgs",
+    "webp_path": "models/holiday_drink/candyman.webp",
+    "custom_emoji_id": "5985716734399619539",
+    "model_id": "5364280166904261793",
+    "telegram_document_id": "5364280166904261793",
+    "telegram_file_id": "BQACAgIAAxUAAWr82fKEuqmrEVvO7BTg_Tv-27tzAAKhbAACZMBxSl-5j1PKzO6qHgQ"
+  },
+  {
+    "name": "cubism",
+    "rarity_percent": 1.4,
+    "tgs_path": "models/holiday_drink/cubism.tgs",
+    "webp_path": "models/holiday_drink/cubism.webp",
+    "custom_emoji_id": "5987778627939347470",
+    "model_id": "5368403249609076827",
+    "telegram_document_id": "5368403249609076827",
+    "telegram_file_id": "BQACAgIAAxUAAWr82fJ5CJ6ImY2Omgh00o5UdHgeAAJbcAACUGaASj0b4SXQA1raHgQ"
+  },
+  {
+    "name": "mr._freeze",
+    "rarity_percent": 1.3,
+    "tgs_path": "models/holiday_drink/mr._freeze.tgs",
+    "webp_path": "models/holiday_drink/mr._freeze.webp",
+    "custom_emoji_id": "5988065746503081413",
+    "model_id": "5368682924994489692",
+    "telegram_document_id": "5368682924994489692",
+    "telegram_file_id": "BQACAgIAAxUAAWr82fJ1YP5Se-W_ytU3lgX865AyAAJcbQACrWSBSmffvtw61L5QHgQ"
+  },
+  {
+    "name": "darkside",
+    "rarity_percent": 0.6,
+    "tgs_path": "models/holiday_drink/darkside.tgs",
+    "webp_path": "models/holiday_drink/darkside.webp",
+    "custom_emoji_id": "5988054867350919805",
+    "model_id": "5380044513651747395",
+    "telegram_document_id": "5380044513651747395",
+    "telegram_file_id": "BQACAgIAAxUAAWr82fJd0FGIGe8ZmkmCoTsOz9duAAJDagAC-8GpSnn4t_fwK1H0HgQ"
+  },
+  {
+    "name": "mermaid",
+    "rarity_percent": 0.5,
+    "tgs_path": "models/holiday_drink/mermaid.tgs",
+    "webp_path": "models/holiday_drink/mermaid.webp",
+    "custom_emoji_id": "5987628553192087779",
+    "model_id": "5381855211734199618",
+    "telegram_document_id": "5381855211734199618",
+    "telegram_file_id": "BQACAgIAAxUAAWr82fLYdAas4U5ksvDIU5LPoqNOAAJCbQACzTCwStsszxWqRxgRHgQ"
+  },
+  {
+    "name": "flaming_b-52",
+    "rarity_percent": 1.4,
+    "tgs_path": "models/holiday_drink/flaming_b-52.tgs",
+    "webp_path": "models/holiday_drink/flaming_b-52.webp",
+    "custom_emoji_id": "5987845947256744111",
+    "model_id": "5381883056007180389",
+    "telegram_document_id": "5381883056007180389",
+    "telegram_file_id": "BQACAgIAAxUAAWr82fLIS50KBNH1euByblG5fx6bAAJlcAACIEqwSlnzHgxFT5CNHgQ"
+  },
+  {
+    "name": "lizard_blood",
+    "rarity_percent": 0.6,
+    "tgs_path": "models/holiday_drink/lizard_blood.tgs",
+    "webp_path": "models/holiday_drink/lizard_blood.webp",
+    "custom_emoji_id": "5987855035407540596",
+    "model_id": "5382210946695457960",
+    "telegram_document_id": "5382210946695457960",
+    "telegram_file_id": "BQACAgIAAxUAAWr82fJtfWOMnTYn1cB_ObeEpo6TAAKobAACV3SxSoAI5g8qckabHgQ"
+  },
+  {
+    "name": "checkmate",
+    "rarity_percent": 1.0,
+    "tgs_path": "models/holiday_drink/checkmate.tgs",
+    "webp_path": "models/holiday_drink/checkmate.webp",
+    "custom_emoji_id": "5987804359088416428",
+    "model_id": "5382348587512392264",
+    "telegram_document_id": "5382348587512392264",
+    "telegram_file_id": "BQACAgIAAxUAAWr82fJD0UU3j848KALejz-rl0bjAAJIagAChvGxSvwAAZH1qGuMhx4E"
+  },
+  {
+    "name": "pumpkin_juice",
+    "rarity_percent": 0.4,
+    "tgs_path": "models/holiday_drink/pumpkin_juice.tgs",
+    "webp_path": "models/holiday_drink/pumpkin_juice.webp",
+    "custom_emoji_id": "5988010483158883942",
+    "model_id": "5415786832057100423",
+    "telegram_document_id": "5415786832057100423",
+    "telegram_file_id": "BQACAgIAAxUAAWr82fJgDmWBvOzQwoVXH8JJnJH8AAKHaAACbr0oS9aHPPHGdZbtHgQ"
+  },
+  {
+    "name": "ogre_latte",
+    "rarity_percent": 0.4,
+    "tgs_path": "models/holiday_drink/ogre_latte.tgs",
+    "webp_path": "models/holiday_drink/ogre_latte.webp",
+    "custom_emoji_id": "5987882132356209893",
+    "model_id": "5415804123595433223",
+    "telegram_document_id": "5415804123595433223",
+    "telegram_file_id": "BQACAgIAAxUAAWr82fKG2mJ7iiHBJ0hMPJ30duDdAAIHZQACKM0oSws6_saiTHXwHgQ"
+  },
+  {
+    "name": "honolulu",
+    "rarity_percent": 0.4,
+    "tgs_path": "models/holiday_drink/honolulu.tgs",
+    "webp_path": "models/holiday_drink/honolulu.webp",
+    "custom_emoji_id": "5985621562219310099",
+    "model_id": "5418181890504942960",
+    "telegram_document_id": "5418181890504942960",
+    "telegram_file_id": "BQACAgIAAxUAAWr82fL7Nx0MXWDf3r7zZGN5pQNcAAJwZQACuT8xS9y53CuBV2WTHgQ"
+  },
+  {
+    "name": "milky_way",
+    "rarity_percent": 0.6,
+    "tgs_path": "models/holiday_drink/milky_way.tgs",
+    "webp_path": "models/holiday_drink/milky_way.webp",
+    "custom_emoji_id": "5988045152134898613",
+    "model_id": "5420166161100730339",
+    "telegram_document_id": "5420166161100730339",
+    "telegram_file_id": "BQACAgIAAxUAAWr82fLtohAs6H_Y2wiATMlAEyaZAALjbwACaEw4S9KiLUmu3MrPHgQ"
+  },
+  {
+    "name": "cyber_mix",
+    "rarity_percent": 0.2,
+    "tgs_path": "models/holiday_drink/cyber_mix.tgs",
+    "webp_path": "models/holiday_drink/cyber_mix.webp",
+    "custom_emoji_id": "5985774755112821907",
+    "model_id": "5420325431372967572",
+    "telegram_document_id": "5420325431372967572",
+    "telegram_file_id": "BQACAgIAAxUAAWr82fK1EFnTrUE-QmvZaYfpjMfzAAKUbgACQ904SySMnVJZk6keHgQ"
+  },
+  {
+    "name": "gold_dust",
+    "rarity_percent": 0.1,
+    "tgs_path": "models/holiday_drink/gold_dust.tgs",
+    "webp_path": "models/holiday_drink/gold_dust.webp",
+    "custom_emoji_id": "5988049670440492155",
+    "model_id": "5420376906556009028",
+    "telegram_document_id": "5420376906556009028",
+    "telegram_file_id": "BQACAgIAAxUAAWr82fJEEDqOdRIVH67dEI-YzDd0AAJEagACFAw5SzJXwyqtSzqLHgQ"
+  },
+  {
+    "name": "leprechaun",
+    "rarity_percent": 0.9,
+    "tgs_path": "models/holiday_drink/leprechaun.tgs",
+    "webp_path": "models/holiday_drink/leprechaun.webp",
+    "custom_emoji_id": "5987914649553608324",
+    "model_id": "5422382389995268674",
+    "telegram_document_id": "5422382389995268674",
+    "telegram_file_id": "BQACAgIAAxUAAWr82fL2jcLJczfh6cJA9xbZemW_AAJCagACDixAS06w0tvqZfiOHgQ"
+  },
+  {
+    "name": "hibiscus_tea",
+    "rarity_percent": 3.3,
+    "tgs_path": "models/holiday_drink/hibiscus_tea.tgs",
+    "webp_path": "models/holiday_drink/hibiscus_tea.webp",
+    "custom_emoji_id": "5987997005551509517",
+    "model_id": "5422485782742985596",
+    "telegram_document_id": "5422485782742985596",
+    "telegram_file_id": "BQACAgIAAxUAAWr82fJtAXoO2L2V8Df6gLV5fgTOAAJ8awACF4pAS1xLucmNle6tHgQ"
+  },
+  {
+    "name": "fish_basket",
+    "rarity_percent": 0.6,
+    "tgs_path": "models/holiday_drink/fish_basket.tgs",
+    "webp_path": "models/holiday_drink/fish_basket.webp",
+    "custom_emoji_id": "5985743178513260098",
+    "model_id": "5422490558746619137",
+    "telegram_document_id": "5422490558746619137",
+    "telegram_file_id": "BQACAgIAAxUAAWr82fKpVzaPospgKX5C8tS8lzozAAIBbQACb45ASxwjDDy1dk_MHgQ"
+  },
+  {
+    "name": "love_potion",
+    "rarity_percent": 1.4,
+    "tgs_path": "models/holiday_drink/love_potion.tgs",
+    "webp_path": "models/holiday_drink/love_potion.webp",
+    "custom_emoji_id": "5985618538562330952",
+    "model_id": "5422649575615785993",
+    "telegram_document_id": "5422649575615785993",
+    "telegram_file_id": "BQACAgIAAxUAAWr82fKGX8Ngt6IvQcfIzq4ORMygAAIJbAACDx9BS5Urlp6gQ-zoHgQ"
+  },
+  {
+    "name": "brain_gum",
+    "rarity_percent": 0.4,
+    "tgs_path": "models/holiday_drink/brain_gum.tgs",
+    "webp_path": "models/holiday_drink/brain_gum.webp",
+    "custom_emoji_id": "5985363700972789600",
+    "model_id": "5422779760369494367",
+    "telegram_document_id": "5422779760369494367",
+    "telegram_file_id": "BQACAgIAAxUAAWr82fL4nKxSvGsOC7K6ThL_rxyoAAJfaQACdpVBS5Ogn-5Vsbj3HgQ"
+  },
+  {
+    "name": "ginger_joker",
+    "rarity_percent": 3.1,
+    "tgs_path": "models/holiday_drink/ginger_joker.tgs",
+    "webp_path": "models/holiday_drink/ginger_joker.webp",
+    "custom_emoji_id": "5987628763645485825",
+    "model_id": "5422802377667276145",
+    "telegram_document_id": "5422802377667276145",
+    "telegram_file_id": "BQACAgIAAxUAAWr82fKKaQ4KIPP_oxVcDhnYasO5AAJxbQACCKpBS-wquhl84NogHgQ"
+  },
+  {
+    "name": "toxic_waste",
+    "rarity_percent": 1.2,
+    "tgs_path": "models/holiday_drink/toxic_waste.tgs",
+    "webp_path": "models/holiday_drink/toxic_waste.webp",
+    "custom_emoji_id": "5987971965892173222",
+    "model_id": "5422834379468596219",
+    "telegram_document_id": "5422834379468596219",
+    "telegram_file_id": "BQACAgIAAxUAAWr82fKWBN4ZkTdNODCdk8IabDs8AAL7YwACI8dBS23KXXhP93vcHgQ"
+  }
+]

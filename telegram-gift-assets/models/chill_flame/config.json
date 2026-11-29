@@ -1,0 +1,522 @@
+[
+  {
+    "name": "camelot",
+    "rarity_percent": 1.0,
+    "tgs_path": "models/chill_flame/camelot.tgs",
+    "webp_path": "models/chill_flame/camelot.webp",
+    "custom_emoji_id": "5990241529690595190",
+    "model_id": "5237814034534796119",
+    "telegram_document_id": "5237814034534796119",
+    "telegram_file_id": "BQACAgIAAxUAAWr9DOjh0ulC9GzMPtNeRpdfcUpxAAJXiwACHXSwSPalF2_cFrS8HgQ"
+  },
+  {
+    "name": "bowl_of_hygeia",
+    "rarity_percent": 3.0,
+    "tgs_path": "models/chill_flame/bowl_of_hygeia.tgs",
+    "webp_path": "models/chill_flame/bowl_of_hygeia.webp",
+    "custom_emoji_id": "5990118380093315982",
+    "model_id": "5237988929898058878",
+    "telegram_document_id": "5237988929898058878",
+    "telegram_file_id": "BQACAgIAAxUAAWr9DOgrq9fQtvoYhL2oAAGpnJt-2gACfpQAAi4TsUgOCKF0BiBmQR4E"
+  },
+  {
+    "name": "eternal_flame",
+    "rarity_percent": 3.0,
+    "tgs_path": "models/chill_flame/eternal_flame.tgs",
+    "webp_path": "models/chill_flame/eternal_flame.webp",
+    "custom_emoji_id": "5990280317540245451",
+    "model_id": "5273929740216996160",
+    "telegram_document_id": "5273929740216996160",
+    "telegram_file_id": "BQACAgIAAxUAAWr9DOi-gw5E8pV1npTXVjTDsc_GAAJAkQACKMMwSXBMc6uXWoyYHgQ"
+  },
+  {
+    "name": "baba_yaga",
+    "rarity_percent": 0.2,
+    "tgs_path": "models/chill_flame/baba_yaga.tgs",
+    "webp_path": "models/chill_flame/baba_yaga.webp",
+    "custom_emoji_id": "5990309428828577594",
+    "model_id": "5273980429421026385",
+    "telegram_document_id": "5273980429421026385",
+    "telegram_file_id": "BQACAgIAAxUAAWr9DOgQ9_KQ8BJ8XFuHHqcTN495AAJRnAACQvEwSXVWZBAJkeiUHgQ"
+  },
+  {
+    "name": "royal_goblet",
+    "rarity_percent": 3.0,
+    "tgs_path": "models/chill_flame/royal_goblet.tgs",
+    "webp_path": "models/chill_flame/royal_goblet.webp",
+    "custom_emoji_id": "5989917208120138457",
+    "model_id": "5273982890437287735",
+    "telegram_document_id": "5273982890437287735",
+    "telegram_file_id": "BQACAgIAAxUAAWr9DOjHbCGJkWhojLkAATbHPOXQmgACN58AAn_zMEkqif9OaPh5th4E"
+  },
+  {
+    "name": "carousel",
+    "rarity_percent": 2.0,
+    "tgs_path": "models/chill_flame/carousel.tgs",
+    "webp_path": "models/chill_flame/carousel.webp",
+    "custom_emoji_id": "5989973897393480034",
+    "model_id": "5274137208612230399",
+    "telegram_document_id": "5274137208612230399",
+    "telegram_file_id": "BQACAgIAAxUAAWr9DOhD4Q2z4_rHNCepWHJHgLLYAAL_lAAC2X8xSW70HSUwuSD2HgQ"
+  },
+  {
+    "name": "pixel_art",
+    "rarity_percent": 1.0,
+    "tgs_path": "models/chill_flame/pixel_art.tgs",
+    "webp_path": "models/chill_flame/pixel_art.webp",
+    "custom_emoji_id": "5990021842113404705",
+    "model_id": "5274212383424811752",
+    "telegram_document_id": "5274212383424811752",
+    "telegram_file_id": "BQACAgIAAxUAAWr9DOjXKh4HH8X2DPCUYfYqfzLuAALokgACOMQxSZj-Oqf9E8r1HgQ"
+  },
+  {
+    "name": "paper_lantern",
+    "rarity_percent": 3.0,
+    "tgs_path": "models/chill_flame/paper_lantern.tgs",
+    "webp_path": "models/chill_flame/paper_lantern.webp",
+    "custom_emoji_id": "5989957567927820790",
+    "model_id": "5274266018976407063",
+    "telegram_document_id": "5274266018976407063",
+    "telegram_file_id": "BQACAgIAAxUAAWr9DOgMy81e8J3Wv2DaHyWRt3ifAAIXngAD9TFJWIXwYq1j-QkeBA"
+  },
+  {
+    "name": "bull_run",
+    "rarity_percent": 3.0,
+    "tgs_path": "models/chill_flame/bull_run.tgs",
+    "webp_path": "models/chill_flame/bull_run.webp",
+    "custom_emoji_id": "5990350329802139078",
+    "model_id": "5276011261757265100",
+    "telegram_document_id": "5276011261757265100",
+    "telegram_file_id": "BQACAgIAAxUAAWr9DOh3R9W24R6xCGsOrnzUtO3pAALMlAACSig4SXMvUX6KgT3rHgQ"
+  },
+  {
+    "name": "eye_of_sauron",
+    "rarity_percent": 0.1,
+    "tgs_path": "models/chill_flame/eye_of_sauron.tgs",
+    "webp_path": "models/chill_flame/eye_of_sauron.webp",
+    "custom_emoji_id": "5990222335481749717",
+    "model_id": "5276032161068127596",
+    "telegram_document_id": "5276032161068127596",
+    "telegram_file_id": "BQACAgIAAxUAAWr9DOjtih0Ek3dbokBY-EcJiqlrAAJslQACTDs4Sfr636QRr6veHgQ"
+  },
+  {
+    "name": "iron_rose",
+    "rarity_percent": 3.0,
+    "tgs_path": "models/chill_flame/iron_rose.tgs",
+    "webp_path": "models/chill_flame/iron_rose.webp",
+    "custom_emoji_id": "5989788311856619265",
+    "model_id": "5276066666835383944",
+    "telegram_document_id": "5276066666835383944",
+    "telegram_file_id": "BQACAgIAAxUAAWr9DOgDBhHbqnLy6OOXRXOtCn88AAKIlgACrlo4SUXKeXGbNcidHgQ"
+  },
+  {
+    "name": "oracle",
+    "rarity_percent": 3.0,
+    "tgs_path": "models/chill_flame/oracle.tgs",
+    "webp_path": "models/chill_flame/oracle.webp",
+    "custom_emoji_id": "5989953784061633462",
+    "model_id": "5276072671199661405",
+    "telegram_document_id": "5276072671199661405",
+    "telegram_file_id": "BQACAgIAAxUAAWr9DOg_7j5fm1pSDUDeCeIofxXNAAJdjQACJGA4SYOawDbGBOhrHgQ"
+  },
+  {
+    "name": "dark_souls",
+    "rarity_percent": 0.2,
+    "tgs_path": "models/chill_flame/dark_souls.tgs",
+    "webp_path": "models/chill_flame/dark_souls.webp",
+    "custom_emoji_id": "5989789742080727951",
+    "model_id": "5276118966652146138",
+    "telegram_document_id": "5276118966652146138",
+    "telegram_file_id": "BQACAgIAAxUAAWr9DOhGr9lqQqRstn_pf4eHh2geAALakQACP4o4Sa5uFc4AAVLD5B4E"
+  },
+  {
+    "name": "elder_wand",
+    "rarity_percent": 1.5,
+    "tgs_path": "models/chill_flame/elder_wand.tgs",
+    "webp_path": "models/chill_flame/elder_wand.webp",
+    "custom_emoji_id": "5989947448984870926",
+    "model_id": "5276128441350002594",
+    "telegram_document_id": "5276128441350002594",
+    "telegram_file_id": "BQACAgIAAxUAAWr9DOhEF5YavxjBc_giSwJ0JHPaAAKilwAC3ZI4SbW5mtQpzm04HgQ"
+  },
+  {
+    "name": "druid_flame",
+    "rarity_percent": 3.0,
+    "tgs_path": "models/chill_flame/druid_flame.tgs",
+    "webp_path": "models/chill_flame/druid_flame.webp",
+    "custom_emoji_id": "5990042346287274987",
+    "model_id": "5276158222653231249",
+    "telegram_document_id": "5276158222653231249",
+    "telegram_file_id": "BQACAgIAAxUAAWr9DOgchx_IegHkvzlCFLjUuIEsAAKRkAAC8604SRTj3uwNd3RZHgQ"
+  },
+  {
+    "name": "victory",
+    "rarity_percent": 1.0,
+    "tgs_path": "models/chill_flame/victory.tgs",
+    "webp_path": "models/chill_flame/victory.webp",
+    "custom_emoji_id": "5989792555284308481",
+    "model_id": "5276173456902231479",
+    "telegram_document_id": "5276173456902231479",
+    "telegram_file_id": "BQACAgIAAxUAAWr9DOgqHCNrQjPEZw89eAbtrfSFAAK3lQACzrs4SbEkS1JH41W_HgQ"
+  },
+  {
+    "name": "the_match",
+    "rarity_percent": 0.5,
+    "tgs_path": "models/chill_flame/the_match.tgs",
+    "webp_path": "models/chill_flame/the_match.webp",
+    "custom_emoji_id": "5990271783440227950",
+    "model_id": "5276223506156131377",
+    "telegram_document_id": "5276223506156131377",
+    "telegram_file_id": "BQACAgIAAxUAAWr9DOhhTo4EVs6wCxXfyUeTSJbLAAIxlAACU-k4SUKh4bOyzkKmHgQ"
+  },
+  {
+    "name": "ionic_column",
+    "rarity_percent": 3.0,
+    "tgs_path": "models/chill_flame/ionic_column.tgs",
+    "webp_path": "models/chill_flame/ionic_column.webp",
+    "custom_emoji_id": "5989856236764406485",
+    "model_id": "5276226478273503818",
+    "telegram_document_id": "5276226478273503818",
+    "telegram_file_id": "BQACAgIAAxUAAWr9DOhBpk6UjcW2kXeBJhMh16cUAAJKogACB-w4SZGa8r4PlStTHgQ"
+  },
+  {
+    "name": "tribal_totem",
+    "rarity_percent": 3.0,
+    "tgs_path": "models/chill_flame/tribal_totem.tgs",
+    "webp_path": "models/chill_flame/tribal_totem.webp",
+    "custom_emoji_id": "5990019917968056195",
+    "model_id": "5276230983694194133",
+    "telegram_document_id": "5276230983694194133",
+    "telegram_file_id": "BQACAgIAAxUAAWr9DOiZveCDmyyR5RnS0Ig_wJSVAALVlQACIPA4SYFx7yzyt4MGHgQ"
+  },
+  {
+    "name": "skyrim",
+    "rarity_percent": 0.2,
+    "tgs_path": "models/chill_flame/skyrim.tgs",
+    "webp_path": "models/chill_flame/skyrim.webp",
+    "custom_emoji_id": "5990330053261532964",
+    "model_id": "5276241880026223503",
+    "telegram_document_id": "5276241880026223503",
+    "telegram_file_id": "BQACAgIAAxUAAWr9DOjtj25JaF3-783HoKW67o0qAAKPkwACCfo4STYk-M9_GOoLHgQ"
+  },
+  {
+    "name": "dungeon",
+    "rarity_percent": 3.0,
+    "tgs_path": "models/chill_flame/dungeon.tgs",
+    "webp_path": "models/chill_flame/dungeon.webp",
+    "custom_emoji_id": "5990311735226016031",
+    "model_id": "5276251646781865711",
+    "telegram_document_id": "5276251646781865711",
+    "telegram_file_id": "BQACAgIAAxUAAWr9DOjieOqe8NEL2Mt8bNQfVw8PAALvvgAC6wI5SZo8aJOvLrf4HgQ"
+  },
+  {
+    "name": "bear_market",
+    "rarity_percent": 3.0,
+    "tgs_path": "models/chill_flame/bear_market.tgs",
+    "webp_path": "models/chill_flame/bear_market.webp",
+    "custom_emoji_id": "5990161999781174209",
+    "model_id": "5276251908774858442",
+    "telegram_document_id": "5276251908774858442",
+    "telegram_file_id": "BQACAgIAAxUAAWr9DOjH2_jKIPycJD_5_TNr_yW6AALKjgACKAM5SW6fwh1J3Ct2HgQ"
+  },
+  {
+    "name": "los_angeles",
+    "rarity_percent": 3.0,
+    "tgs_path": "models/chill_flame/los_angeles.tgs",
+    "webp_path": "models/chill_flame/los_angeles.webp",
+    "custom_emoji_id": "5990102003383017889",
+    "model_id": "5276267684189738716",
+    "telegram_document_id": "5276267684189738716",
+    "telegram_file_id": "BQACAgIAAxUAAWr9DOiKDJNYmitKgqq5UWVklHjeAALclgACgRE5ScGPKs5Pos9HHgQ"
+  },
+  {
+    "name": "prometheus",
+    "rarity_percent": 3.0,
+    "tgs_path": "models/chill_flame/prometheus.tgs",
+    "webp_path": "models/chill_flame/prometheus.webp",
+    "custom_emoji_id": "5990147572986027684",
+    "model_id": "5276281617063647334",
+    "telegram_document_id": "5276281617063647334",
+    "telegram_file_id": "BQACAgIAAxUAAWr9DOiMAAE6VNYzS1F5_P_xw9NaJwACZpgAAi0eOUlfg3DbASEQBx4E"
+  },
+  {
+    "name": "flamethrower",
+    "rarity_percent": 0.5,
+    "tgs_path": "models/chill_flame/flamethrower.tgs",
+    "webp_path": "models/chill_flame/flamethrower.webp",
+    "custom_emoji_id": "5989954660234960526",
+    "model_id": "5276287488283936922",
+    "telegram_document_id": "5276287488283936922",
+    "telegram_file_id": "BQACAgIAAxUAAWr9DOgaWwABRoODKn4WPBhf1OSgrQACmogAAoQjOUmMGxZsDpybyh4E"
+  },
+  {
+    "name": "tiki_torch",
+    "rarity_percent": 3.0,
+    "tgs_path": "models/chill_flame/tiki_torch.tgs",
+    "webp_path": "models/chill_flame/tiki_torch.webp",
+    "custom_emoji_id": "5990064233440615700",
+    "model_id": "5276314804275943422",
+    "telegram_document_id": "5276314804275943422",
+    "telegram_file_id": "BQACAgIAAxUAAWr9DOiQlvksA5_lVDxXGZn0lm8YAAL-lwACXDw5SZ5_C1p4TdNLHgQ"
+  },
+  {
+    "name": "molotov",
+    "rarity_percent": 0.5,
+    "tgs_path": "models/chill_flame/molotov.tgs",
+    "webp_path": "models/chill_flame/molotov.webp",
+    "custom_emoji_id": "5989853324776579762",
+    "model_id": "5276348244891308847",
+    "telegram_document_id": "5276348244891308847",
+    "telegram_file_id": "BQACAgIAAxUAAWr9DOhwbPwR2mO3cyN7Y-4DCVK_AAIvkwACxlo5SfRCnBFjTVSEHgQ"
+  },
+  {
+    "name": "triumph",
+    "rarity_percent": 1.0,
+    "tgs_path": "models/chill_flame/triumph.tgs",
+    "webp_path": "models/chill_flame/triumph.webp",
+    "custom_emoji_id": "5990350175183315275",
+    "model_id": "5276428706808631243",
+    "telegram_document_id": "5276428706808631243",
+    "telegram_file_id": "BQACAgIAAxUAAWr9DOjm73C0hxJwQoxW20dVUDUBAALLjwAC9KM5SY3b_pcfIs4nHgQ"
+  },
+  {
+    "name": "sochi",
+    "rarity_percent": 0.5,
+    "tgs_path": "models/chill_flame/sochi.tgs",
+    "webp_path": "models/chill_flame/sochi.webp",
+    "custom_emoji_id": "5989970354045459770",
+    "model_id": "5276429471312810654",
+    "telegram_document_id": "5276429471312810654",
+    "telegram_file_id": "BQACAgIAAxUAAWr9DOhcSHlS4tEgJT-vMYOBkdUXAAKekgACpqQ5Sf6e-l9q956aHgQ"
+  },
+  {
+    "name": "candelabra",
+    "rarity_percent": 3.0,
+    "tgs_path": "models/chill_flame/candelabra.tgs",
+    "webp_path": "models/chill_flame/candelabra.webp",
+    "custom_emoji_id": "5990278346150256196",
+    "model_id": "5276430313126398871",
+    "telegram_document_id": "5276430313126398871",
+    "telegram_file_id": "BQACAgIAAxUAAWr9DOjiOIzU1UaGuk4t-TFIMiNDAAKXiwACaqU5SfwHNXsoUmrUHgQ"
+  },
+  {
+    "name": "olympia",
+    "rarity_percent": 3.0,
+    "tgs_path": "models/chill_flame/olympia.tgs",
+    "webp_path": "models/chill_flame/olympia.webp",
+    "custom_emoji_id": "5990344892373540367",
+    "model_id": "5276441157918821357",
+    "telegram_document_id": "5276441157918821357",
+    "telegram_file_id": "BQACAgIAAxUAAWr9DOiqU1mXfxy1kYamakg8sB1PAALtiwACR685SY2KoIkvrRP5HgQ"
+  },
+  {
+    "name": "birthday_cake",
+    "rarity_percent": 3.0,
+    "tgs_path": "models/chill_flame/birthday_cake.tgs",
+    "webp_path": "models/chill_flame/birthday_cake.webp",
+    "custom_emoji_id": "5989898619501682250",
+    "model_id": "5276466648549727467",
+    "telegram_document_id": "5276466648549727467",
+    "telegram_file_id": "BQACAgIAAxUAAWr9DOg-647gypCTCWypx3k5sF27AALrnAACdsY5SchOWzsQ2H2gHgQ"
+  },
+  {
+    "name": "ghost_rider",
+    "rarity_percent": 0.5,
+    "tgs_path": "models/chill_flame/ghost_rider.tgs",
+    "webp_path": "models/chill_flame/ghost_rider.webp",
+    "custom_emoji_id": "5989875078785933592",
+    "model_id": "5276499741272742315",
+    "telegram_document_id": "5276499741272742315",
+    "telegram_file_id": "BQACAgIAAxUAAWr9DOjqUV4rFwNkn5Tn3vcgRaOnAAKrmQACj-Q5STbxb1tYNv_1HgQ"
+  },
+  {
+    "name": "spring_grove",
+    "rarity_percent": 3.0,
+    "tgs_path": "models/chill_flame/spring_grove.tgs",
+    "webp_path": "models/chill_flame/spring_grove.webp",
+    "custom_emoji_id": "5989867369319641777",
+    "model_id": "5280714405565207979",
+    "telegram_document_id": "5280714405565207979",
+    "telegram_file_id": "BQACAgIAAxUAAWr9DOjbtPrdCXGZ9ciMwUiehQNaAAKrlQACxt1ISeFkHQyp1R0_HgQ"
+  },
+  {
+    "name": "satis-fire",
+    "rarity_percent": 0.1,
+    "tgs_path": "models/chill_flame/satis-fire.tgs",
+    "webp_path": "models/chill_flame/satis-fire.webp",
+    "custom_emoji_id": "5989962309571714847",
+    "model_id": "5280789644802299649",
+    "telegram_document_id": "5280789644802299649",
+    "telegram_file_id": "BQACAgIAAxUAAWr9DOjJmmXHzTyqe0WBDTyAQoCtAAIBlwACNCJJSWDB88Tywt7oHgQ"
+  },
+  {
+    "name": "lava_lamp",
+    "rarity_percent": 3.0,
+    "tgs_path": "models/chill_flame/lava_lamp.tgs",
+    "webp_path": "models/chill_flame/lava_lamp.webp",
+    "custom_emoji_id": "5987917943793524159",
+    "model_id": "5283153856795023922",
+    "telegram_document_id": "5283153856795023922",
+    "telegram_file_id": "BQACAgIAAxUAAWr9DOjICYz_rRwwlWFMdUnOC_yBAAIymgACcYhRSUOlsuN4U_VpHgQ"
+  },
+  {
+    "name": "desk_lamp",
+    "rarity_percent": 1.0,
+    "tgs_path": "models/chill_flame/desk_lamp.tgs",
+    "webp_path": "models/chill_flame/desk_lamp.webp",
+    "custom_emoji_id": "5990005740281012320",
+    "model_id": "5285018731594946665",
+    "telegram_document_id": "5285018731594946665",
+    "telegram_file_id": "BQACAgIAAxUAAWr9DOgEUDOOSPD2lKFbu0YTLloWAAJpmAACiShYSdBbZBdfcqSdHgQ"
+  },
+  {
+    "name": "revolt",
+    "rarity_percent": 0.5,
+    "tgs_path": "models/chill_flame/revolt.tgs",
+    "webp_path": "models/chill_flame/revolt.webp",
+    "custom_emoji_id": "5989965015401110961",
+    "model_id": "5296491800423340716",
+    "telegram_document_id": "5296491800423340716",
+    "telegram_file_id": "BQACAgIAAxUAAWr9DOhpxcEwS1jwYtqpV71Rc6q-AAKsmgACO-uASRySB79ZoWXpHgQ"
+  },
+  {
+    "name": "balinese",
+    "rarity_percent": 3.0,
+    "tgs_path": "models/chill_flame/balinese.tgs",
+    "webp_path": "models/chill_flame/balinese.webp",
+    "custom_emoji_id": "5990212083394813583",
+    "model_id": "5296571721174783118",
+    "telegram_document_id": "5296571721174783118",
+    "telegram_file_id": "BQACAgIAAxUAAWr9DOjApPcuCevjlO_T9hKyoHOPAAKOlAAC6zOBSbNgcCvTxq6nHgQ"
+  },
+  {
+    "name": "signal_flare",
+    "rarity_percent": 1.0,
+    "tgs_path": "models/chill_flame/signal_flare.tgs",
+    "webp_path": "models/chill_flame/signal_flare.webp",
+    "custom_emoji_id": "5990289414280977447",
+    "model_id": "5296586092135357074",
+    "telegram_document_id": "5296586092135357074",
+    "telegram_file_id": "BQACAgIAAxUAAWr9DOj0c5Nyh4A0C_e1_uTn3H0EAAKSmgAC_UCBSV2BiVSTWMXOHgQ"
+  },
+  {
+    "name": "medieval",
+    "rarity_percent": 1.0,
+    "tgs_path": "models/chill_flame/medieval.tgs",
+    "webp_path": "models/chill_flame/medieval.webp",
+    "custom_emoji_id": "5990132867018005645",
+    "model_id": "5298701668471314155",
+    "telegram_document_id": "5298701668471314155",
+    "telegram_file_id": "BQACAgIAAxUAAWr9DOj38NlCjZbJmDntjKRFYlmgAALrlgACGMWISYT9SMqTAbnoHgQ"
+  },
+  {
+    "name": "sea_horse",
+    "rarity_percent": 1.5,
+    "tgs_path": "models/chill_flame/sea_horse.tgs",
+    "webp_path": "models/chill_flame/sea_horse.webp",
+    "custom_emoji_id": "5990027893722323943",
+    "model_id": "5305481188448703682",
+    "telegram_document_id": "5305481188448703682",
+    "telegram_file_id": "BQACAgIAAxUAAWr9DOh9rHrj-jgONJCFS_fjgEGhAALClAACCNugSbGC7sqsXuvXHgQ"
+  },
+  {
+    "name": "dark_relic",
+    "rarity_percent": 1.5,
+    "tgs_path": "models/chill_flame/dark_relic.tgs",
+    "webp_path": "models/chill_flame/dark_relic.webp",
+    "custom_emoji_id": "5990182220487205160",
+    "model_id": "5305492411198246152",
+    "telegram_document_id": "5305492411198246152",
+    "telegram_file_id": "BQACAgIAAxUAAWr9DOiGiNHU-rv4OZx9I7EcV6P6AAIIjQACPeWgSVMQHCwSajvYHgQ"
+  },
+  {
+    "name": "spark_plug",
+    "rarity_percent": 3.0,
+    "tgs_path": "models/chill_flame/spark_plug.tgs",
+    "webp_path": "models/chill_flame/spark_plug.webp",
+    "custom_emoji_id": "5989979141548547458",
+    "model_id": "5406696873077544322",
+    "telegram_document_id": "5406696873077544322",
+    "telegram_file_id": "BQACAgIAAxUAAWr9DOg3H4GHbiiGaHsWSWI55BfeAAKClQACKXIISwHBSSM9QadqHgQ"
+  },
+  {
+    "name": "ghost_light",
+    "rarity_percent": 2.7,
+    "tgs_path": "models/chill_flame/ghost_light.tgs",
+    "webp_path": "models/chill_flame/ghost_light.webp",
+    "custom_emoji_id": "5989924887521665138",
+    "model_id": "5406820396336975599",
+    "telegram_document_id": "5406820396336975599",
+    "telegram_file_id": "BQACAgIAAxUAAWr9DOhWriQIxMSNu8Qq545Q-pexAALvjgACgeIISzQiKtBMGYPpHgQ"
+  },
+  {
+    "name": "lego",
+    "rarity_percent": 3.0,
+    "tgs_path": "models/chill_flame/lego.tgs",
+    "webp_path": "models/chill_flame/lego.webp",
+    "custom_emoji_id": "5990131058836774624",
+    "model_id": "5406821792201346592",
+    "telegram_document_id": "5406821792201346592",
+    "telegram_file_id": "BQACAgIAAxUAAWr9DOgQrBBp2TZW9_Sv3qMb396mAAIgjgACxuMISzl31hWciqH_HgQ"
+  },
+  {
+    "name": "spaceship",
+    "rarity_percent": 3.0,
+    "tgs_path": "models/chill_flame/spaceship.tgs",
+    "webp_path": "models/chill_flame/spaceship.webp",
+    "custom_emoji_id": "5989803013529673650",
+    "model_id": "5406837657810560848",
+    "telegram_document_id": "5406837657810560848",
+    "telegram_file_id": "BQACAgIAAxUAAWr9DOjQttfWvfjT-TNtauNClGFGAAJQ5wACNPIIS6NWbylrYX6ZHgQ"
+  },
+  {
+    "name": "firebrand",
+    "rarity_percent": 0.5,
+    "tgs_path": "models/chill_flame/firebrand.tgs",
+    "webp_path": "models/chill_flame/firebrand.webp",
+    "custom_emoji_id": "5989988629131306636",
+    "model_id": "5406991404754833492",
+    "telegram_document_id": "5406991404754833492",
+    "telegram_file_id": "BQACAgIAAxUAAWr9DOhN1pSTCSO-RKjmK-ViFQwpAAJUkAACCX4JS3KpvGP6-CkcHgQ"
+  },
+  {
+    "name": "terraria",
+    "rarity_percent": 0.5,
+    "tgs_path": "models/chill_flame/terraria.tgs",
+    "webp_path": "models/chill_flame/terraria.webp",
+    "custom_emoji_id": "5990117280581689029",
+    "model_id": "5406994802073963441",
+    "telegram_document_id": "5406994802073963441",
+    "telegram_file_id": "BQACAgIAAxUAAWr9DOhl4bXS796KWKRYdtnoTlHTAAKxiwACIIEJSwcAAecR-mBe6R4E"
+  },
+  {
+    "name": "flashlight",
+    "rarity_percent": 2.0,
+    "tgs_path": "models/chill_flame/flashlight.tgs",
+    "webp_path": "models/chill_flame/flashlight.webp",
+    "custom_emoji_id": "5989961497822895934",
+    "model_id": "5407066875920158647",
+    "telegram_document_id": "5407066875920158647",
+    "telegram_file_id": "BQACAgIAAxUAAWr9DOirqG9SdsWxco-0-l410IEUAAK3jwACrcIJS3GJoikQOrXeHgQ"
+  },
+  {
+    "name": "bubble_prism",
+    "rarity_percent": 2.0,
+    "tgs_path": "models/chill_flame/bubble_prism.tgs",
+    "webp_path": "models/chill_flame/bubble_prism.webp",
+    "custom_emoji_id": "5990233717145084627",
+    "model_id": "5407068207360021216",
+    "telegram_document_id": "5407068207360021216",
+    "telegram_file_id": "BQACAgIAAxUAAWr9DOiySWnywCB-v8b6O_G8JIs6AALgkgAC48MJSxrKXhq004nFHgQ"
+  },
+  {
+    "name": "oil_lamp",
+    "rarity_percent": 3.0,
+    "tgs_path": "models/chill_flame/oil_lamp.tgs",
+    "webp_path": "models/chill_flame/oil_lamp.webp",
+    "custom_emoji_id": "5990007973664005950",
+    "model_id": "5407119983190771543",
+    "telegram_document_id": "5407119983190771543",
+    "telegram_file_id": "BQACAgIAAxUAAWr9DOhT8uDvoJfS-YVy2_EbKFMiAAJXhwAC-vIJS80zsXY7zdQwHgQ"
+  }
+]

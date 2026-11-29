@@ -1,0 +1,502 @@
+[
+  {
+    "name": "broken_heart",
+    "rarity_percent": 2.0,
+    "tgs_path": "models/cupid_charm/broken_heart.tgs",
+    "webp_path": "models/cupid_charm/broken_heart.webp",
+    "custom_emoji_id": "5985527120183435197",
+    "model_id": "5278309679145969175",
+    "telegram_document_id": "5278309679145969175",
+    "telegram_file_id": "BQACAgIAAxUAAWr87I3qqRC_ceNoqez2pnb3NC5zAAIXZgACsFJASTeTRYsuv8dsHgQ"
+  },
+  {
+    "name": "gemstones",
+    "rarity_percent": 3.0,
+    "tgs_path": "models/cupid_charm/gemstones.tgs",
+    "webp_path": "models/cupid_charm/gemstones.webp",
+    "custom_emoji_id": "5987954846152531273",
+    "model_id": "5299038819109068909",
+    "telegram_document_id": "5299038819109068909",
+    "telegram_file_id": "BQACAgIAAxUAAWr87I0dou77KT40VNkLk0PzrqmJAAJtYAACu_eJSSk9lbsgzDEPHgQ"
+  },
+  {
+    "name": "lorien",
+    "rarity_percent": 2.5,
+    "tgs_path": "models/cupid_charm/lorien.tgs",
+    "webp_path": "models/cupid_charm/lorien.webp",
+    "custom_emoji_id": "5987818717164085757",
+    "model_id": "5314340602173744144",
+    "telegram_document_id": "5314340602173744144",
+    "telegram_file_id": "BQACAgIAAxUAAWr87I0B9LCpPEuAwIgXu0OHqAzjAAIQZAACn1TASdy8WwevYtCsHgQ"
+  },
+  {
+    "name": "ruby_whisper",
+    "rarity_percent": 2.5,
+    "tgs_path": "models/cupid_charm/ruby_whisper.tgs",
+    "webp_path": "models/cupid_charm/ruby_whisper.webp",
+    "custom_emoji_id": "5985681524257726052",
+    "model_id": "5316769758366951079",
+    "telegram_document_id": "5316769758366951079",
+    "telegram_file_id": "BQACAgIAAxUAAWr87I3uXO3odXXfJJpB_f2w-YRDAAKnZgAC7fXISQFXRFCXc_rOHgQ"
+  },
+  {
+    "name": "golden_grasp",
+    "rarity_percent": 3.0,
+    "tgs_path": "models/cupid_charm/golden_grasp.tgs",
+    "webp_path": "models/cupid_charm/golden_grasp.webp",
+    "custom_emoji_id": "5985845076612359125",
+    "model_id": "5341320517280364702",
+    "telegram_document_id": "5341320517280364702",
+    "telegram_file_id": "BQACAgIAAxUAAWr87I37eeOABJ8hAQecmibLU9k3AAKeeAACti4gSoZjJAwJreenHgQ"
+  },
+  {
+    "name": "lindon",
+    "rarity_percent": 2.5,
+    "tgs_path": "models/cupid_charm/lindon.tgs",
+    "webp_path": "models/cupid_charm/lindon.webp",
+    "custom_emoji_id": "5987724073264749961",
+    "model_id": "5343697906232747600",
+    "telegram_document_id": "5343697906232747600",
+    "telegram_file_id": "BQACAgIAAxUAAWr87I3UnBXbDlYJeI7s96rR6EjZAAJQZgAC76AoSkVbSZO_oVZyHgQ"
+  },
+  {
+    "name": "pink_zebra",
+    "rarity_percent": 3.0,
+    "tgs_path": "models/cupid_charm/pink_zebra.tgs",
+    "webp_path": "models/cupid_charm/pink_zebra.webp",
+    "custom_emoji_id": "5985439489965695434",
+    "model_id": "5343701660034167520",
+    "telegram_document_id": "5343701660034167520",
+    "telegram_file_id": "BQACAgIAAxUAAWr87I3ADLEQ3hNggzwmIyb_YJVSAALgcgACWaQoSiSowjfe1nGAHgQ"
+  },
+  {
+    "name": "pink_glass",
+    "rarity_percent": 3.0,
+    "tgs_path": "models/cupid_charm/pink_glass.tgs",
+    "webp_path": "models/cupid_charm/pink_glass.webp",
+    "custom_emoji_id": "5987874895336316358",
+    "model_id": "5343852915897429540",
+    "telegram_document_id": "5343852915897429540",
+    "telegram_file_id": "BQACAgIAAxUAAWr87I0vqNjn4aJns0vTRO9bsNypAAIkbgAC6i0pSn0S1cMbO8aeHgQ"
+  },
+  {
+    "name": "purple_glow",
+    "rarity_percent": 2.0,
+    "tgs_path": "models/cupid_charm/purple_glow.tgs",
+    "webp_path": "models/cupid_charm/purple_glow.webp",
+    "custom_emoji_id": "5985646808037072907",
+    "model_id": "5343892756014068192",
+    "telegram_document_id": "5343892756014068192",
+    "telegram_file_id": "BQACAgIAAxUAAWr87I2aigSKnqo94SRnPWZn3dOyAALgcQACJlIpSjc8nJxbniP6HgQ"
+  },
+  {
+    "name": "blood_gem",
+    "rarity_percent": 3.0,
+    "tgs_path": "models/cupid_charm/blood_gem.tgs",
+    "webp_path": "models/cupid_charm/blood_gem.webp",
+    "custom_emoji_id": "5987886405848669893",
+    "model_id": "5343959654424673392",
+    "telegram_document_id": "5343959654424673392",
+    "telegram_file_id": "BQACAgIAAxUAAWr87I0PhHqwstiT2j-ejYUerO2GAAJwfAAC_o4pSm9SAgY8tQtpHgQ"
+  },
+  {
+    "name": "snow_queen",
+    "rarity_percent": 2.5,
+    "tgs_path": "models/cupid_charm/snow_queen.tgs",
+    "webp_path": "models/cupid_charm/snow_queen.webp",
+    "custom_emoji_id": "5987828118847495365",
+    "model_id": "5344041336112705410",
+    "telegram_document_id": "5344041336112705410",
+    "telegram_file_id": "BQACAgIAAxUAAWr87I2Kbc96bDlk5Qrm2bftsnydAAKCbwACSNkpSh2R4Ape-mHaHgQ"
+  },
+  {
+    "name": "dryad_heart",
+    "rarity_percent": 0.5,
+    "tgs_path": "models/cupid_charm/dryad_heart.tgs",
+    "webp_path": "models/cupid_charm/dryad_heart.webp",
+    "custom_emoji_id": "5987816866033180867",
+    "model_id": "5344049659759325753",
+    "telegram_document_id": "5344049659759325753",
+    "telegram_file_id": "BQACAgIAAxUAAWr87I3QILU_VP9gAmKcFerQTk9RAAI5cgAC2uApSn0S0gFRHH3bHgQ"
+  },
+  {
+    "name": "golden_lace",
+    "rarity_percent": 1.0,
+    "tgs_path": "models/cupid_charm/golden_lace.tgs",
+    "webp_path": "models/cupid_charm/golden_lace.webp",
+    "custom_emoji_id": "5987736142122852312",
+    "model_id": "5344062428697096635",
+    "telegram_document_id": "5344062428697096635",
+    "telegram_file_id": "BQACAgIAAxUAAWr87I3TM4bX6fcn8Ef8x37-nhDOAAK7cQACd-wpSo4FXDp4REWLHgQ"
+  },
+  {
+    "name": "ruby_red",
+    "rarity_percent": 2.5,
+    "tgs_path": "models/cupid_charm/ruby_red.tgs",
+    "webp_path": "models/cupid_charm/ruby_red.webp",
+    "custom_emoji_id": "5987907906454953782",
+    "model_id": "5345778654678906543",
+    "telegram_document_id": "5345778654678906543",
+    "telegram_file_id": "BQACAgIAAxUAAWr87I1sf0hPIVLIGnwbKJf798gdAAKvdgACXQUwSty6vsCQlcg6HgQ"
+  },
+  {
+    "name": "vault",
+    "rarity_percent": 2.0,
+    "tgs_path": "models/cupid_charm/vault.tgs",
+    "webp_path": "models/cupid_charm/vault.webp",
+    "custom_emoji_id": "5988053132184133162",
+    "model_id": "5345813886295635226",
+    "telegram_document_id": "5345813886295635226",
+    "telegram_file_id": "BQACAgIAAxUAAWr87I2raNOwNeHgj7iF9dVA7BMRAAIadQACaCUwSsdmmWoZeUh7HgQ"
+  },
+  {
+    "name": "emerald",
+    "rarity_percent": 2.5,
+    "tgs_path": "models/cupid_charm/emerald.tgs",
+    "webp_path": "models/cupid_charm/emerald.webp",
+    "custom_emoji_id": "5987574239035661656",
+    "model_id": "5345834759836692213",
+    "telegram_document_id": "5345834759836692213",
+    "telegram_file_id": "BQACAgIAAxUAAWr87I2EnJuPWPNAVmr9EhSWhbC7AAL1bgACZDgwSor3OnsWO8P1HgQ"
+  },
+  {
+    "name": "cursed_room",
+    "rarity_percent": 1.5,
+    "tgs_path": "models/cupid_charm/cursed_room.tgs",
+    "webp_path": "models/cupid_charm/cursed_room.webp",
+    "custom_emoji_id": "5987976870744825239",
+    "model_id": "5345844058440887649",
+    "telegram_document_id": "5345844058440887649",
+    "telegram_file_id": "BQACAgIAAxUAAWr87I3modAWAAHjFW67kVHZ_3QLIAACYW0AAtlAMEpfxWhrixMIex4E"
+  },
+  {
+    "name": "lockpicking",
+    "rarity_percent": 1.5,
+    "tgs_path": "models/cupid_charm/lockpicking.tgs",
+    "webp_path": "models/cupid_charm/lockpicking.webp",
+    "custom_emoji_id": "5987644066613960604",
+    "model_id": "5345890671720952940",
+    "telegram_document_id": "5345890671720952940",
+    "telegram_file_id": "BQACAgIAAxUAAWr87I3upvNC6U_UOZPc7JQ2JYObAAJsdAACPmswSjcfk5JNU5HmHgQ"
+  },
+  {
+    "name": "azure_gem",
+    "rarity_percent": 2.5,
+    "tgs_path": "models/cupid_charm/azure_gem.tgs",
+    "webp_path": "models/cupid_charm/azure_gem.webp",
+    "custom_emoji_id": "5987938018470668298",
+    "model_id": "5345962801401724852",
+    "telegram_document_id": "5345962801401724852",
+    "telegram_file_id": "BQACAgIAAxUAAWr87I3uoZDqwj_Czq4rqCnKMMVuAAK0fwAC2KwwSrK8ZCay_hCWHgQ"
+  },
+  {
+    "name": "ice_glass",
+    "rarity_percent": 0.5,
+    "tgs_path": "models/cupid_charm/ice_glass.tgs",
+    "webp_path": "models/cupid_charm/ice_glass.webp",
+    "custom_emoji_id": "5985806301647609616",
+    "model_id": "5345964094186878280",
+    "telegram_document_id": "5345964094186878280",
+    "telegram_file_id": "BQACAgIAAxUAAWr87I31bd_W6-xuJ9YidpRZQ5kIAAJIdQACBa4wStbLJ4dOX08KHgQ"
+  },
+  {
+    "name": "gothic_core",
+    "rarity_percent": 1.0,
+    "tgs_path": "models/cupid_charm/gothic_core.tgs",
+    "webp_path": "models/cupid_charm/gothic_core.webp",
+    "custom_emoji_id": "5985421098915733350",
+    "model_id": "5346151178667323877",
+    "telegram_document_id": "5346151178667323877",
+    "telegram_file_id": "BQACAgIAAxUAAWr87I0BqkU6qIfIEAZSYRFq81vyAALlcQACLFgxSn-6pvHp3Wf7HgQ"
+  },
+  {
+    "name": "faerie",
+    "rarity_percent": 1.0,
+    "tgs_path": "models/cupid_charm/faerie.tgs",
+    "webp_path": "models/cupid_charm/faerie.webp",
+    "custom_emoji_id": "5988029312295511321",
+    "model_id": "5346179168969189268",
+    "telegram_document_id": "5346179168969189268",
+    "telegram_file_id": "BQACAgIAAxUAAWr87I2zSVySsvOXwAoMM5DAG0EvAAKUZwACoXExSjnAgq6Zkg2tHgQ"
+  },
+  {
+    "name": "titanic",
+    "rarity_percent": 1.5,
+    "tgs_path": "models/cupid_charm/titanic.tgs",
+    "webp_path": "models/cupid_charm/titanic.webp",
+    "custom_emoji_id": "5987958372320687495",
+    "model_id": "5346197182062031289",
+    "telegram_document_id": "5346197182062031289",
+    "telegram_file_id": "BQACAgIAAxUAAWr87I2w8Ha_IYH6uLmxvhTWQTtIAAK5cQACA4IxSh0rlnalAeb5HgQ"
+  },
+  {
+    "name": "gift_wrap",
+    "rarity_percent": 2.5,
+    "tgs_path": "models/cupid_charm/gift_wrap.tgs",
+    "webp_path": "models/cupid_charm/gift_wrap.webp",
+    "custom_emoji_id": "5985398022056453008",
+    "model_id": "5346238125985264049",
+    "telegram_document_id": "5346238125985264049",
+    "telegram_file_id": "BQACAgIAAxUAAWr87I3cyDdOdNF6OIibNf_FJVF3AAKxcQACQKcxSi9MmjXOI-PmHgQ"
+  },
+  {
+    "name": "pepe_love",
+    "rarity_percent": 1.0,
+    "tgs_path": "models/cupid_charm/pepe_love.tgs",
+    "webp_path": "models/cupid_charm/pepe_love.webp",
+    "custom_emoji_id": "5987796288844865034",
+    "model_id": "5346334771339358996",
+    "telegram_document_id": "5346334771339358996",
+    "telegram_file_id": "BQACAgIAAxUAAWr87I3gIbY4KJ6R5IgNMbHc5FI4AAIUcwACJv8xSuQCu4xu4-FcHgQ"
+  },
+  {
+    "name": "padlock",
+    "rarity_percent": 2.5,
+    "tgs_path": "models/cupid_charm/padlock.tgs",
+    "webp_path": "models/cupid_charm/padlock.webp",
+    "custom_emoji_id": "5987792715432076344",
+    "model_id": "5348261871625467094",
+    "telegram_document_id": "5348261871625467094",
+    "telegram_file_id": "BQACAgIAAxUAAWr87I1ZLP5yMkqFgVEjTv8FXK6vAALWdAAC1tc4SnqEzGt_yeWQHgQ"
+  },
+  {
+    "name": "mistress",
+    "rarity_percent": 1.5,
+    "tgs_path": "models/cupid_charm/mistress.tgs",
+    "webp_path": "models/cupid_charm/mistress.webp",
+    "custom_emoji_id": "5987744439999667835",
+    "model_id": "5348586004217364789",
+    "telegram_document_id": "5348586004217364789",
+    "telegram_file_id": "BQACAgIAAxUAAWr87I0LKHQAAQebfEJduzIfgY9fQgACNYEAAqL-OUqexIdrWaU2AR4E"
+  },
+  {
+    "name": "antique",
+    "rarity_percent": 0.5,
+    "tgs_path": "models/cupid_charm/antique.tgs",
+    "webp_path": "models/cupid_charm/antique.webp",
+    "custom_emoji_id": "5985813182185217953",
+    "model_id": "5350569553258640171",
+    "telegram_document_id": "5350569553258640171",
+    "telegram_file_id": "BQACAgIAAxUAAWr87I1jpX1wKH5Ad8s4MtI7kSBlAAIrcwACqQpBSg28pNQdNoeUHgQ"
+  },
+  {
+    "name": "sorceress",
+    "rarity_percent": 1.0,
+    "tgs_path": "models/cupid_charm/sorceress.tgs",
+    "webp_path": "models/cupid_charm/sorceress.webp",
+    "custom_emoji_id": "5985830284744989956",
+    "model_id": "5352652719771382311",
+    "telegram_document_id": "5352652719771382311",
+    "telegram_file_id": "BQACAgIAAxUAAWr87I3R-r1Gk3yFeth5aazacRQ6AAIncgACSnFISoYgRkMfWJ9AHgQ"
+  },
+  {
+    "name": "burning_love",
+    "rarity_percent": 2.0,
+    "tgs_path": "models/cupid_charm/burning_love.tgs",
+    "webp_path": "models/cupid_charm/burning_love.webp",
+    "custom_emoji_id": "5985824173006528235",
+    "model_id": "5357468103959669856",
+    "telegram_document_id": "5357468103959669856",
+    "telegram_file_id": "BQACAgIAAxUAAWr87I2KiNSgksDKs7Gw2thwP0iEAAJgbAAC24xZSq4Kdzd948RMHgQ"
+  },
+  {
+    "name": "bubbles",
+    "rarity_percent": 3.0,
+    "tgs_path": "models/cupid_charm/bubbles.tgs",
+    "webp_path": "models/cupid_charm/bubbles.webp",
+    "custom_emoji_id": "5987880534628376619",
+    "model_id": "5359684654976757645",
+    "telegram_document_id": "5359684654976757645",
+    "telegram_file_id": "BQACAgIAAxUAAWr87I08XvybS21oshNP5cROpDlzAAKNbwACzGxhShkRF7nrrz0rHgQ"
+  },
+  {
+    "name": "white_claws",
+    "rarity_percent": 3.0,
+    "tgs_path": "models/cupid_charm/white_claws.tgs",
+    "webp_path": "models/cupid_charm/white_claws.webp",
+    "custom_emoji_id": "5987600339551918811",
+    "model_id": "5363892782328997199",
+    "telegram_document_id": "5363892782328997199",
+    "telegram_file_id": "BQACAgIAAxUAAWr87I1waAWZikD6SpbPC_3chvfIAAJPZQACEWBwSojKIRvOZGaDHgQ"
+  },
+  {
+    "name": "glamour",
+    "rarity_percent": 3.0,
+    "tgs_path": "models/cupid_charm/glamour.tgs",
+    "webp_path": "models/cupid_charm/glamour.webp",
+    "custom_emoji_id": "5987753803028375356",
+    "model_id": "5363944416425832306",
+    "telegram_document_id": "5363944416425832306",
+    "telegram_file_id": "BQACAgIAAxUAAWr87I34CJlOPy7VKzlLuIaOMQs1AAJybwACB49wSg4ECPCRZNOEHgQ"
+  },
+  {
+    "name": "starlight",
+    "rarity_percent": 2.5,
+    "tgs_path": "models/cupid_charm/starlight.tgs",
+    "webp_path": "models/cupid_charm/starlight.webp",
+    "custom_emoji_id": "5987799772063342368",
+    "model_id": "5364231788392641533",
+    "telegram_document_id": "5364231788392641533",
+    "telegram_file_id": "BQACAgIAAxUAAWr87I1jNM3I1249fYZrVLi98V0-AAL9cwACZJRxSpJdTNx0Jk7KHgQ"
+  },
+  {
+    "name": "crystal_clear",
+    "rarity_percent": 2.5,
+    "tgs_path": "models/cupid_charm/crystal_clear.tgs",
+    "webp_path": "models/cupid_charm/crystal_clear.webp",
+    "custom_emoji_id": "5988076114554133450",
+    "model_id": "5364263313452591056",
+    "telegram_document_id": "5364263313452591056",
+    "telegram_file_id": "BQACAgIAAxUAAWr87I1h-t2J-2rIqBrM_RXO6rhnAALQZwACELFxSqgqrgtm5CY0HgQ"
+  },
+  {
+    "name": "soft_touch",
+    "rarity_percent": 3.0,
+    "tgs_path": "models/cupid_charm/soft_touch.tgs",
+    "webp_path": "models/cupid_charm/soft_touch.webp",
+    "custom_emoji_id": "5987699969908284821",
+    "model_id": "5366260224137129473",
+    "telegram_document_id": "5366260224137129473",
+    "telegram_file_id": "BQACAgIAAxUAAWr87I2rozIeMXnc-hz4BT6wBdOjAAIBbgACPsl4Si7avKOlNSPgHgQ"
+  },
+  {
+    "name": "moulin_rouge",
+    "rarity_percent": 2.0,
+    "tgs_path": "models/cupid_charm/moulin_rouge.tgs",
+    "webp_path": "models/cupid_charm/moulin_rouge.webp",
+    "custom_emoji_id": "5987901579968126388",
+    "model_id": "5404402024806641977",
+    "telegram_document_id": "5404402024806641977",
+    "telegram_file_id": "BQACAgIAAxUAAWr87I2O9k4GTo7wjrQ5FDGkdR0oAAI5cQACAksAAUslKffsLEbjSh4E"
+  },
+  {
+    "name": "cheetah",
+    "rarity_percent": 2.5,
+    "tgs_path": "models/cupid_charm/cheetah.tgs",
+    "webp_path": "models/cupid_charm/cheetah.webp",
+    "custom_emoji_id": "5985669919256093087",
+    "model_id": "5411513395432157508",
+    "telegram_document_id": "5411513395432157508",
+    "telegram_file_id": "BQACAgIAAxUAAWr87I2EQwjT_5gZvSl9R5hyyDfiAAJEcQACw44ZS6Rsu0YJVicNHgQ"
+  },
+  {
+    "name": "filigree",
+    "rarity_percent": 2.0,
+    "tgs_path": "models/cupid_charm/filigree.tgs",
+    "webp_path": "models/cupid_charm/filigree.webp",
+    "custom_emoji_id": "5987606618794108089",
+    "model_id": "5413694852271469863",
+    "telegram_document_id": "5413694852271469863",
+    "telegram_file_id": "BQACAgIAAxUAAWr87I10fGJxDZLDVq0LiBugbaI8AAIndQACyU4hS_cY5cbbEaa1HgQ"
+  },
+  {
+    "name": "web_locket",
+    "rarity_percent": 2.0,
+    "tgs_path": "models/cupid_charm/web_locket.tgs",
+    "webp_path": "models/cupid_charm/web_locket.webp",
+    "custom_emoji_id": "5987689992699256350",
+    "model_id": "5418313973634197401",
+    "telegram_document_id": "5418313973634197401",
+    "telegram_file_id": "BQACAgIAAxUAAWr87I0zZMqSkx2jsXEuaJ7XMU77AAKZZwAC2rcxS9DQrVdBhNepHgQ"
+  },
+  {
+    "name": "jewels",
+    "rarity_percent": 1.5,
+    "tgs_path": "models/cupid_charm/jewels.tgs",
+    "webp_path": "models/cupid_charm/jewels.webp",
+    "custom_emoji_id": "5985401264756760528",
+    "model_id": "5420245557866163740",
+    "telegram_document_id": "5420245557866163740",
+    "telegram_file_id": "BQACAgIAAxUAAWr87I2Jtn5eXYo7Mwx7GAd6prLeAAIcbgACnpQ4S8mjbVUobi0FHgQ"
+  },
+  {
+    "name": "blossom",
+    "rarity_percent": 1.5,
+    "tgs_path": "models/cupid_charm/blossom.tgs",
+    "webp_path": "models/cupid_charm/blossom.webp",
+    "custom_emoji_id": "5987761448070159949",
+    "model_id": "5422347948652523397",
+    "telegram_document_id": "5422347948652523397",
+    "telegram_file_id": "BQACAgIAAxUAAWr87I3YFSLH62v7rBZf2taVe91gAAKFbwACuwxASyWPi6-svwo1HgQ"
+  },
+  {
+    "name": "comics",
+    "rarity_percent": 2.0,
+    "tgs_path": "models/cupid_charm/comics.tgs",
+    "webp_path": "models/cupid_charm/comics.webp",
+    "custom_emoji_id": "5985502767718867088",
+    "model_id": "5422406819769247702",
+    "telegram_document_id": "5422406819769247702",
+    "telegram_file_id": "BQACAgIAAxUAAWr87I0d3rXmbqRlhOJyXgNN5dnSAALWZwACRkJAS_3sA4HA7SWnHgQ"
+  },
+  {
+    "name": "ribbons",
+    "rarity_percent": 2.0,
+    "tgs_path": "models/cupid_charm/ribbons.tgs",
+    "webp_path": "models/cupid_charm/ribbons.webp",
+    "custom_emoji_id": "5987920533658805887",
+    "model_id": "5422853380403914480",
+    "telegram_document_id": "5422853380403914480",
+    "telegram_file_id": "BQACAgIAAxUAAWr87I04-wYtHvYKLowQ9PienULgAALwZgACa9hBSw6gMRFB34jNHgQ"
+  },
+  {
+    "name": "cupid_pay",
+    "rarity_percent": 2.0,
+    "tgs_path": "models/cupid_charm/cupid_pay.tgs",
+    "webp_path": "models/cupid_charm/cupid_pay.webp",
+    "custom_emoji_id": "5987675355450711331",
+    "model_id": "5424669533094833569",
+    "telegram_document_id": "5424669533094833569",
+    "telegram_file_id": "BQACAgIAAxUAAWr87I2q7K7cMqCwP3V5GHyKmAVaAAKhbQACM0xIS3Aqotj-pDtdHgQ"
+  },
+  {
+    "name": "surgery",
+    "rarity_percent": 2.0,
+    "tgs_path": "models/cupid_charm/surgery.tgs",
+    "webp_path": "models/cupid_charm/surgery.webp",
+    "custom_emoji_id": "5987754777985949746",
+    "model_id": "5424965280247866208",
+    "telegram_document_id": "5424965280247866208",
+    "telegram_file_id": "BQACAgIAAxUAAWr87I0caMSL61WpbLynK2hUWEWyAAJgYwACLllJSybnbqIfhdz3HgQ"
+  },
+  {
+    "name": "puzzle",
+    "rarity_percent": 1.5,
+    "tgs_path": "models/cupid_charm/puzzle.tgs",
+    "webp_path": "models/cupid_charm/puzzle.webp",
+    "custom_emoji_id": "5987846986638826968",
+    "model_id": "5427110122490981673",
+    "telegram_document_id": "5427110122490981673",
+    "telegram_file_id": "BQACAgIAAxUAAWr87I1ULdgrJwfQXvUntO-gi4_EAAIpbQAC5_dQS1D9glpTh6AcHgQ"
+  },
+  {
+    "name": "cogwheel",
+    "rarity_percent": 0.5,
+    "tgs_path": "models/cupid_charm/cogwheel.tgs",
+    "webp_path": "models/cupid_charm/cogwheel.webp",
+    "custom_emoji_id": "5985501062616851107",
+    "model_id": "5427112948579459120",
+    "telegram_document_id": "5427112948579459120",
+    "telegram_file_id": "BQACAgIAAxUAAWr87I1LCur23n9lbW7Xp63ihrKdAAIwYAACefpQS_3eWRFGIArZHgQ"
+  },
+  {
+    "name": "obsidian",
+    "rarity_percent": 3.0,
+    "tgs_path": "models/cupid_charm/obsidian.tgs",
+    "webp_path": "models/cupid_charm/obsidian.webp",
+    "custom_emoji_id": "5985679982364467648",
+    "model_id": "5429385248272053065",
+    "telegram_document_id": "5429385248272053065",
+    "telegram_file_id": "BQACAgIAAxUAAWr87I17jlNSHjGBIA1-oLdJTr94AAJJcwACHg1ZS621UAErj0sCHgQ"
+  },
+  {
+    "name": "moon_prism",
+    "rarity_percent": 0.5,
+    "tgs_path": "models/cupid_charm/moon_prism.tgs",
+    "webp_path": "models/cupid_charm/moon_prism.webp",
+    "custom_emoji_id": "5429391342830645304",
+    "model_id": "5429391342830645304",
+    "telegram_document_id": "5429391342830645304",
+    "telegram_file_id": "BQACAgIAAxUAAWr87I3u5z6gNne76w732o0Uz_krAAI4cAACqRJZS-dCD76wTFj5HgQ"
+  }
+]
