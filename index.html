@@ -439,7 +439,8 @@ const accsLoad=()=>{try{return JSON.parse(localStorage.getItem(KEY+'-accs'))||{}
 const findAcc=num=>{const d=dg(num);if(!d)return null;const A=accsLoad();for(const k in A){const a=A[k],u=a&&a.user;if(u&&[u.first,u.number,...(a.nums||[])].some(n=>dg(n)===d))return a}return null};
 /* ===== Облако сообщений: Firebase Realtime Database по REST, без SDK. Структура: users/{номер}, names/{username}, u/{номер}/{box,reqs,fr} ===== */
 const FBK='ig-fb-url',FB_RULES='{\n  "rules": {\n    "users": {".read": true, ".write": true},\n    "names": {".read": true, "$n": {".write": "!data.exists() || newData.val() === data.val()"}},\n    "u": {"$me": {".read": true, ".write": true}}\n  }\n}';
-const cloudUrl=()=>{try{return(localStorage.getItem(FBK)||'').trim().replace(/\/+$/,'')}catch(e){return ''}};
+const FB_DEFAULT='https://introgram-b3725-default-rtdb.firebaseio.com';
+const cloudUrl=()=>FB_DEFAULT;
 const cloudOn=()=>!!cloudUrl()&&!!S.user;
 const myUid=()=>S.user?dg(S.user.first):'';
 const CCOL=['#c2537a','#4766c9','#7a8f2a','#b0672a','#2f9d8f','#8a5cc2'];
