@@ -555,12 +555,19 @@ const cloudPut=(path,b)=>fbReq('PUT',path,b).catch(cloudWarn);
 const isUid=x=>/^\d{5,20}$/.test(String(x));
 function addReal(uid,p){if(!isUid(uid)||!p||typeof p!=='object')return null;const id='r'+uid;S.real??={};S.real[id]={n:(String(p.n||'').replace(/[<>&"'`\\]/g,'').trim().slice(0,40))||'Без имени',u:String(p.u||'').toLowerCase().replace(/[^a-z0-9_]/g,'').slice(0,32)||'user'+uid.slice(-4),c:/^#[0-9a-f]{6}$/i.test(p.c||'')?p.c:colorOf(uid),ava:goodAva(p.a)?p.a:'',uid,real:1,es:EMOS.includes(p.es)?p.es:'',nu:Array.isArray(p.nu)?p.nu.map(x=>String(x).toLowerCase().replace(/[^a-z0-9_]/g,'').slice(0,32)).filter(Boolean).slice(0,30):[],g:Object.values(p.g||{}).map(x=>x&&x.k).filter(k=>GIFTS0[k]||(isNft(k)&&nftOf(k))).slice(-60),pr:Math.max(0,Number(p.pr)||0)};PEOPLE[id]=S.real[id];DEMO[id]??={gifts:[],bio:'Пользователь Introgram',ch:'',post:'',subs:0};return id}
 function hydrate(){for(const id in(S.real||{})){PEOPLE[id]=S.real[id];DEMO[id]??={gifts:[],bio:'Пользователь Introgram',ch:'',post:'',subs:0}}}
-async function cloudPublish(){if(!cloudOn())return;const u=S.user,me=myUid(),un=u.active||u.base;try{await fbReq('PATCH','users/'+me,{n:u.name,u:un,c:colorOf(me),a:goodAva(u.ava)?u.ava:null,nu:[...new Set([u.base,...(S.nfts||[])])].filter(x=>x&&x!==un).slice(0,30),pr:isPrem()?S.prem.until:null,es:myEmo()||null});for(const nm of [...new Set([un,...(S.nfts||[])])]){const cur=await fbReq('GET','names/'+nm);if(cur===null||cur===me)await fbReq('PUT','names/'+nm,me)}}catch(e){cloudWarn(e)}}
+async function cloudPublish(){if(!cloudOn())return;CS.pub=Date.now();const u=S.user,me=myUid(),un=u.active||u.base;try{await fbReq('PATCH','users/'+me,{n:u.name,u:un,c:colorOf(me),a:goodAva(u.ava)?u.ava:null,nu:[...new Set([u.base,...(S.nfts||[])])].filter(x=>x&&x!==un).slice(0,30),pr:isPrem()?S.prem.until:null,es:myEmo()||null});for(const nm of [...new Set([un,...(S.nfts||[])])]){const cur=await fbReq('GET','names/'+nm);if(cur===null||cur===me)await fbReq('PUT','names/'+nm,me)}}catch(e){cloudWarn(e)}}
 function cloudClose(){if(CES){CES.close();CES=null}CT={};CS.ok=null}
-function cloudConnect(){cloudClose();if(!cloudOn())return;try{const es=new EventSource(cloudUrl()+'/u/'+myUid()+'.json');CES=es;
- es.addEventListener('put',e=>{try{cloudApply(JSON.parse(e.data),false)}catch(x){}});es.addEventListener('patch',e=>{try{cloudApply(JSON.parse(e.data),true)}catch(x){}});
- es.onopen=()=>cloudSet(true);es.onerror=()=>cloudSet(false)}catch(e){cloudSet(false)}}
+function cloudConnect(){cloudClose();if(!cloudOn())return;try{CS.last=Date.now();const es=new EventSource(cloudUrl()+'/u/'+myUid()+'.json');CES=es;
+ es.addEventListener('put',e=>{CS.last=Date.now();try{cloudApply(JSON.parse(e.data),false)}catch(x){}});es.addEventListener('patch',e=>{CS.last=Date.now();try{cloudApply(JSON.parse(e.data),true)}catch(x){}});es.addEventListener('keep-alive',()=>{CS.last=Date.now()});
+ es.onopen=()=>{CS.last=Date.now();cloudSet(true);retryFailed();if(Date.now()-(CS.pub||0)>60000)cloudPublish()};es.onerror=()=>cloudSet(false)}catch(e){cloudSet(false)}}
 function cloudTick(){const key=S.user&&cloudUrl()?cloudUrl()+'|'+myUid()+'|'+S.user.name+'|'+(S.user.active||S.user.base)+'|'+(S.nfts||[]).join(',')+'|'+(isPrem()?S.prem.until:0)+'|'+myEmo():'';if(key===CKEY)return;CKEY=key;cloudClose();if(key){cloudPublish();cloudConnect()}}
+/* Переподключение: после сна телефона, смены сети или тихого обрыва соединение само не оживает. Firebase шлёт keep-alive примерно раз в 30 с; если тишина дольше 75 с, подключаемся заново */
+function cloudRevive(force){if(!cloudOn())return;if(force||!CES||CES.readyState===2||(navigator.onLine!==false&&Date.now()-(CS.last||0)>75000))cloudConnect()}
+setInterval(()=>{if(!document.hidden)cloudRevive(false)},15000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)cloudRevive(false)});
+window.addEventListener('online',()=>cloudRevive(true));
+/* Повторная отправка сообщений с пометкой «не отправлено» (текст, фото, голосовые). Получатель отбрасывает повторы по id, дублей не будет */
+function retryFailed(){if(!cloudOn())return;for(const chat in(S.chats||{})){const to=targets(chat);if(!to.length)continue;for(const msg of S.chats[chat]){if(!msg||!msg.me||!msg.fail||!msg.id||msg.g||msg.n)continue;const data=MED[mkey(msg.id)],o={i:msg.id,t:msg.t||null,re:msg.re||null,gr:isGroup(chat)?chat:null};if(msg.v){if(!data)continue;o.v=data;o.d=msg.v.d}if(msg.p){if(!data)continue;o.p=data}if(!(o.t||o.v||o.p))continue;msg.fail=0;fan(to,o).then(()=>render()).catch(()=>{msg.fail=1})}}}
 /* ===== Уведомления: Android (Capacitor LocalNotifications) или Notification API ===== */
 const LN=()=>{try{return window.Capacitor&&Capacitor.Plugins&&Capacitor.Plugins.LocalNotifications}catch(e){return null}};
 let NID=1,NASK=false;
@@ -585,8 +592,10 @@ function cloudSync(){if(!S.user)return;let ch=false;
 async function cloudSend(id,msg){const p=PEOPLE[id];if(!p||!p.uid)return;try{await fbReq('POST','u/'+p.uid+'/box',{f:myUid(),t:msg.t||null,g:msg.g||null,ts:{'.sv':'timestamp'}})}catch(e){msg.fail=1;toast('Не отправлено: нет связи с облаком');render()}}
 const cloudReq=id=>cloudPut('u/'+PEOPLE[id].uid+'/reqs/'+myUid(),{at:{'.sv':'timestamp'}});
 function cloudAccept(id){const uid=PEOPLE[id].uid,me=myUid();cloudPut('u/'+uid+'/fr/'+me,1);cloudPut('u/'+me+'/fr/'+uid,1);fbReq('DELETE','u/'+me+'/reqs/'+uid).catch(()=>{})}
-async function cloudFind(qs){const raw=(qs||'').trim();if(!raw)return[];let uid;if(/^\+?[\d\s()-]{5,}$/.test(raw))uid=dg(raw);else{const t=raw.replace(/^@/,'').toLowerCase().replace(/[^a-z0-9_]/g,'');if(!t)return[];uid=await fbReq('GET','names/'+t)}
- if(!isUid(uid)||uid===myUid())return[];const p=await fbReq('GET','users/'+uid);const id=p&&addReal(uid,p);return id?[id]:[]}
+async function cloudFind(qs){const raw=(qs||'').trim();if(!raw)return[];const cands=[];
+ if(/^\+?[\d\s()-]{5,}$/.test(raw)){const d=dg(raw);cands.push(d);if(!/^\s*\+/.test(raw)){if(d.length===8)cands.push('888'+d);if(d.length===11&&d[0]==='8')cands.push('7'+d.slice(1));if(d.length===10)cands.push('7'+d,'1'+d)}}
+ else{const t=raw.replace(/^@/,'').toLowerCase().replace(/[^a-z0-9_]/g,'');if(!t)return[];cands.push(await fbReq('GET','names/'+t))}
+ const out=[];for(const uid of [...new Set(cands)]){if(!isUid(uid)||uid===myUid())continue;const p=await fbReq('GET','users/'+uid);const id=p&&addReal(uid,p);if(id&&!out.includes(id))out.push(id)}return out}
 const cloudNameFree=(u,uid)=>fbReq('GET','names/'+u).then(v=>v===null||v===uid).catch(()=>true);
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S));if(S.user){const A=accsLoad();A[dg(S.user.first)]=S;localStorage.setItem(KEY+'-accs',JSON.stringify(A))}}catch(e){}};
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -802,11 +811,13 @@ function chats(){if(S.cht==='ch')return chView();const c=S.chat&&S.friends.inclu
 const page=(title,body)=>`<div class="head"><h2 class="grow">${title}</h2>${btn('wallet',st(S.bal)+' &nbsp;+')}</div><div class="scroll">${body}</div>`;
 const person=(id,act)=>`<div class="row">${pav(id)}<div class="grow"><b>${PEOPLE[id].n}${emo(id)}${isPrPeer(id)?pBadge():''}</b><div class="small muted">@${PEOPLE[id].u}</div></div>${act}</div>`;
 function friends(){
- const others=Object.keys(PEOPLE).filter(i=>i!=='sys'&&!['anya','max','lena','ilya'].includes(i)&&!PEOPLE[i].real&&!S.friends.includes(i)&&!S.incoming.includes(i));
- const found=[...FOUND.filter(i=>PEOPLE[i]&&!S.friends.includes(i)&&!S.incoming.includes(i)),...others.filter(i=>(PEOPLE[i].u+PEOPLE[i].n).toLowerCase().includes(q.toLowerCase().replace('@','')))];
+ const others=Object.keys(PEOPLE).filter(i=>i!=='sys'&&!['anya','max','lena','ilya'].includes(i)&&(!PEOPLE[i].real||q)&&!S.friends.includes(i)&&!S.incoming.includes(i));
+ const found=[...new Set([...FOUND.filter(i=>PEOPLE[i]&&!S.friends.includes(i)&&!S.incoming.includes(i)),...others.filter(i=>(PEOPLE[i].u+PEOPLE[i].n).toLowerCase().includes(q.toLowerCase().replace('@','')))])];
+ const sr=CS.sr&&CS.sr.q===q?CS.sr:null,seen=FOUND.find(i=>PEOPLE[i]&&(S.friends.includes(i)||S.incoming.includes(i)));
+ const nomsg=sr&&sr.busy?'Ищу…':sr&&sr.err?sr.err:seen?(S.friends.includes(seen)?'Этот человек уже у вас в друзьях':'Этот человек уже отправил вам заявку, она выше'):cloudOn()&&!/[a-z0-9]/i.test(q)?'Искать можно по @username или по номеру телефона':'Никого не нашли. Проверьте @username или номер телефона (с кодом страны)';
  return page('Друзья',`<form data-f="search" class="seg" style="flex-wrap:nowrap"><input id="q" aria-label="Поиск людей" placeholder="${cloudOn()?'@username или номер телефона':'Имя или @username'}" value="${esc(q)}"><button>Найти</button></form>
  ${S.incoming.length?`<h3>Входящие заявки</h3><div class="items">${S.incoming.map(i=>person(i,btn('accept','Принять',i,'pri'))).join('')}</div>`:''}
- ${found.length?`<h3>Можно добавить</h3><div class="items">${found.map(i=>person(i,btn('add',S.sent.includes(i)?'Заявка отправлена':'Добавить',i,'',S.sent.includes(i)))).join('')}</div>`:q?'<p class="muted">Новых людей по этому запросу нет. Попробуйте другое имя.</p>':''}
+ ${found.length?`<h3>Можно добавить</h3><div class="items">${found.map(i=>person(i,btn('add',S.sent.includes(i)?'Заявка отправлена':'Добавить',i,'',S.sent.includes(i)))).join('')}</div>`:q?`<p class="muted">${nomsg}</p>`:''}
  <h3>Ваши друзья</h3><div class="items">${S.friends.map(i=>person(i,btn('open','Написать',i))).join('')}</div>`)}
 const shop=()=>page('Магазин подарков',`<p class="muted">Выберите подарок, а затем друга.</p><h3>Telegram Collectibles</h3><p class="small muted">Примеры коллекционных подарков Telegram. Превью загружаются с Fragment; цены и покупка внутри Introgram демонстрационные. Ссылки открывают соответствующие страницы подарков Telegram.</p><div class="grid">${CATN.map(n=>{const k='nft:'+n.id;return `<div class="card">${art(k)}<b>${esc(n.name)} #${n.num}</b><span class="small muted">${esc(n.collection)}</span>${st(n.price)}${btn('gift','Подарить',k,'pri')}<a class="small" href="${n.telegram}" target="_blank" rel="noopener noreferrer">Открыть в Telegram ↗</a></div>`}).join('')}</div>${tgModelSection()}`);
 
@@ -859,7 +870,7 @@ function profile(){const u=S.user,shown=S.gifts.map((g,i)=>({...g,i}));
  ${premPromo()}${emoPicker()}
  <h3 id="gifts">Полученные подарки</h3>${shown.length?`<div class="grid">${shown.map(g=>`<div class="card">${art(g.k)}<b>${GIFTS[g.k].n}</b><span class="small muted">${g.from==='me'?'Создано вами':g.from==='self'?'Подарок себе':'от: '+(PEOPLE[g.from]||{n:'—'}).n}</span>${btn('nft','Свойства',g.k+':'+serial(g.k,g.i))}${isPrem()?btn('wear',S.worn===g.i?'Снять':'Надеть',g.i,'pri'):btn('wear',LOCK+' Надеть',g.i,'pri')}${btn('hide',S.hidden.includes(g.i)?'Показать у аватара':'Убрать от аватара',g.i)}${isNft(g.k)&&S.mine.some(x=>x.id===g.k.slice(4))?btn('nftedit','Изменить',g.k.slice(4)):''}</div>`).join('')}</div>`:'<p class="muted">Пока пусто. Подарки от друзей появятся здесь.</p>'}
  <h3>Аватар</h3><p class="small muted">Своё фото вместо буквы. Его увидят и собеседники.</p><div class="seg"><label class="pri" style="display:inline-block;padding:10px 16px;border-radius:12px;cursor:pointer;font-weight:700">${u.ava?'Заменить фото':'Загрузить фото'}<input id="avafile" type="file" accept="image/*" hidden></label>${u.ava?btn('avarm','Убрать фото'):''}</div>
- <h3>Имя пользователя</h3><div class="seg">${[u.base,...S.nfts].map(n=>`<button data-a="usename" data-v="${esc(n)}" aria-pressed="${u.active===n}">@${esc(n)}</button>`).join('')}</div><div class="small muted">Создать свой юзернейм-NFT (бесплатно, 5–32 символа: a–z, 0–9, _)</div><div class="seg"><input id="unnft" maxlength="32" autocapitalize="off" autocomplete="off" placeholder="@username" style="flex:1;min-width:0"><button type="button" class="pri" data-a="mkunnft">Создать</button></div>
+ <h3>Имя пользователя</h3><div class="seg">${[u.base,...S.nfts].map(n=>`<button data-a="usename" data-v="${esc(n)}" aria-pressed="${u.active===n}">@${esc(n)}</button>`).join('')}</div>${dg(u.first)==='88877770505'?`<div class="small muted">Создать свой юзернейм-NFT (бесплатно, 5–32 символа: a–z, 0–9, _)</div><div class="seg"><input id="unnft" maxlength="32" autocapitalize="off" autocomplete="off" placeholder="@username" style="flex:1;min-width:0"><button type="button" class="pri" data-a="mkunnft">Создать</button></div>`:''}
  ${S.nums.length?`<h3>Номер в профиле</h3><div class="seg">${[u.first,...S.nums.filter(n=>n!==u.first)].map(n=>`<button data-a="usenum" data-v="${esc(n)}" aria-pressed="${u.number===n}">${esc(n)}</button>`).join('')}</div>`:''}
  ${deco('Рамки аватара',FRAMES,S.frames,S.frame,'frame',k=>`<div style="padding:8px">${av(u.name,'#3390ec','fr-'+k)}</div>`)}
  <h3 id="deco-bg">Фон профиля ${PCHIP}</h3>${plock(`<p class="small muted">Цвет фона шапки профиля. Он не зависит от надетого подарка. Работает при обоях «Обычный фон».</p><div class="seg">${btn('herobg','Стандартный','')}${BACKS.map(b=>btn('herobg',b[0],b[1]+'|'+b[2])).join('')}</div><div class="seg"><label class="grow small muted" for="hbg1">Цвет 1<input id="hbg1" type="color" value="${(S.heroBg||{c1:NEU[0]}).c1}" style="padding:2px;height:40px"></label><label class="grow small muted" for="hbg2">Цвет 2<input id="hbg2" type="color" value="${(S.heroBg||{c2:NEU[1]}).c2}" style="padding:2px;height:40px"></label></div>`,'bg')}
@@ -936,7 +947,7 @@ const A={tgmore:()=>{TG_LIMIT+=48;},tgbuy:v=>modal={type:'tgbuy',id:v},tgbuyok:(
  buynum:v=>{const p=NUMS.find(x=>x[0]===v)[1];if(!S.nums.includes(v)&&pay(p,'Номер '+v)){S.nums.push(v);toast('Номер куплен. Выберите его в профиле.')}},
  buyplain:v=>{if(!S.plainBought&&pay(700,'Номер '+v)){S.nums.push(v);S.plainBought=true;toast('Номер куплен. Выберите его в профиле.')}},
  buynft:v=>{const p=NFTS.find(x=>x[0]===v)[1];if(!S.nfts.includes(v)&&pay(p,'Юзернейм @'+v)){S.nfts.push(v);toast('Юзернейм куплен. Выберите его в профиле.')}},
- mkunnft:()=>{const n=val('unnft').replace('@','').trim().toLowerCase();if(!/^[a-z][a-z0-9_]{4,31}$/.test(n))return toast('Нужно 5–32 символа: a–z, 0–9, _, первая — буква');if(n===S.user.base||S.nfts.includes(n)||NFTS.some(x=>x[0]===n)||Object.values(PEOPLE).some(p=>String(p.u||'').toLowerCase()===n))return toast('Этот юзернейм уже занят');S.nfts.push(n);S.user.active=n;toast('Юзернейм @'+n+' создан и выбран')},
+ mkunnft:()=>{if(dg(S.user&&S.user.first)!=='88877770505')return toast('Создавать юзернейм-NFT может только владелец номера +888 7777 0505');const n=val('unnft').replace('@','').trim().toLowerCase();if(!/^[a-z][a-z0-9_]{4,31}$/.test(n))return toast('Нужно 5–32 символа: a–z, 0–9, _, первая — буква');if(n===S.user.base||S.nfts.includes(n)||NFTS.some(x=>x[0]===n)||Object.values(PEOPLE).some(p=>String(p.u||'').toLowerCase()===n))return toast('Этот юзернейм уже занят');S.nfts.push(n);S.user.active=n;toast('Юзернейм @'+n+' создан и выбран')},
  usename:v=>S.user.active=v,usenum:v=>S.user.number=v,
  hide:v=>{const i=+v;S.hidden=S.hidden.includes(i)?S.hidden.filter(x=>x!==i):[...S.hidden,i]},
  frame:v=>{if(S.frames.includes(v)||pay(FRAMES[v].p,'Рамка «'+FRAMES[v].n+'»')){if(!S.frames.includes(v))S.frames.push(v);S.frame=v}},
@@ -974,7 +985,7 @@ const F={
   cloudNameFree(un,myUid()).then(ok=>{EP.busy=false;if(!ok){EP.err='Это имя занято, выберите другое';render();return}
    done();const old=u.base;u.base=un;if(u.active===old)u.active=un;EP={on:false,busy:false,err:''};save();cloudPublish();toast('Профиль сохранён');render()}).catch(()=>{EP.busy=false;EP.err='Нет связи с базой';render()})},
  botans:()=>{if(parseInt(val('botans'))!==BOT.a+BOT.b)return toast('Неверно, попробуйте ещё раз');botIssue()},
- search:()=>{q=val('q');FOUND=[];if(cloudOn())cloudFind(q).then(ids=>{FOUND=ids;render()}).catch(cloudWarn)},
+ search:()=>{q=val('q');FOUND=[];const sr=CS.sr={q,busy:false,err:''};if(cloudOn()&&q){sr.busy=true;cloudFind(q).then(ids=>{if(CS.sr!==sr)return;FOUND=ids;sr.busy=false;render()}).catch(e=>{if(CS.sr!==sr)return;sr.busy=false;sr.err='Нет связи с базой. Проверьте интернет и попробуйте ещё раз';cloudWarn(e);render()})}},
  edit:()=>{S.bio=val('bio');S.channel=val('channel');S.bday=val('bday');S.hours=val('hours');S.geo=val('geo');S.musicT=val('musicT');S.musicA=val('musicA');modal=null},
  send:()=>{const t=val('text');if(!t||!S.chat)return;const msg={me:1,t,at:now()};S.chats[S.chat].push(msg);document.getElementById('text').value='';if(PEOPLE[S.chat]&&PEOPLE[S.chat].real)cloudSend(S.chat,msg)}};
 function val(id){return (document.getElementById(id)?.value||'').trim()}
@@ -1203,6 +1214,8 @@ Object.assign(A,{
 for(const k of ['wall','herobg','setpat','patmode','wear','frame']){const f=A[k];A[k]=v=>{
  const free=k==='wall'?v==='none':k==='herobg'||k==='setpat'?!v:k==='frame'?!(FRAMES[v]&&FRAMES[v].prem):false;
  if(!isPrem()&&!free){modal={type:'prem',why:k==='herobg'?'bg':k==='setpat'||k==='patmode'?'pat':k};return}return f(v)}}
+Object.assign(DICT,{"Создавать юзернейм-NFT может только владелец номера +888 7777 0505":"Only the owner of +888 7777 0505 can create username NFTs"});
+Object.assign(DICT,{"Ищу…":"Searching…","Нет связи с базой. Проверьте интернет и попробуйте ещё раз":"No connection to the database. Check your internet and try again","Этот человек уже у вас в друзьях":"This person is already your friend","Этот человек уже отправил вам заявку, она выше":"This person already sent you a request, it is above","Искать можно по @username или по номеру телефона":"You can search by @username or phone number","Никого не нашли. Проверьте @username или номер телефона (с кодом страны)":"Nobody found. Check the @username or phone number (with country code)"});
 Object.assign(F,{premcode:()=>{premActivate()}});
 document.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.classList&&e.target.classList.contains('plock')){e.preventDefault();A.prem(e.target.dataset.v);render()}});
 
