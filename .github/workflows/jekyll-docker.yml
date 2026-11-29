@@ -41,8 +41,10 @@ jobs:
 
       - name: Build debug APK
         run: |
+          # старые package.json из репозитория (Capacitor 6) мешают установке; в самом репозитории они не удаляются
+          rm -rf package.json package-lock.json node_modules
           npm init -y
-          npm i @capacitor/core @capacitor/cli @capacitor/android @capacitor/local-notifications
+          npm i @capacitor/core@7 @capacitor/cli@7 @capacitor/android@7 @capacitor/local-notifications@7
           npx cap init Introgram com.achorr14.introgram --web-dir=www
           npx cap add android
           # Иконка приложения из icon.png в корне репозитория
@@ -86,4 +88,3 @@ jobs:
       - name: Deploy update to GitHub Pages
         id: deploy
         uses: actions/deploy-pages@v4
-
