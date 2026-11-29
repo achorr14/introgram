@@ -539,7 +539,7 @@ const dg=n=>String(n||'').replace(/\D/g,'');
 const accsLoad=()=>{try{return JSON.parse(localStorage.getItem(KEY+'-accs'))||{}}catch(e){return{}}};
 const findAcc=num=>{const d=dg(num);if(!d)return null;const A=accsLoad();for(const k in A){const a=A[k],u=a&&a.user;if(u&&[u.first,u.number,...(a.nums||[])].some(n=>dg(n)===d))return a}return null};
 /* ===== Облако сообщений: Firebase Realtime Database по REST, без SDK. Структура: users/{номер}, names/{username}, u/{номер}/{box,reqs,fr} ===== */
-const FBK='ig-fb-url',FB_RULES='{\n  "rules": {\n    ".read": false,\n    ".write": false,\n    "users": {"$u": {".read": true, ".write": true}},\n    "names": {"$n": {".read": true, ".write": "!data.exists() || newData.val() === data.val()"}},\n    "u": {"$me": {".read": true, ".write": true}},\n    "issued": {"$n": {".read": true, ".write": "!data.exists()", ".validate": "newData.hasChildren([\'h\',\'t\']) && newData.child(\'h\').isString() && newData.child(\'h\').val().length === 64"}},\n    "dev": {"$d": {".read": true, ".write": true}},\n    "ch": {"$h": {".read": true, ".write": true}},\n    "chp": {"$h": {".read": true, ".write": true}},\n    "chs": {"$h": {".read": true, ".write": true}},\n    "premused": {"$c": {".read": true, ".write": "!data.exists()"}}\n  }\n}';
+const FBK='ig-fb-url',FB_RULES='{\n  "rules": {\n    ".read": false,\n    ".write": false,\n    "users": {"$u": {".read": true, ".write": true}},\n    "names": {"$n": {".read": true, ".write": "!data.exists() || newData.val() === data.val()"}},\n    "u": {"$me": {".read": true, ".write": true}},\n    "issued": {"$n": {".read": true, ".write": "!data.exists()", ".validate": "newData.hasChildren([\'h\',\'t\']) && newData.child(\'h\').isString() && newData.child(\'h\').val().length === 64"}},\n    "dev": {"$d": {".read": true, ".write": true}},\n    "ch": {"$h": {".read": true, ".write": true}},\n    "chp": {"$h": {".read": true, ".write": true}},\n    "chs": {"$h": {".read": true, ".write": true}},\n    "backup": {"$u": {".read": true, ".write": true, ".validate": "newData.hasChildren([\'v\',\'iv\',\'data\',\'t\']) && newData.child(\'data\').isString() && newData.child(\'data\').val().length <= 4500000"}},\n    "premused": {"$c": {".read": true, ".write": "!data.exists()"}}\n  }\n}';
 const FB_DEFAULT='https://introgram-b3725-default-rtdb.firebaseio.com';
 const cloudUrl=()=>FB_DEFAULT;
 const cloudOn=()=>!!cloudUrl()&&!!S.user;
@@ -865,7 +865,7 @@ function profile(){const u=S.user,shown=S.gifts.map((g,i)=>({...g,i}));
  <h3 id="deco-bg">Фон профиля ${PCHIP}</h3>${plock(`<p class="small muted">Цвет фона шапки профиля. Он не зависит от надетого подарка. Работает при обоях «Обычный фон».</p><div class="seg">${btn('herobg','Стандартный','')}${BACKS.map(b=>btn('herobg',b[0],b[1]+'|'+b[2])).join('')}</div><div class="seg"><label class="grow small muted" for="hbg1">Цвет 1<input id="hbg1" type="color" value="${(S.heroBg||{c1:NEU[0]}).c1}" style="padding:2px;height:40px"></label><label class="grow small muted" for="hbg2">Цвет 2<input id="hbg2" type="color" value="${(S.heroBg||{c2:NEU[1]}).c2}" style="padding:2px;height:40px"></label></div>`,'bg')}
  ${patSection()}
  ${isPrem()?deco('Анимированные обои '+PCHIP,WALLS,S.walls,S.wall,'wall',k=>`<div class="swatch wp-${k}"></div>`):`<h3 id="deco-wall">Анимированные обои ${PCHIP}</h3>`+plock(deco('',WALLS,S.walls,S.wall,'wall',k=>`<div class="swatch wp-${k}"></div>`).replace(/^<h3[^>]*><\/h3>/,''),'wall')}
- ${uiPanel()}<div class="seg">${btn('logout','Выйти из аккаунта','','pri')}${btn('reset','Сбросить демо')}</div><p class="small muted">После выхода войти обратно можно по номеру телефона: ${esc(u.number)}. Аккаунты хранятся только в этом браузере.</p>`)}
+ ${uiPanel()}<div class="seg">${btn('bkopen','☁️ Резервная копия','','pri')}</div><div class="seg">${btn('logout','Выйти из аккаунта','','pri')}${btn('reset','Сбросить демо')}</div><p class="small muted">После выхода войти обратно можно по номеру телефона: ${esc(u.number)}. Перед удалением приложения включите резервную копию.</p>`)}
 
 function modalView(){if(!modal)return '';let h='';
  if(modal.type==='friend')h=`<h2>Кому подарить «${GIFTS[modal.g].n}»?</h2><div class="items"><div class="row">${av(S.user.name,'#2f7fd1','',S.user.ava)}<div class="grow"><b>Себе</b><div class="small muted">Подарок появится в вашем профиле</div></div>${btn('confirm','Выбрать','me','pri')}</div>${S.friends.map(i=>person(i,btn('confirm','Выбрать',i,'pri'))).join('')}</div>`;
@@ -883,6 +883,7 @@ function modalView(){if(!modal)return '';let h='';
  if(modal.type==='nftmine')h=`<h2>Отправить NFT: ${PEOPLE[modal.to].n}</h2>${S.mine.length?`<div class="items">${S.mine.map(n=>`<div class="row">${nftArt(n)}<div class="grow"><b class="cut">${esc(n.name)}</b><div class="small muted">#${n.num} · ${n.kind.toUpperCase()}</div></div>${btn('nftgo','Отправить',modal.to+'|'+n.id,'pri')}</div>`).join('')}</div>`:`<p class="muted">У вас пока нет NFT.</p>`}`;
  if(modal.type==='nftdel'){const n=S.mine.find(x=>x.id===modal.id);h=`<h2>Удалить NFT?</h2><p>«${esc(n?n.name:'')}» исчезнет из профиля и из переписки.</p>${btn('nftdelok','Удалить',modal.id,'pri')}`}
  if(modal.type==='giftlist'){const me=modal.v==='me',ks=me?S.gifts.map(g=>g.k):pgifts(modal.v);h=`<h2>${me?'Мои подарки':'Подарки'}</h2>${ks.length?`<div class="grid">${ks.map(k=>`<div class="card">${art(k)}<b>${GIFTS[k].n}</b></div>`).join('')}</div>`:'<p class="muted">Пока нет подарков</p>'}`}
+ if(modal.type==='backup')h=bkModal();
  if(modal.type==='nftcode')h=`<h2>Код для каталога</h2><p class="small muted">Вставьте эту строку между скобками <b>[ ]</b> у <b>const CATALOG</b> в файле Introgram_Telegram_NFT.html и сохраните файл. После этого NFT появится в магазине подарков у всех, кто откроет этот файл. Чтобы добавить ещё одно NFT, вставьте его строку следом.</p><textarea id="codebox" readonly rows="6" style="width:100%;font-size:11px">${esc(modal.code)}</textarea>${btn('copycode','Скопировать','','pri')}`;
  if(modal.type==='reset')h=`<h2>Сбросить демо?</h2><p>Все аккаунты, переписка и покупки в этом браузере удалятся. Чтобы просто сменить аккаунт, нажмите «Выйти из аккаунта».</p>${btn('doreset','Сбросить','','pri')}`;
  if(modal.type==='prem')h=premView();
@@ -955,10 +956,10 @@ const A={tgmore:()=>{TG_LIMIT+=48;},tgbuy:v=>modal={type:'tgbuy',id:v},tgbuyok:(
  copycode:()=>{const c=modal&&modal.code;if(!c)return;(navigator.clipboard?navigator.clipboard.writeText(c):Promise.reject()).then(()=>toast('Скопировано')).catch(()=>{document.getElementById('codebox')?.select();toast('Выделено: нажмите Ctrl+C')})},
  giftlist:v=>modal={type:'giftlist',v},prsave:()=>{const v=(document.getElementById('prkey')?.value||'').trim();try{v?localStorage.setItem(PRK,v):localStorage.removeItem(PRK)}catch(e){}PRBAD=false;PRWARN=0;PRNONE={};prRedo();toast(v?'Ключ Photoroom сохранён':'Ключ удалён')},prclear:()=>{try{localStorage.removeItem(PRK);localStorage.removeItem(PRC)}catch(e){}PRCACHE={};PRBAD=false;PRNONE={};prRedo();toast('Ключ и кэш удалены')},fbsave:()=>{const v=val('fburl').replace(/\/+$/,'');if(v&&!/^https:\/\/[a-z0-9-]+(\.[a-z0-9-]+)*\.(firebaseio\.com|firebasedatabase\.app)$/i.test(v))return toast('Адрес похож не на Firebase Realtime Database. Пример: https://имя-default-rtdb.firebaseio.com');try{v?localStorage.setItem(FBK,v):localStorage.removeItem(FBK)}catch(e){}CKEY='x';CS.warned=0;toast(v?'Облако подключается':'Облако отключено')},fboff:()=>{try{localStorage.removeItem(FBK)}catch(e){}CKEY='x';cloudClose();toast('Облако отключено')},setui:v=>{const [k,x]=v.split(':');UI[k]=x;try{localStorage.setItem(UIK,JSON.stringify(UI))}catch(e){}applyUI()},
  toggletheme:()=>{const dark=UI.theme==='auto'?matchMedia('(prefers-color-scheme: dark)').matches:UI.theme==='dark';UI.theme=dark?'light':'dark';try{localStorage.setItem(UIK,JSON.stringify(UI))}catch(e){}applyUI()},
- logout:()=>{botForget();storyClose();recStop(false);playStop();closeOv();RE=null;EP.on=false;S.peer=null;save();S=fresh();modal=null;reg={step:0,way:'phone'};q=''},reset:()=>modal={type:'reset'},doreset:()=>{medClear();resetFiles();initCatalog();try{localStorage.removeItem(KEY+'-accs')}catch(e){}S=fresh();modal=null;reg={step:0,way:'phone'};q=''}};
+ logout:()=>{botForget();storyClose();recStop(false);playStop();closeOv();RE=null;EP.on=false;S.peer=null;save();S=fresh();modal=null;reg={step:0,way:'phone'};q=''},reset:()=>modal={type:'reset'},doreset:()=>{bkTx('readwrite',x=>x.clear()).catch(()=>{});medClear();resetFiles();initCatalog();try{localStorage.removeItem(KEY+'-accs')}catch(e){}S=fresh();modal=null;reg={step:0,way:'phone'};q=''}};
 const F={
  phone:()=>{{const ci=document.getElementById('ccode');if(ci&&ci.value.replace(/\D/g,'')!==curC().code)return toast(UI.lang==='en'?'Enter a valid country code':'Укажите существующий код страны')}const C=curC(),cc=C.code,ck=C.key,raw=val('phone'),d=raw.replace(/\D/g,''),G=cGroups(C);if(cc==='888'){if(d.length!==8)return toast('Для номера +888 введите 8 цифр');reg={step:1,way:'888',number:'+888 '+d.slice(0,4)+' '+d.slice(4),cc,ck,ph:raw}}else{if(G?d.length!==cMax(C):d.length<5)return toast(G?'Введите номер полностью: '+cMax(C)+' цифр после +'+cc:'Номер слишком короткий');const nm='+'+cc+' '+raw;if(cc!=='7')return toast('Войти можно только с номером +7 или +888, который выдал бот');fbReq('GET','issued/'+d).then(v=>{if(v===null)toast('Этот номер не выдавался. Получите номер в боте');else reg={step:1,way:'bot',number:nm,cc,ck,ph:raw};render()}).catch(()=>{toast('Нет связи с базой');render()})}},
- code:()=>{if(reg.way!=='bot'&&reg.way!=='888')return toast('Войти можно только по ключу из бота');const left=lockLeft();if(left)return toast('Слишком много попыток. Подождите '+Math.ceil(left/6e4)+' мин.');if(KEYBUSY)return;KEYBUSY=true;const at=reg,d=reg.way==='bot'?dg(reg.number).slice(1):dg(reg.number),k=val('code');numKeyOk(d,k).then(ok=>{if(reg!==at)return;if(ok){lockReset();botForget();codeOk()}else{lockFail();toast('Неверный ключ. Номер и ключ выдаёт бот')}render()}).catch(()=>{toast('Нет связи с базой');render()}).finally(()=>{KEYBUSY=false})},
+ code:()=>{if(reg.way!=='bot'&&reg.way!=='888')return toast('Войти можно только по ключу из бота');const left=lockLeft();if(left)return toast('Слишком много попыток. Подождите '+Math.ceil(left/6e4)+' мин.');if(KEYBUSY)return;KEYBUSY=true;const at=reg,d=reg.way==='bot'?dg(reg.number).slice(1):dg(reg.number),k=val('code');numKeyOk(d,k).then(ok=>{if(reg!==at)return;if(ok){lockReset();botForget();return bkLogin(k,at).then(render)}lockFail();toast('Неверный ключ. Номер и ключ выдаёт бот');render()}).catch(()=>{toast('Нет связи с базой');render()}).finally(()=>{KEYBUSY=false})},
  profile:()=>{const name=val('name'),u=val('uname').replace('@','').toLowerCase();reg.name=name;reg.uname=u;if(!name)return toast('Введите имя');if(u===OWNER_UN&&!isOwnerNum(reg.number))return toast('Это имя занято, выберите другое');if(!/^[a-z][a-z0-9_]{3,31}$/.test(u))return toast('Юзернейм: от 4 знаков, латиница, цифры и _, первой идёт буква');if(Object.values(PEOPLE).some(p=>p.u===u))return toast('Это имя занято, выберите другое');
   if(cloudUrl()&&reg.nameOk!==u){cloudNameFree(u,dg(reg.number)).then(ok=>{if(ok){reg.nameOk=u;F.profile();render()}else{toast('Это имя занято, выберите другое');render()}});return}
   S.user={name,base:u,active:u,number:reg.number,first:reg.number};if(reg.way!=='phone')S.nums.push(reg.number);S.bal=1000;S.log=[{why:'Бонус за регистрацию',d:1000}];S.gifts=[];S.worn=null;S.iskrik=1;S.noWelcome=1},
@@ -1430,6 +1431,85 @@ document.addEventListener('keydown',e=>{if(e.key!=='Escape')return;if(SVIEW){sto
 document.addEventListener('input',e=>{if(e.target.id==='text'&&e.target.value)typingOut()});
 setInterval(()=>{if(S.user&&prune()){if(SVIEW)storyClose();render()}},60000);
 Object.assign(DICT,{"Статус у имени":"Name status","Статус-эмодзи только с Premium":"Emoji status is Premium only","Ответить":"Reply","↩ Ответить":"↩ Reply","🔍 Открыть фото":"🔍 Open photo","⧉ Копировать текст":"⧉ Copy text","печатает…":"typing…","+ Группа":"+ Group","Новая группа":"New group","Участники":"Members","Выйти из группы":"Leave group","Название группы":"Group name","Моя":"Mine","Опубликовать на 24 часа":"Post for 24 hours","Отмена":"Cancel","Удалить":"Delete","Запись":"Recording","Нет":"None"});
+
+/* ===== Резервная копия: шифруется на устройстве ключом входа, лежит в backup/{номер} =====
+   Сам ключ входа не сохраняется: хранится только неизвлекаемый ключ шифрования.
+   Фото, голосовые и файлы NFT в копию не входят. */
+const BK={uid:'',rec:null,conflict:0,err:'',busy:false,last:{},draft:''};
+let bkDbp=null;
+const bkDb=()=>bkDbp||(bkDbp=new Promise((ok,no)=>{try{const r=indexedDB.open('ig-backup',1);r.onupgradeneeded=()=>r.result.createObjectStore('k');r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error)}catch(e){no(e)}}));
+const bkTx=(mode,fn)=>bkDb().then(d=>new Promise((ok,no)=>{const t=d.transaction('k',mode),r=fn(t.objectStore('k'));t.oncomplete=()=>ok(r&&r.result);t.onerror=t.onabort=()=>no(t.error)}));
+const bkGet=uid=>bkTx('readonly',s=>s.get(uid)).catch(()=>null);
+const bkPut=(uid,v)=>bkTx('readwrite',s=>s.put(v,uid));
+const bkDel=uid=>bkTx('readwrite',s=>s.delete(uid)).catch(()=>{});
+async function bkDerive(uid,k){const base=await crypto.subtle.importKey('raw',new TextEncoder().encode(normKey(k)),'PBKDF2',false,['deriveKey']);
+ return crypto.subtle.deriveKey({name:'PBKDF2',hash:'SHA-256',salt:new TextEncoder().encode('ig-backup|'+uid),iterations:310000},base,{name:'AES-GCM',length:256},false,['encrypt','decrypt'])}
+const toB64=u=>{let s='';for(let i=0;i<u.length;i+=32768)s+=String.fromCharCode.apply(null,u.subarray(i,i+32768));return btoa(s)};
+const fromB64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+const pipe=async(bytes,tr)=>new Uint8Array(await new Response(new Blob([bytes]).stream().pipeThrough(tr)).arrayBuffer());
+const bkSnap=()=>JSON.stringify({...S,tab:undefined,chat:undefined,peer:undefined,cht:undefined,chv:undefined});
+async function bkSeal(uid,key,json){let bytes=new TextEncoder().encode(json),z=0;if(window.CompressionStream){bytes=await pipe(bytes,new CompressionStream('gzip'));z=1}
+ const iv=crypto.getRandomValues(new Uint8Array(12)),enc=await crypto.subtle.encrypt({name:'AES-GCM',iv,additionalData:new TextEncoder().encode(uid+'|'+z)},key,bytes);
+ return{v:1,z,iv:toB64(iv),data:toB64(new Uint8Array(enc)),t:Date.now()}}
+async function bkOpen(uid,key,box){if(!box||box.v!==1)throw new Error('format');
+ let bytes=new Uint8Array(await crypto.subtle.decrypt({name:'AES-GCM',iv:fromB64(box.iv),additionalData:new TextEncoder().encode(uid+'|'+box.z)},key,fromB64(box.data)));
+ if(box.z)bytes=await pipe(bytes,new DecompressionStream('gzip'));
+ const o=JSON.parse(new TextDecoder().decode(bytes));if(!o||!o.user||dg(o.user.first)!==uid||!o.chats)throw new Error('content');return o}
+function bkApply(o){S={...fresh(),...o,tab:'chats',chat:null,peer:null,cht:'chats',chv:null};
+ S.groups??={};S.stories??=[];S.mine??=[];S.chn??={subs:[],mine:[],seen:{}};S.gifts??=[];S.stk??=[];S.patMode??='sil';S.pat??=null;S.noWelcome=1;
+ CKEY='x';hydrate();save()}
+const bkIssued=uid=>/^888\d{8}$/.test(uid)?uid.slice(3):/^7\d{10}$/.test(uid)?uid.slice(1):'';
+/* вход прошёл проверку ключа: восстанавливаем копию или продолжаем как обычно */
+async function bkLogin(k,at){const uid=dg(reg.number),local=findAcc(reg.number);
+ if(local){codeOk();if(local.user&&dg(local.user.first)===uid){try{const old=await bkGet(uid);await bkPut(uid,{key:await bkDerive(uid,k),t:old?old.t:0})}catch(e){}}return}
+ let box=null;
+ try{box=await fbReq('GET','backup/'+uid)}catch(e){if(!/firebase 40[13]/.test(e.message))throw e;if(reg!==at)return;codeOk();toast('Резервные копии выключены: обновите правила Firebase');return}
+ if(reg!==at)return;
+ let key;try{key=await bkDerive(uid,k)}catch(e){codeOk();return}
+ if(box){let o;try{o=await bkOpen(uid,key,box)}catch(e){await bkDel(uid);if(reg!==at)return;codeOk();toast('Копия есть, но открыть её не удалось. Она не изменена');return}
+  if(reg!==at)return;
+  try{await bkPut(uid,{key,t:box.t})}catch(e){}
+  bkApply(o);BK.last[uid]=bkSnap();reg={step:0,way:'phone'};q='';loadFiles();toast('Аккаунт восстановлен из копии');return}
+ try{await bkPut(uid,{key,t:0})}catch(e){}
+ codeOk()}
+/* отправка копии. force=true заменяет копию, сделанную с другого устройства или установки */
+async function bkSync(force){if(BK.busy||!S.user)return;const uid=myUid();BK.busy=true;
+ try{const rec=await bkGet(uid);if(BK.uid!==uid){BK.uid=uid;BK.conflict=0;BK.err=''}BK.rec=rec||null;if(!rec||myUid()!==uid)return;
+  const snap=bkSnap();if(!force&&BK.last[uid]===snap)return;
+  const remoteT=await fbReq('GET','backup/'+uid+'/t');
+  if(!force&&remoteT&&remoteT!==rec.t){if(!BK.conflict)toast('Копия остановлена: откройте «Резервная копия» в профиле');BK.conflict=remoteT;return}
+  const box=await bkSeal(uid,rec.key,snap);if(box.data.length>4500000){BK.err='Копия слишком большая и не сохранена';return}
+  await fbReq('PUT','backup/'+uid,box);rec.t=box.t;await bkPut(uid,rec);BK.rec=rec;BK.last[uid]=snap;BK.conflict=0;BK.err=''}
+ catch(e){BK.err=/firebase 40[13]/.test(e.message)?'База не разрешает копии: опубликуйте новые правила Firebase':'Не удалось сохранить копию: нет связи с базой'}
+ finally{BK.busy=false}}
+const bkRefresh=()=>{if(modal&&modal.type==='backup')render()};
+async function bkEnable(){if(BK.busy||!S.user)return;const uid=myUid(),id=bkIssued(uid),k=val('bkkey');
+ if(!id)return toast('Копия доступна только для номеров +7 и +888, выданных ботом');if(!k)return toast('Введите ключ входа');
+ if(lockLeft())return toast('Слишком много попыток. Подождите');
+ try{const v=await fbReq('GET','issued/'+id);if(!v)return toast('Этот номер не выдавался ботом: копию создать нельзя');
+  if(v.h!==await sha(normKey(k))){lockFail();return toast('Неверный ключ')}
+  lockReset();if(myUid()!==uid)return;await bkPut(uid,{key:await bkDerive(uid,k),t:0,weak:normKey(k).length<16});BK.draft='';delete BK.last[uid];
+  await bkSync(false);toast(BK.err||(BK.conflict?'В облаке уже есть копия. Выберите, что с ней делать':'Резервная копия сохранена'))}
+ catch(e){toast('Не удалось включить копию: нет связи или места на устройстве')}bkRefresh()}
+async function bkRestore(){if(BK.busy||!S.user)return;const uid=myUid();BK.busy=true;
+ try{const rec=await bkGet(uid),box=await fbReq('GET','backup/'+uid);if(!rec||!box)return toast('Копия не найдена');
+  const o=await bkOpen(uid,rec.key,box);if(myUid()!==uid)return;bkApply(o);rec.t=box.t;await bkPut(uid,rec);BK.rec=rec;BK.conflict=0;BK.err='';BK.last[uid]=bkSnap();modal=null;loadFiles();toast('Аккаунт восстановлен из копии')}
+ catch(e){toast('Не удалось открыть копию. Данные на телефоне не изменены')}
+ finally{BK.busy=false;render()}}
+function bkModal(){const rec=BK.uid===myUid()?BK.rec:null,when=t=>new Date(t).toLocaleString(LOC());
+ let h='<h2>Резервная копия</h2><p class="small muted">Сохраняются профиль, переписка, друзья, баланс, подарки и Premium. <b>Фото, голосовые и файлы NFT не сохраняются.</b> Копия шифруется ключом входа: без него её не восстановить.</p>';
+ if(!rec)return h+`<label for="bkkey">Ваш ключ входа<input id="bkkey" maxlength="32" autocomplete="off" autocapitalize="characters" spellcheck="false" value="${esc(BK.draft)}"></label>`+btn('bkon','Включить копию','','pri');
+ if(BK.err)h+=`<p role="alert" style="color:#d33">${esc(BK.err)}</p>`;
+ if(rec.weak)h+='<p class="small" style="color:#d33">У вас старый короткий ключ: его можно подобрать и расшифровать копию.</p>';
+ if(BK.conflict)return h+`<p role="alert">В облаке есть другая копия от <b>${esc(when(BK.conflict))}</b>. Автосохранение остановлено.</p>`+btn('bkrestore','Заменить данные на телефоне копией','','pri')+btn('bknow','Заменить копию данными с телефона');
+ return h+`<p>${rec.t&&!BK.err?'Копия сохранена: <b>'+esc(when(rec.t))+'</b>':'Копия ещё не сохранена'}</p>`+btn('bknow','Сохранить сейчас','','pri')}
+Object.assign(A,{
+ bkopen:()=>{modal={type:'backup'};BK.draft='';if(BK.uid!==myUid()){BK.rec=null;BK.conflict=0;BK.err=''}const uid=myUid();bkGet(uid).then(r=>{BK.uid=uid;BK.rec=r||null;bkRefresh();return bkSync(false)}).then(bkRefresh)},
+ bkon:()=>{bkEnable()},bkrestore:()=>{bkRestore()},
+ bknow:()=>{bkSync(true).then(()=>{toast(BK.err||'Резервная копия сохранена');bkRefresh()})}});
+document.addEventListener('input',e=>{if(e.target.id==='bkkey')BK.draft=e.target.value});
+setInterval(()=>bkSync(false),30000);setTimeout(()=>bkSync(false),5000);
+document.addEventListener('visibilitychange',()=>{if(document.hidden)bkSync(false)});
 
 render();loadFiles();medLoad();try{localStorage.removeItem('ig-live-try')}catch(e){}
 </script>
