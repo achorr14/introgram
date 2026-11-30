@@ -574,9 +574,22 @@ function cloudWarn(e){if(CS.warned)return;CS.warned=1;toast('Облако: не�
 async function fbReq(method,path,body){const r=await fetch(cloudUrl()+'/'+path+'.json',{method,headers:{'Content-Type':'application/json'},body:body===undefined?undefined:JSON.stringify(body)});if(!r.ok)throw new Error('firebase '+r.status);return r.json()}
 const cloudPut=(path,b)=>fbReq('PUT',path,b).catch(cloudWarn);
 const isUid=x=>/^\d{5,20}$/.test(String(x));
-function addReal(uid,p){if(!isUid(uid)||!p||typeof p!=='object')return null;const id='r'+uid;S.real??={};S.real[id]={n:(String(p.n||'').replace(/[<>&"'`\\]/g,'').trim().slice(0,40))||'Без имени',u:String(p.u||'').toLowerCase().replace(/[^a-z0-9_]/g,'').slice(0,32)||'user'+uid.slice(-4),c:/^#[0-9a-f]{6}$/i.test(p.c||'')?p.c:colorOf(uid),ava:goodAva(p.a)?p.a:'',uid,real:1,es:EMOS.includes(p.es)?p.es:'',nu:Array.isArray(p.nu)?p.nu.map(x=>String(x).toLowerCase().replace(/[^a-z0-9_]/g,'').slice(0,32)).filter(Boolean).slice(0,30):[],g:Object.values(p.g||{}).map(x=>x&&x.k).filter(k=>GIFTS0[k]||(isNft(k)&&nftOf(k))).slice(-60),pr:Math.max(0,Number(p.pr)||0)};PEOPLE[id]=S.real[id];DEMO[id]??={gifts:[],bio:'Пользователь Introgram',ch:'',post:'',subs:0};return id}
+function addReal(uid,p){if(!isUid(uid)||!p||typeof p!=='object')return null;const id='r'+uid;S.real??={};S.real[id]={n:(String(p.n||'').replace(/[<>&"'`\\]/g,'').trim().slice(0,40))||'Без имени',u:(x=>(unKey(x)===OWNER_UN&&!isOwnerNum(uid))?'user'+uid.slice(-4):x)(String(p.u||'').toLowerCase().replace(/[^a-z0-9_]/g,'').slice(0,32))||'user'+uid.slice(-4),c:/^#[0-9a-f]{6}$/i.test(p.c||'')?p.c:colorOf(uid),ava:goodAva(p.a)?p.a:'',uid,real:1,es:EMOS.includes(p.es)?p.es:'',nu:Array.isArray(p.nu)?p.nu.map(x=>String(x).toLowerCase().replace(/[^a-z0-9_]/g,'').slice(0,32)).filter(x=>x&&(x!==OWNER_UN||isOwnerNum(uid))).slice(0,30):[],g:Object.values(p.g||{}).map(x=>x&&x.k).filter(k=>GIFTS0[k]||(isNft(k)&&nftOf(k))).slice(-60),pr:Math.max(0,Number(p.pr)||0)};PEOPLE[id]=S.real[id];DEMO[id]??={gifts:[],bio:'Пользователь Introgram',ch:'',post:'',subs:0};return id}
 function hydrate(){for(const id in(S.real||{})){PEOPLE[id]=S.real[id];DEMO[id]??={gifts:[],bio:'Пользователь Introgram',ch:'',post:'',subs:0}}}
-async function cloudPublish(){if(!cloudOn())return;const u=S.user,me=myUid(),un=u.active||u.base;try{await fbReq('PATCH','users/'+me,{n:u.name,u:un,c:colorOf(me),a:goodAva(u.ava)?u.ava:null,nu:[...new Set([u.base,...(S.nfts||[])])].filter(x=>x&&x!==un).slice(0,30),pr:isPrem()?S.prem.until:null,es:myEmo()||null});for(const nm of [...new Set([un,...(S.nfts||[])])]){const cur=await fbReq('GET','names/'+nm);if(cur===null||cur===me)await fbReq('PUT','names/'+nm,me)}}catch(e){cloudWarn(e)}}
+async function cloudPublish(){if(!cloudOn())return;purgeIntro();const u=S.user,me=myUid(),isO=isOwnerNum(me);try{
+  /* имя, которое в базе уже закреплено за другим человеком, оставить себе нельзя */
+  const own=async nm=>{if(nm===OWNER_UN)return isO;const c=await fbReq('GET','names/'+nm);return c===null||c===me};
+  let ren=false;
+  if(!(await own(unKey(u.base)))){const o=u.base;u.base=await cloudFreeName(me);if(u.active===o)u.active=u.base;ren=true}
+  if(u.active!==u.base&&!(await own(unKey(u.active)))){u.active=u.base;ren=true}
+  const keep=[];for(const n of(S.nfts||[])){if(await own(unKey(n)))keep.push(n);else ren=true}
+  if(keep.length!==(S.nfts||[]).length)S.nfts=keep;
+  if(ren){save();toast('Этот юзернейм уже занят другим человеком, вам выдан свободный');render()}
+  const un=u.active||u.base;
+  await fbReq('PATCH','users/'+me,{n:u.name,u:un,c:colorOf(me),a:goodAva(u.ava)?u.ava:null,nu:[...new Set([u.base,...(S.nfts||[])])].filter(x=>x&&x!==un).slice(0,30),pr:isPrem()?S.prem.until:null,es:myEmo()||null});
+  for(const nm of [...new Set([un,u.base,...(S.nfts||[])])]){if(unKey(nm)===OWNER_UN)continue;const cur=await fbReq('GET','names/'+nm);if(cur===null||cur===me)await fbReq('PUT','names/'+nm,me)}
+  if(isO)await cloudClaimIntro(me)
+}catch(e){cloudWarn(e)}}
 function cloudClose(){if(CES){CES.close();CES=null}CT={};CS.ok=null}
 function cloudConnect(){cloudClose();if(!cloudOn())return;try{const es=new EventSource(cloudUrl()+'/u/'+myUid()+'.json');CES=es;
  es.addEventListener('put',e=>{try{cloudApply(JSON.parse(e.data),false)}catch(x){}});es.addEventListener('patch',e=>{try{cloudApply(JSON.parse(e.data),true)}catch(x){}});
@@ -606,9 +619,9 @@ function cloudSync(){if(!S.user)return;let ch=false;
 async function cloudSend(id,msg){const p=PEOPLE[id];if(!p||!p.uid)return;try{await fbReq('POST','u/'+p.uid+'/box',{f:myUid(),t:msg.t||null,g:msg.g||null,ts:{'.sv':'timestamp'}})}catch(e){msg.fail=1;toast('Не отправлено: нет связи с облаком');render()}}
 const cloudReq=id=>cloudPut('u/'+PEOPLE[id].uid+'/reqs/'+myUid(),{at:{'.sv':'timestamp'}});
 function cloudAccept(id){const uid=PEOPLE[id].uid,me=myUid();cloudPut('u/'+uid+'/fr/'+me,1);cloudPut('u/'+me+'/fr/'+uid,1);fbReq('DELETE','u/'+me+'/reqs/'+uid).catch(()=>{})}
-async function cloudFind(qs){const raw=(qs||'').trim();if(!raw)return[];let uid;if(/^\+?[\d\s()-]{5,}$/.test(raw))uid=dg(raw);else{const t=raw.replace(/^@/,'').toLowerCase().replace(/[^a-z0-9_]/g,'');if(!t)return[];uid=await fbReq('GET','names/'+t)}
+async function cloudFind(qs){const raw=(qs||'').trim();if(!raw)return[];let uid;if(/^\+?[\d\s()-]{5,}$/.test(raw))uid=dg(raw);else{const t=raw.replace(/^@/,'').toLowerCase().replace(/[^a-z0-9_]/g,'');if(!t)return[];uid=t===OWNER_UN?OWNER_UID:await fbReq('GET','names/'+t)}
  if(!isUid(uid)||uid===myUid())return[];const p=await fbReq('GET','users/'+uid);const id=p&&addReal(uid,p);return id?[id]:[]}
-const cloudNameFree=(u,uid)=>fbReq('GET','names/'+u).then(v=>v===null||v===uid).catch(()=>true);
+const cloudNameFree=(u,uid)=>unKey(u)===OWNER_UN?Promise.resolve(isOwnerNum(uid)):fbReq('GET','names/'+u).then(v=>v===null||v===uid).catch(()=>true);
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S));if(S.user){const A=accsLoad();A[dg(S.user.first)]=S;localStorage.setItem(KEY+'-accs',JSON.stringify(A))}}catch(e){}};
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const fmt=n=>n.toLocaleString(LOC());
@@ -984,9 +997,9 @@ const A={tgmore:()=>{TG_LIMIT+=48;},tgbuy:v=>modal={type:'tgbuy',id:v},tgbuyok:(
  wallet:()=>modal={type:'wallet'},close:()=>{modal=null;ed=null;if(pend){URL.revokeObjectURL(pend.url);pend=null}},
  buynum:v=>{const p=NUMS.find(x=>x[0]===v)[1];if(!S.nums.includes(v)&&pay(p,'Номер '+v)){S.nums.push(v);toast('Номер куплен. Выберите его в профиле.')}},
  buyplain:v=>{if(!S.plainBought&&pay(700,'Номер '+v)){S.nums.push(v);S.plainBought=true;toast('Номер куплен. Выберите его в профиле.')}},
- buynft:v=>{if(!admOk())return toast('Создавать юзернейм-NFT может только владелец и бот');const p=NFTS.find(x=>x[0]===v)[1];if(!S.nfts.includes(v)&&pay(p,'Юзернейм @'+v)){S.nfts.push(v);toast('Юзернейм куплен. Выберите его в профиле.')}},
- mkunnft:()=>{if(!isOwnerNum(S.user&&S.user.first))return toast('Создавать юзернейм-NFT может только владелец и бот');const n=val('unnft').replace('@','').trim().toLowerCase();if(!/^[a-z][a-z0-9_]{4,31}$/.test(n))return toast('Нужно 5–32 символа: a–z, 0–9, _, первая — буква');if(n===S.user.base||S.nfts.includes(n)||NFTS.some(x=>x[0]===n)||Object.values(PEOPLE).some(p=>String(p.u||'').toLowerCase()===n))return toast('Этот юзернейм уже занят');S.nfts.push(n);S.user.active=n;toast('Юзернейм @'+n+' создан и выбран')},
- unbotok:async()=>{const raw=val('unbot');if(!raw||!S.user)return;if(!PPUB)return toast('Бот ещё не настроен: нет открытого ключа');const m=raw.replace(/\s+/g,'').match(/^[Nn]-([A-Za-z][A-Za-z0-9_]{4,31})\.([A-Za-z0-9_-]{86})$/);if(!m)return toast('Код не подошёл. Проверьте, что ввели его полностью, как прислал бот');const n=m[1].toLowerCase(),me=myUid();let ok=false;try{const key=await crypto.subtle.importKey('raw',b64u(PPUB),{name:'ECDSA',namedCurve:'P-256'},false,['verify']);ok=await crypto.subtle.verify({name:'ECDSA',hash:'SHA-256'},key,b64u(m[2]),new TextEncoder().encode('introgram-un|'+n+'|'+me))}catch(e){}if(!ok)return toast('Код не подошёл: он выдан для другого номера или изменён');if(S.nfts.includes(n)||n===S.user.base)return toast('Этот юзернейм уже у вас');let c;try{c=await fbReq('GET','names/'+n)}catch(e){return toast('Нет связи с базой. Попробуйте позже')}if(c!==null&&c!==me)return toast('Этот юзернейм уже занят другим человеком');S.nfts.push(n);S.user.active=n;toast('Юзернейм @'+n+' выдан ботом и выбран');render()},
+ buynft:v=>{if(!admOk())return toast('Создавать юзернейм-NFT может только владелец и бот');const p=NFTS.find(x=>x[0]===v)[1];if(!S.nfts.includes(v)&&unTaken(v,S.user.first))return toast('Этот юзернейм уже занят');if(!S.nfts.includes(v)&&pay(p,'Юзернейм @'+v)){S.nfts.push(v);toast('Юзернейм куплен. Выберите его в профиле.')}},
+ mkunnft:()=>{if(!isOwnerNum(S.user&&S.user.first))return toast('Создавать юзернейм-NFT может только владелец и бот');const n=val('unnft').replace('@','').trim().toLowerCase();if(!/^[a-z][a-z0-9_]{4,31}$/.test(n))return toast('Нужно 5–32 символа: a–z, 0–9, _, первая — буква');if(n===S.user.base||S.nfts.includes(n)||NFTS.some(x=>x[0]===n)||unTaken(n,S.user.first))return toast('Этот юзернейм уже занят');S.nfts.push(n);S.user.active=n;toast('Юзернейм @'+n+' создан и выбран')},
+ unbotok:async()=>{const raw=val('unbot');if(!raw||!S.user)return;if(!PPUB)return toast('Бот ещё не настроен: нет открытого ключа');const m=raw.replace(/\s+/g,'').match(/^[Nn]-([A-Za-z][A-Za-z0-9_]{4,31})\.([A-Za-z0-9_-]{86})$/);if(!m)return toast('Код не подошёл. Проверьте, что ввели его полностью, как прислал бот');const n=m[1].toLowerCase(),me=myUid();let ok=false;try{const key=await crypto.subtle.importKey('raw',b64u(PPUB),{name:'ECDSA',namedCurve:'P-256'},false,['verify']);ok=await crypto.subtle.verify({name:'ECDSA',hash:'SHA-256'},key,b64u(m[2]),new TextEncoder().encode('introgram-un|'+n+'|'+me))}catch(e){}if(!ok)return toast('Код не подошёл: он выдан для другого номера или изменён');if(S.nfts.includes(n)||n===S.user.base)return toast('Этот юзернейм уже у вас');if(unTaken(n,me))return toast('Этот юзернейм уже занят другим человеком');let c;try{c=await fbReq('GET','names/'+n)}catch(e){return toast('Нет связи с базой. Попробуйте позже')}if(c!==null&&c!==me)return toast('Этот юзернейм уже занят другим человеком');S.nfts.push(n);S.user.active=n;toast('Юзернейм @'+n+' выдан ботом и выбран');render()},
   usename:v=>S.user.active=v,usenum:v=>S.user.number=v,
  hide:v=>{const i=+v;S.hidden=S.hidden.includes(i)?S.hidden.filter(x=>x!==i):[...S.hidden,i]},
  frame:v=>{if(S.frames.includes(v)||pay(FRAMES[v].p,'Рамка «'+FRAMES[v].n+'»')){if(!S.frames.includes(v))S.frames.push(v);S.frame=v}},
@@ -1010,7 +1023,7 @@ const A={tgmore:()=>{TG_LIMIT+=48;},tgbuy:v=>modal={type:'tgbuy',id:v},tgbuyok:(
 const F={
  phone:()=>{{const ci=document.getElementById('ccode');if(ci&&ci.value.replace(/\D/g,'')!==curC().code)return toast(UI.lang==='en'?'Enter a valid country code':'Укажите существующий код страны')}const C=curC(),cc=C.code,ck=C.key,raw=val('phone'),d=raw.replace(/\D/g,''),G=cGroups(C);if(cc==='888'){if(d.length!==8)return toast('Для номера +888 введите 8 цифр');reg={step:1,way:'888',number:'+888 '+d.slice(0,4)+' '+d.slice(4),cc,ck,ph:raw}}else{if(G?d.length!==cMax(C):d.length<5)return toast(G?'Введите номер полностью: '+cMax(C)+' цифр после +'+cc:'Номер слишком короткий');const nm='+'+cc+' '+raw;if(cc!=='7')return toast('Войти можно только с номером +7 или +888, который выдал бот');fbReq('GET','issued/'+d).then(v=>{if(v===null)toast('Этот номер не выдавался. Получите номер в боте');else reg={step:1,way:'bot',number:nm,cc,ck,ph:raw};render()}).catch(()=>{toast('Нет связи с базой');render()})}},
  code:()=>{if(reg.way!=='bot'&&reg.way!=='888')return toast('Войти можно только по ключу из бота');const left=lockLeft();if(left)return toast('Слишком много попыток. Подождите '+Math.ceil(left/6e4)+' мин.');if(KEYBUSY)return;KEYBUSY=true;const at=reg,d=reg.way==='bot'?dg(reg.number).slice(1):dg(reg.number),k=val('code');numKeyOk(d,k).then(ok=>{if(reg!==at)return;if(ok){lockReset();botForget();return bkLogin(k,at).then(render)}lockFail();toast('Неверный ключ. Номер и ключ выдаёт бот');render()}).catch(()=>{toast('Нет связи с базой');render()}).finally(()=>{KEYBUSY=false})},
- profile:()=>{const name=val('name'),u=val('uname').replace('@','').toLowerCase();reg.name=name;reg.uname=u;if(!name)return toast('Введите имя');if(u===OWNER_UN&&!isOwnerNum(reg.number))return toast('Это имя занято, выберите другое');if(!/^[a-z][a-z0-9_]{3,31}$/.test(u))return toast('Юзернейм: от 4 знаков, латиница, цифры и _, первой идёт буква');if(Object.values(PEOPLE).some(p=>p.u===u))return toast('Это имя занято, выберите другое');
+ profile:()=>{const name=val('name'),u=val('uname').replace('@','').toLowerCase();reg.name=name;reg.uname=u;if(!name)return toast('Введите имя');if(u===OWNER_UN&&!isOwnerNum(reg.number))return toast('Это имя занято, выберите другое');if(!/^[a-z][a-z0-9_]{3,31}$/.test(u))return toast('Юзернейм: от 4 знаков, латиница, цифры и _, первой идёт буква');if(unTaken(u,reg.number))return toast('Это имя занято, выберите другое');
   if(cloudUrl()&&reg.nameOk!==u){cloudNameFree(u,dg(reg.number)).then(ok=>{if(ok){reg.nameOk=u;F.profile();render()}else{toast('Это имя занято, выберите другое');render()}});return}
   S.user={name,base:u,active:u,number:reg.number,first:reg.number};if(reg.way!=='phone')S.nums.push(reg.number);S.bal=1000;S.log=[{why:'Бонус за регистрацию',d:1000}];S.gifts=[];S.worn=null;S.iskrik=1;S.noWelcome=1},
  editp:()=>{if(EP.busy)return;const u=S.user,name=val('ep_name').trim(),un=val('ep_un').replace('@','').trim().toLowerCase();EP.err='';
@@ -1019,7 +1032,7 @@ const F={
   const done=()=>{S.bio=V.bio;S.channel=V.ch;S.bday=V.bd;S.hours=V.h;S.geo=V.geo;S.musicT=V.mt;S.musicA=V.ma;u.name=name;if(nv&&[u.first,...S.nums].includes(nv))u.number=nv};
   if(un===u.base){done();EP={on:false,busy:false,err:''};cloudPublish();toast('Профиль сохранён');return}
   if(!/^[a-z][a-z0-9_]{3,31}$/.test(un))return EP.err='Имя пользователя: от 4 знаков, латиница, цифры и _, первой идёт буква';
-  if((un===OWNER_UN)||Object.values(PEOPLE).some(p=>p.u===un&&p.uid!==myUid())||Object.entries(accsLoad()).some(([k,a])=>k!==dg(u.first)&&a.user&&(a.user.base===un||a.user.active===un)))return EP.err='Это имя занято, выберите другое';
+  if(unTaken(un,u.first))return EP.err='Это имя занято, выберите другое';
   EP.busy=true;
   cloudNameFree(un,myUid()).then(ok=>{EP.busy=false;if(!ok){EP.err='Это имя занято, выберите другое';render();return}
    done();const old=u.base;u.base=un;if(u.active===old)u.active=un;EP={on:false,busy:false,err:''};save();cloudPublish();toast('Профиль сохранён');render()}).catch(()=>{EP.busy=false;EP.err='Нет связи с базой';render()})},
@@ -1105,6 +1118,46 @@ const ADK='introgram-admin';
 /* ===== Владелец, бот номеров +888, подарки в профиле ===== */
 const OWNER_NUMS=['88877770505'],OWNER_UN='intro';
 const isOwnerNum=n=>OWNER_NUMS.includes(dg(n));
+const OWNER_UID=OWNER_NUMS[0];
+/* ===== Уникальность юзернеймов. @intro принадлежит только владельцу ===== */
+const unKey=x=>String(x||'').replace(/^@/,'').toLowerCase().replace(/[^a-z0-9_]/g,'');
+function unTaken(un,uid){
+  un=unKey(un);uid=dg(uid);
+  if(!un)return true;
+  if(un===OWNER_UN)return !isOwnerNum(uid);
+  for(const p of Object.values(PEOPLE)){
+    if(!p||(uid&&p.uid===uid))continue;
+    if(unKey(p.u)===un||(p.nu||[]).some(x=>unKey(x)===un))return true}
+  const A=accsLoad();
+  for(const k in A){const a=A[k],u=a&&a.user;if(!u||k===uid||dg(u.first)===uid)continue;
+    if(unKey(u.base)===un||unKey(u.active)===un||(a.nfts||[]).some(x=>unKey(x)===un))return true}
+  return false}
+function unFree(uid){const b='user'+dg(uid).slice(-4);let n=b,i=1;while(unTaken(n,uid)&&i<200)n=b+'_'+(i++);return n}
+async function cloudFreeName(uid){const b='user'+dg(uid).slice(-4);let n=b;for(let i=1;i<40;i++){if(!unTaken(n,uid)){const c=await fbReq('GET','names/'+n);if(c===null||c===uid)return n}n=b+'_'+i}return b+'_'+Date.now().toString(36)}
+/* забирает @intro у всех аккаунтов, кроме владельца (в этом браузере) */
+function purgeIntro(){
+  let ch=false;
+  const fix=a=>{if(!a||!a.user||isOwnerNum(a.user.first))return false;const u=a.user;let c=false;
+    if(unKey(u.base)===OWNER_UN){u.base=unFree(u.first);c=true}
+    if(unKey(u.active)===OWNER_UN){u.active=u.base;c=true}
+    const n=(a.nfts||[]).filter(x=>unKey(x)!==OWNER_UN);
+    if(n.length!==(a.nfts||[]).length){a.nfts=n;c=true}
+    return c};
+  const A=accsLoad();
+  for(const k in A){if(fix(A[k])){ch=true;accsSave(A)}}
+  if(S&&S.user&&fix(S)){ch=true;save()}
+  return ch}
+/* владелец чистит облачную запись того, у кого @intro числится в базе */
+async function cloudClaimIntro(me){
+  const h=await fbReq('GET','names/'+OWNER_UN);
+  if(h===null){await fbReq('PUT','names/'+OWNER_UN,me);return}
+  if(h===me||!isUid(h))return;
+  const p=await fbReq('GET','users/'+h);
+  if(!p||typeof p!=='object')return;
+  const patch={};
+  if(unKey(p.u)===OWNER_UN)patch.u=await cloudFreeName(h);
+  if(Array.isArray(p.nu)&&p.nu.some(x=>unKey(x)===OWNER_UN))patch.nu=p.nu.filter(x=>unKey(x)!==OWNER_UN);
+  if(Object.keys(patch).length)await fbReq('PATCH','users/'+h,patch)}
 const pgifts=id=>{const p=PEOPLE[id];if(p&&p.real)return p.g||[];return[...((DEMO[id]||{}).gifts||[]),...((S.sentg||{})[id]||[])]};
 function giftRecord(to,g){const p=PEOPLE[to];if(p&&p.real){(p.g??=[]).push(g);fbReq('POST','users/'+p.uid+'/g',{k:g,t:Date.now()}).catch(()=>{})}else{((S.sentg??={})[to]??=[]).push(g)}}
 async function sha(s){const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode('ig|'+s));return[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('')}
@@ -1176,7 +1229,7 @@ function editView(){const u=S.user,nums=[u.first,...S.nums.filter(n=>n!==u.first
  <div style="padding:16px 0"><button class="pri" style="width:100%" ${EP.busy?'disabled':''}>${EP.busy?'Сохраняю…':'Сохранить'}</button></div></form></div>`}
 PEOPLE.sys={n:'Introgram',u:'introgram',c:'#2f7fd1'};
 DEMO.sys={gifts:['crown'],bio:'Официальные новости и уведомления Introgram',ch:'Introgram',post:'Новости сервиса',subs:1};
-function codeOk(){const acc=findAcc(reg.number);if(acc&&acc.blocked&&!isOwnerNum(reg.number)){toast('Аккаунт заблокирован администратором');reg={step:0,way:'phone'};return}if(acc){if(isOwnerNum(reg.number)&&acc.user.base!==OWNER_UN){const o=acc.user.base;acc.user.base=OWNER_UN;if(acc.user.active===o)acc.user.active=OWNER_UN}S=acc;dropWelcome(S);S.tab='chats';S.chat=null;S.peer=null;reg={step:0,way:'phone'};q='';toast('С возвращением, '+S.user.name+'!');loadFiles();return}if(isOwnerNum(reg.number)&&!reg.uname)reg.uname=OWNER_UN;reg.step=2}
+function codeOk(){const acc=findAcc(reg.number);if(acc&&acc.blocked&&!isOwnerNum(reg.number)){toast('Аккаунт заблокирован администратором');reg={step:0,way:'phone'};return}if(acc){if(isOwnerNum(reg.number)&&acc.user.base!==OWNER_UN){const o=acc.user.base;acc.user.base=OWNER_UN;if(acc.user.active===o)acc.user.active=OWNER_UN}S=acc;dropWelcome(S);purgeIntro();S.tab='chats';S.chat=null;S.peer=null;reg={step:0,way:'phone'};q='';toast('С возвращением, '+S.user.name+'!');loadFiles();return}if(isOwnerNum(reg.number)&&!reg.uname)reg.uname=OWNER_UN;reg.step=2}
 Object.assign(DICT,{"Ключ входа":"Login key","Ключ из бота":"Key from the bot","Введите ключ, который прислал бот при выдаче номера.":"Enter the key the bot sent when it issued your number.","Введите номер +7 или +888, который выдал бот. Для входа понадобится ключ из бота.":"Enter a +7 or +888 number issued by the bot. You will need the key from the bot.","Продолжить":"Continue","Открыть бота":"Open the bot"});
 Object.assign(DICT,{"номер":"number","Номер слишком короткий":"The number is too short","Введите номер полностью:":"Enter the full number:","цифр после":"digits after","Себе":"To myself","Подарок себе":"Gift to myself","Подарить себе":"Give to myself","себя":"myself","Подарок появится в вашем профиле":"The gift will appear in your profile","Подарок добавлен в ваш профиль":"Gift added to your profile","Админ-панель":"Admin panel","Обзор":"Overview","Аккаунты":"Accounts","Цены":"Prices","Рассылка":"Broadcast","Настройки":"Settings","Выйти":"Exit","Войти":"Sign in","Вернуться в мессенджер":"Back to messenger","Введите PIN администратора.":"Enter the admin PIN.","Неверный PIN":"Wrong PIN","аккаунтов":"accounts","заблокировано":"blocked","звёзд на балансах":"stars in balances","отправлено сообщений":"messages sent","подарено подарков":"gifts given","создано NFT":"NFTs created","Популярные подарки":"Popular gifts","Самые большие балансы":"Largest balances","Подарков пока никто не отправлял.":"No gifts have been sent yet.","Аккаунтов пока нет. Они появятся после регистрации.":"No accounts yet. They appear after sign-up.","Аккаунтов пока нет. Они появятся после регистрации в мессенджере.":"No accounts yet. They appear after sign-up in the messenger.","Имя, @username или номер":"Name, @username or number","Никого не нашли.":"No one found.","заблокирован":"blocked","вы":"you","сейчас вы в этом аккаунте":"you are in this account now","← Все аккаунты":"← All accounts","Номер при регистрации":"Sign-up number","Номер в профиле":"Profile number","Купленные номера":"Bought numbers","Баланс":"Balance","Друзья":"Friends","Сообщений отправлено":"Messages sent","Подарков отправлено":"Gifts sent","Подарков в профиле":"Gifts in profile","Своих NFT":"Own NFTs","Звёзды":"Stars","Сколько ★":"How many ★","Начислить":"Add","Списать":"Deduct","Действия":"Actions","Заблокировать":"Block","Разблокировать":"Unblock","Войти в этот аккаунт":"Sign in to this account","Удалить аккаунт":"Delete account","История баланса":"Balance history","Операций нет.":"No transactions.","Начислено администратором":"Added by admin","Списано администратором":"Deducted by admin","Звёзды начислены":"Stars added","Себе звёзды выдавать нельзя":"You cannot give stars to yourself","Звёзды списаны":"Stars deducted","Введите количество звёзд":"Enter the number of stars","Аккаунт заблокирован: войти в него больше нельзя":"Account blocked: it can no longer sign in","Аккаунт разблокирован":"Account unblocked","Аккаунт удалён":"Account deleted","Аккаунт заблокирован администратором":"This account was blocked by the administrator","Удалить аккаунт?":"Delete account?","Подарки":"Gifts","Рамки аватара":"Avatar frames","Обои профиля":"Profile wallpapers","Коллекционные номера":"Collectible numbers","Юзернеймы":"Usernames","Telegram NFT из каталога":"Telegram NFTs from the catalog","стандарт":"default","Сохранить цены":"Save prices","Вернуть стандартные":"Restore defaults","Цены сохранены":"Prices saved","Стандартные цены возвращены":"Default prices restored","Сообщение всем":"Message to everyone","Текст сообщения":"Message text","Отправить всем":"Send to everyone","Напишите текст сообщения":"Write the message text","Баннер":"Banner","Показать":"Show","Убрать":"Remove","Баннер показан":"Banner shown","Баннер убран":"Banner removed","Отправленные рассылки":"Sent broadcasts","Рассылок ещё не было.":"No broadcasts yet.","получ.":"recip.","PIN панели":"Panel PIN","Сменить PIN":"Change PIN","PIN изменён":"PIN changed","PIN не совпадают":"PINs do not match","PIN: от 4 до 8 цифр":"PIN: 4 to 8 digits","Резервная копия":"Backup","Скачать копию":"Download backup","Загрузить копию":"Upload backup","Сброс":"Reset","Это не резервная копия Introgram":"This is not an Introgram backup","Копия загружена, страница перезапустится":"Backup loaded, the page will reload","Официальные новости и уведомления Introgram":"Official Introgram news and notices","Новости сервиса":"Service news","Повторите PIN":"Repeat PIN","Новый PIN, от 4 до 8 цифр":"New PIN, 4 to 8 digits","Отправлено:":"Sent:"});
 /* ===== Introgram Premium =====
@@ -1257,7 +1310,7 @@ Object.assign(DICT,{"Создавать юзернейм-NFT может толь
 Object.assign(F,{premcode:()=>{premActivate()}});
 document.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.classList&&e.target.classList.contains('plock')){e.preventDefault();A.prem(e.target.dataset.v);render()}});
 
-Object.assign(DICT,{"Introgram Premium":"Introgram Premium","Подключить":"Get it","Подробнее":"Details","Premium активен":"Premium is active","Открыть с Premium":"Unlock with Premium","Что входит":"What's included","Выберите тариф":"Choose a plan","Продлить подписку":"Renew subscription","Активировать":"Activate","Бесплатно":"Free","Как подключить":"How to get it","Код из бота":"Code from the bot","1 месяц":"1 month","3 месяца":"3 months","12 месяцев":"12 months","Фоны профиля":"Profile backgrounds","Анимированные обои":"Animated wallpapers","NFT у имени":"NFT next to your name","Значок Premium":"Premium badge","Переливающееся имя":"Shimmering name","Рамка «Премиум»":"«Premium» frame","Бонусные звёзды":"Bonus stars","Фоны, обои, NFT у имени и эксклюзивы":"Backgrounds, wallpapers, NFT by your name and exclusives"});
+Object.assign(DICT,{"Этот юзернейм уже занят другим человеком, вам выдан свободный":"This username is already taken by someone else, so you were given a free one","Introgram Premium":"Introgram Premium","Подключить":"Get it","Подробнее":"Details","Premium активен":"Premium is active","Открыть с Premium":"Unlock with Premium","Что входит":"What's included","Выберите тариф":"Choose a plan","Продлить подписку":"Renew subscription","Активировать":"Activate","Бесплатно":"Free","Как подключить":"How to get it","Код из бота":"Code from the bot","1 месяц":"1 month","3 месяца":"3 months","12 месяцев":"12 months","Фоны профиля":"Profile backgrounds","Анимированные обои":"Animated wallpapers","NFT у имени":"NFT next to your name","Значок Premium":"Premium badge","Переливающееся имя":"Shimmering name","Рамка «Премиум»":"«Premium» frame","Бонусные звёзды":"Bonus stars","Фоны, обои, NFT у имени и эксклюзивы":"Backgrounds, wallpapers, NFT by your name and exclusives"});
 
 /* ===== Чаты 2.0: голосовые, фото, ответы, реакции, «печатает…», группы, статусы, истории =====
    Всё идёт через уже существующий ящик u/{номер}/box (и u/{номер}/typing), новые правила Firebase не нужны. */
@@ -1618,8 +1671,8 @@ Object.assign(A,{
  admf:v=>{if(admOk())ADM.f=v},
  admopen:v=>{if(!admOk())return;ADM.id=v;ADM.amt=''},
  admback:()=>{ADM.id=null},
- admstars:v=>{if(!admOk()||!ADM.id)return;const n=parseInt(val('admamt'),10);ADM.amt=val('admamt');if(!(n>0))return toast('Введите количество звёзд');if(ADM.id===myUid())return toast('Себе звёзды выдавать нельзя');admEdit(ADM.id,a=>{const d=v==='+'?n:-Math.min(n,a.bal||0);a.bal=(a.bal||0)+d;(a.log??=[]).unshift({why:v==='+'?'Начислено администратором':'Списано администратором',d})});ADM.amt='';toast(v==='+'?'Звёзды начислены':'Звёзды списаны')},
- admsetbal:()=>{if(!admOk()||!ADM.id)return;const n=parseInt(val('admamt'),10);ADM.amt=val('admamt');if(!(n>=0))return toast('Введите количество звёзд');if(ADM.id===myUid())return toast('Себе звёзды выдавать нельзя');admEdit(ADM.id,a=>{const d=n-(a.bal||0);a.bal=n;(a.log??=[]).unshift({why:'Баланс задан администратором',d})});ADM.amt='';toast('Баланс обновлён')},
+ admstars:v=>{if(!admOk()||!ADM.id)return;const n=parseInt(val('admamt'),10);ADM.amt=val('admamt');if(!(n>0))return toast('Введите количество звёзд');admEdit(ADM.id,a=>{const d=v==='+'?n:-Math.min(n,a.bal||0);a.bal=(a.bal||0)+d;(a.log??=[]).unshift({why:v==='+'?'Начислено администратором':'Списано администратором',d})});ADM.amt='';toast(v==='+'?'Звёзды начислены':'Звёзды списаны')},
+ admsetbal:()=>{if(!admOk()||!ADM.id)return;const n=parseInt(val('admamt'),10);ADM.amt=val('admamt');if(!(n>=0))return toast('Введите количество звёзд');admEdit(ADM.id,a=>{const d=n-(a.bal||0);a.bal=n;(a.log??=[]).unshift({why:'Баланс задан администратором',d})});ADM.amt='';toast('Баланс обновлён')},
  admprem:v=>{if(!admOk()||!ADM.id)return;const d=+v;admEdit(ADM.id,a=>{if(d)premGrant(a,{d,id:'adm'+d,n:'Админ, '+d+' дн.',m:0},'админ',false);else a.prem=null});toast(d?'Premium выдан':'Premium снят')},
  admblock:v=>{if(!admOk()||v===myUid())return;let on=false;admEdit(v,a=>{if(isOwnerNum(a.user.first))return;a.blocked=!a.blocked;on=a.blocked});toast(on?'Аккаунт заблокирован: войти в него больше нельзя':'Аккаунт разблокирован')},
  admclrun:v=>{if(!admOk()||v===myUid())return;admEdit(v,a=>{if(isOwnerNum(a.user.first))return;a.nfts=[];a.user.active=a.user.base});toast('NFT-юзернеймы убраны')},
@@ -1635,7 +1688,7 @@ Object.assign(A,{
 document.addEventListener('input',e=>{const id=e.target.id;if(id==='admamt')ADM.amt=e.target.value;if(id==='admtext')ADM.text=e.target.value;if(id==='admq'){ADM.q=e.target.value;const p=e.target.selectionStart;render();const n=document.getElementById('admq');if(n){n.focus();n.setSelectionRange(p,p)}}});
 document.addEventListener('change',async e=>{if(e.target.id!=='admup'||!admOk())return;const f=e.target.files[0];e.target.value='';if(!f)return;try{const d=JSON.parse(await f.text());if(!d||!d.introgram||typeof d.accs!=='object')return toast('Это не резервная копия Introgram');if(!confirm(tr('Заменить все аккаунты данными из копии?')))return;localStorage.setItem(KEY+'-accs',JSON.stringify(d.accs));if(d.cfg)localStorage.setItem(ADK,JSON.stringify(d.cfg));toast('Копия загружена, страница перезапустится');setTimeout(()=>location.reload(),700)}catch(x){toast('Это не резервная копия Introgram')}});
 
-render();loadFiles();medLoad();try{localStorage.removeItem('ig-live-try')}catch(e){}
+purgeIntro();render();loadFiles();medLoad();try{localStorage.removeItem('ig-live-try')}catch(e){}
 </script>
 <script>
 (function(){
